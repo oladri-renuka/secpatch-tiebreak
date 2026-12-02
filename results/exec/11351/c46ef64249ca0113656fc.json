@@ -1,0 +1,12 @@
+{
+ "task_id": "11351",
+ "key": "c46ef64249ca0113656fc",
+ "n_chars": 504,
+ "testcase_seconds": 483.2095470428467,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "/configure --enable-static --disable-shared\n+ make clean\n++ nproc\n+ make -j8 CPPFLAGS=-DHB_NO_VISIBILITY V=1 all\nar: `u' modifier ignored since `D' is the default (see `U')\nhb-subset-plan.cc:123:30: error: too few arguments to function call, expected 2, have 1\n  if (glyf.get_composite (gid))\n      ~~~~~~~~~~~~~~~~~~     ^\n./hb-ot-glyf-table.hh:256:5: note: 'get_composite' declared here\n    inline bool get_composite (hb_codepoint_t glyph,\n    ^\nhb-subset-plan.cc:125:28: error: too few arguments to function call, expected 2, have 1\n    glyf.get_composite (gid)->foreach_gid ([&] (hb_codepoint_t gid) {\n    ~~~~~~~~~~~~~~~~~~     ^\n./hb-ot-glyf-table.hh:256:5: note: 'get_composite' declared here\n    inline bool get_composite (hb_codepoint_t glyph,\n    ^\nhb-subset-plan.cc:133:38: error: reference to non-static member function must be called; did you mean to call it with no arguments?\nfull_glyphs_to_retain->next (glyphs->arrayZ);\n                             ~~~~~~~~^~~~~~\n                                           ()\n./hb-vector.hh:74:17: note: possible target for call\n  inline Type * arrayZ (void)\n                ^\n./hb-vector.hh:76:23: note: possible target for call\n  inline const Type * arrayZ (void) const\n                      ^\n3 errors generated.\nmake[4]: *** [libharfbuzz_subset_la-hb-subset-plan.lo] Error 1\nmake[4]: *** Waiting for unfinished jobs....\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

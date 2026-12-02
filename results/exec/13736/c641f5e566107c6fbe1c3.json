@@ -1,0 +1,12 @@
+{
+ "task_id": "13736",
+ "key": "c641f5e566107c6fbe1c3",
+ "n_chars": 343,
+ "testcase_seconds": 557.8352601528168,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "~~~~~~~~~~~~~\nhb-subset-cff2.cc:515:25: note: in instantiation of function template specialization 'CFF::FDArray<OT::IntType<unsigned int, 4> >::serialize<CFF::cff2_font_dict_values_t, CFF::cff_font_dict_op_serializer_t>' requested here\n    if (unlikely (!fda->serialize (&c, plan.offsets.FDArrayInfo.offSize,\n                        ^\n./hb-vector.hh:41:31: note: candidate constructor not viable: no known conversion from 'const unsigned int' to 'const hb_vector_t<unsigned int>' for 1st argument\n  HB_NO_COPY_ASSIGN_TEMPLATE (hb_vector_t, Type);\n                              ^\n./hb.hh:473:3: note: expanded from macro 'HB_NO_COPY_ASSIGN_TEMPLATE'\n  TypeName(const TypeName<T>&); \\\n  ^\n./hb-vector.hh:42:3: note: candidate constructor not viable: requires 0 arguments, but 1 was provided\n  hb_vector_t ()  { init (); }\n  ^\nIn file included from hb-subset-cff2.cc:28:\nIn file included from ./hb-ot-cff2-table.hh:31:\n./hb-ot-cff-common.hh:526:18: error: member reference base type 'OT::HBUINT8 [1]' is not a structure or union\n    this->offsets.set(i, offset);\n    ~~~~~~~~~~~~~^~~~\n./hb-ot-cff-common.hh:530:14: error: member reference base type 'OT::HBUINT8 [1]' is not a structure or union\nthis->offsets.set(fdCount, offset);\n~~~~~~~~~~~~~^~~~\n3 errors generated.\nmake[4]: *** [libharfbuzz_subset_la-hb-subset-cff2.lo] Error 1\nmake[4]: *** Waiting for unfinished jobs....\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

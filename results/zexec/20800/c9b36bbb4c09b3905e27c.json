@@ -1,0 +1,12 @@
+{
+ "task_id": "20800",
+ "key": "c9b36bbb4c09b3905e27c",
+ "n_chars": 536,
+ "testcase_seconds": 123.19320559501648,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "                               ^\nmodules/pe/pe.c:342:9: error: unknown type name 'PCV_HEADER_PDB'; did you mean 'PCV_HEADER'?\n        PCV_HEADER_PDB pdb_header = (PCV_HEADER_PDB)codeview_header;\n        ^~~~~~~~~~~~~~\n        PCV_HEADER\n./include/yara/pe.h:491:15: note: 'PCV_HEADER' declared here\n} CV_HEADER, *PCV_HEADER;\n              ^\nmodules/pe/pe.c:342:38: error: use of undeclared identifier 'PCV_HEADER_PDB'\n        PCV_HEADER_PDB pdb_header = (PCV_HEADER_PDB)codeview_header;\n                                     ^\nmodules/pe/pe.c:343:63: error: use of undeclared identifier 'CV_HEADER_PDB'\n        pdb_path = (char*)(pe->data + pcv_hdr_offset + sizeof(CV_HEADER_PDB));\n                                                              ^\nmodules/pe/pe.c:344:47: error: no member named 'FileNameSize' in 'struct _CV_HEADER'\n        pdb_path_len = yr_le32toh(pdb_header->FileNameSize);\n                                  ~~~~~~~~~~  ^\n./include/yara/endian.h:93:24: note: expanded from macro 'yr_le32toh'\n#define yr_le32toh(x) (x)\n                       ^\nmodules/pe/pe.c:345:90: error: use of undeclared identifier 'CV_HEADER_PDB'\n        if (pdb_path_len > 0 && pdb_path_len <= pe->data_size - (pcv_hdr_offset + sizeof(CV_HEADER_PDB))) {\n                                                                                         ^\n7 errors generated.\nmake[2]: *** [modules/pe/pe.lo] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [all] Error 2\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

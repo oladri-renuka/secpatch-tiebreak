@@ -1,0 +1,12 @@
+{
+ "task_id": "2242",
+ "key": "c8bb99fc97c1c79b0230e",
+ "n_chars": 231,
+ "testcase_seconds": 440.5358371734619,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": ": error: use of undeclared identifier 'b'\n                                 memchr(c = b, '\\n', CAST(size_t, (end - b)))))\n                                            ^\nsoftmagic.c:1213:40: error: use of undeclared identifier 'end'\n                                 memchr(c = b, '\\n', CAST(size_t, (end - b)))))\n                                                                   ^\nsoftmagic.c:1213:46: error: use of undeclared identifier 'b'\n                                 memchr(c = b, '\\n', CAST(size_t, (end - b)))))\n                                                                         ^\nsoftmagic.c:1212:11: error: use of undeclared identifier 'b'\n                             ((b = CAST(const char *,\n                               ^\nsoftmagic.c:1215:36: error: use of undeclared identifier 'end'\n                                 memchr(c, '\\r', CAST(size_t, (end - c))))));\n                                                               ^\nsoftmagic.c:1214:13: error: use of undeclared identifier 'b'\n                             || (b = CAST(const char *,\n                                 ^\nsoftmagic.c:1216:9: error: use of undeclared identifier 'lines'\n                             lines--, b++) {\n                             ^\nfatal error: too many errors emitted, stopping now [-ferror-limit=]\n20 errors generated.\nmake[3]: *** [softmagic.lo] Error 1\nmake[3]: *** Waiting for unfinished jobs....\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

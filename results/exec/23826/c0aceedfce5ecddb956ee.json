@@ -1,0 +1,12 @@
+{
+ "task_id": "23826",
+ "key": "c0aceedfce5ecddb956ee",
+ "n_chars": 397,
+ "testcase_seconds": 208.63414812088013,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "                    ^\nIn file included from /src/c-blosc2/blosc/blosc2.c:49:\n/src/c-blosc2/internal-complibs/miniz-2.0.8/miniz.c:3031:9: warning: Using fopen, ftello, fseeko, stat() etc. path for file I/O - this path may not support large files. [-W#pragma-messages]\n#pragma message(\"Using fopen, ftello, fseeko, stat() etc. path for file I/O - this path may not support large files.\")\n        ^\n3 warnings and 2 errors generated.\nmake[2]: *** [blosc/CMakeFiles/blosc_shared_testing.dir/blosc2.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\n/src/c-blosc2/blosc/blosc2.c:2185:3: warning: implicit declaration of function 'blosc2_free_dctx' is invalid in C99 [-Wimplicit-function-declaration]\n  blosc2_free_dctx(dctx);\n  ^\n/src/c-blosc2/blosc/blosc2.c:2187:23: error: use of undeclared identifier 'g_mutex'\n  pthread_mutex_lock(&g_mutex);\n                      ^\n/src/c-blosc2/blosc/blosc2.c:2190:3: warning: implicit declaration of function 'blosc2_free_dctx' is invalid in C99 [-Wimplicit-function-declaration]\n  blosc2_free_dctx(dctx);\n  ^\n/src/c-blosc2/blosc/blosc2.c:2191:25: error: use of undeclared identifier 'g_mutex'\n  pthread_mutex_unlock(&g_mutex);\n                        ^\n3 warnings and 2 errors generated.\nmake[2]: *** [blosc/CMakeFiles/blosc2_static.dir/blosc2.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [blosc/CMakeFiles/blosc_shared_testing.dir/all] Error 2\nmake[1]: *** [blosc/CMakeFiles/blosc2_static.dir/all] Error 2\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

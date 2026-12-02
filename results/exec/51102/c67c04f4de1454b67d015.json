@@ -1,0 +1,12 @@
+{
+ "task_id": "51102",
+ "key": "c67c04f4de1454b67d015",
+ "n_chars": 190,
+ "testcase_seconds": 237.56202173233032,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "econf: running: libtoolize --copy --force\nautoreconf: running: /usr/bin/autoconf --force\nautoreconf: running: /usr/bin/autoheader --force\nautoreconf: running: automake --add-missing --copy --force-missing\nconfigure.ac:39: warning: The 'AM_PROG_MKDIR_P' macro is deprecated, and its use is discouraged.\nconfigure.ac:39: You should use the Autoconf-provided 'AC_PROG_MKDIR_P' macro instead,\nconfigure.ac:39: and use '$(MKDIR_P)' instead of '$(mkdir_p)'in your Makefile.am files.\nconfigure.ac:9: installing './compile'\nconfigure.ac:11: installing './missing'\nsrc/hunspell/Makefile.am: installing './depcomp'\nautoreconf: Leaving directory `.'\nsuggestmgr.cxx:121:18: error: use of undeclared identifier 'ckey_utf16'; did you mean 'ckey_utf'?\n  ckeyl = u8_u16(ckey_utf16, ckey);\n                 ^~~~~~~~~~\n                 ckey_utf\n./suggestmgr.hxx:101:23: note: 'ckey_utf' declared here\n  std::vector<w_char> ckey_utf;\n                      ^\nsuggestmgr.cxx:122:18: error: use of undeclared identifier 'ctry_utf16'; did you mean 'ctry_utf'?\n  ctryl = u8_u16(ctry_utf16, try_chars);\n                 ^~~~~~~~~~\n                 ctry_utf\n./suggestmgr.hxx:105:23: note: 'ctry_utf' declared here\n  std::vector<w_char> ctry_utf;\n                      ^\n2 errors generated.\nmake[3]: *** [Makefile:517: suggestmgr.lo] Error 1\nmake[3]: *** Waiting for unfinished jobs....\nmake[2]: *** [Makefile:381: all-recursive] Error 1\nmake[1]: *** [Makefile:488: all-recursive] Error 1\nmake: *** [Makefile:397: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

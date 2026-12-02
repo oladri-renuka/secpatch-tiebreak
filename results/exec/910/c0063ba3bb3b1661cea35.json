@@ -1,0 +1,12 @@
+{
+ "task_id": "910",
+ "key": "c0063ba3bb3b1661cea35",
+ "n_chars": 376,
+ "testcase_seconds": 361.8456120491028,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "t them, and you can discard any commits you make in this\nstate without impacting any branches by performing another checkout.\n\nIf you want to create a new branch to retain commits you create, you may\ndo so (now or later) by using -b with the checkout command again. Example:\n\n  git checkout -b <new-branch-name>\n\nHEAD is now at f9d75cc... [oss-fuzz] Fix corrupted tag detection on MPE\nar: creating /usr/lib/libFuzzingEngine.a\n+ ./configure\n++ nproc\n+ make -j8 all\ncmsio0.c:1553:27: error: no member named 'BaseOffset' in 'cmsTagDescriptor'\nTagSize -= TagDescriptor->BaseOffset; // Adjust size to account for base type header\n           ~~~~~~~~~~~~~  ^\n1 error generated.\nmake[1]: *** [cmsio0.lo] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [all-recursive] Error 1\n+ ./configure\n++ nproc\n+ make -j8 all\ncmsio0.c:1553:27: error: no member named 'BaseOffset' in 'cmsTagDescriptor'\nTagSize -= TagDescriptor->BaseOffset; // Adjust size to account for base type header\n           ~~~~~~~~~~~~~  ^\n1 error generated.\nmake[1]: *** [cmsio0.lo] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [all-recursive] Error 1\n+ ./configure\n++ nproc\n+ make -j8 all\ncmsio0.c:1553:27: error: no member named 'BaseOffset' in 'cmsTagDescriptor'\nTagSize -= TagDescriptor->BaseOffset; // Adjust size to account for base type header\n           ~~~~~~~~~~~~~  ^\n1 error generated.\nmake[1]: *** [cmsio0.lo] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

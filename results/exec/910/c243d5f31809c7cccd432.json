@@ -1,0 +1,12 @@
+{
+ "task_id": "910",
+ "key": "c243d5f31809c7cccd432",
+ "n_chars": 319,
+ "testcase_seconds": 403.6668031215668,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "io0.c:1510:29: note: 'TagSize' declared here\n    cmsUInt32Number Offset, TagSize;\n                            ^\n2 errors generated.\nmake[1]: *** [cmsio0.lo] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [all-recursive] Error 1\n+ ./configure\n++ nproc\n+ make -j8 all\ncmsio0.c:1549:27: error: no member named 'BaseType' in 'cmsTagDescriptor'\nBaseType = TagDescriptor->BaseType;\n           ~~~~~~~~~~~~~  ^\ncmsio0.c:1552:12: error: use of undeclared identifier 'TypeSize'; did you mean 'TagSize'?\nTagSize -= TypeSize;  // Adjust TagSize to account for the base type header\n           ^~~~~~~~\n           TagSize\ncmsio0.c:1510:29: note: 'TagSize' declared here\n    cmsUInt32Number Offset, TagSize;\n                            ^\n2 errors generated.\nmake[1]: *** [cmsio0.lo] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [all-recursive] Error 1\n+ ./configure\n++ nproc\n+ make -j8 all\ncmsio0.c:1549:27: error: no member named 'BaseType' in 'cmsTagDescriptor'\nBaseType = TagDescriptor->BaseType;\n           ~~~~~~~~~~~~~  ^\ncmsio0.c:1552:12: error: use of undeclared identifier 'TypeSize'; did you mean 'TagSize'?\nTagSize -= TypeSize;  // Adjust TagSize to account for the base type header\n           ^~~~~~~~\n           TagSize\ncmsio0.c:1510:29: note: 'TagSize' declared here\n    cmsUInt32Number Offset, TagSize;\n                            ^\n2 errors generated.\nmake[1]: *** [cmsio0.lo] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

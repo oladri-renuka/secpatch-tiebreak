@@ -1,0 +1,12 @@
+{
+ "task_id": "51102",
+ "key": "c65819d70501885b718cf",
+ "n_chars": 294,
+ "testcase_seconds": 211.71856307983398,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "estmgr.cxx:122:11: error: use of undeclared identifier 'utf8_strlen'\n  ctryl = utf8_strlen(try_chars);\n          ^\nsuggestmgr.cxx:123:3: error: use of undeclared identifier 'ckey_utf16'; did you mean 'ckey_utf'?\n  ckey_utf16 = utf8_to_utf16(ckey);\n  ^~~~~~~~~~\n  ckey_utf\n./suggestmgr.hxx:101:23: note: 'ckey_utf' declared here\n  std::vector<w_char> ckey_utf;\n                      ^\nsuggestmgr.cxx:123:16: error: use of undeclared identifier 'utf8_to_utf16'\n  ckey_utf16 = utf8_to_utf16(ckey);\n               ^\nsuggestmgr.cxx:124:3: error: use of undeclared identifier 'ctry_utf16'; did you mean 'ctry_utf'?\n  ctry_utf16 = utf8_to_utf16(try_chars);\n  ^~~~~~~~~~\n  ctry_utf\n./suggestmgr.hxx:105:23: note: 'ctry_utf' declared here\n  std::vector<w_char> ctry_utf;\n                      ^\nsuggestmgr.cxx:124:16: error: use of undeclared identifier 'utf8_to_utf16'\n  ctry_utf16 = utf8_to_utf16(try_chars);\n               ^\nsuggestmgr.cxx:125:10: error: use of undeclared identifier 'ckey_utf16'\n  ckey = ckey_utf16;\n         ^\nsuggestmgr.cxx:126:10: error: use of undeclared identifier 'ctry_utf16'\n  ctry = ctry_utf16;\n         ^\nsuggestmgr.cxx:130:8: warning: assigning field to itself [-Wself-assign-field]\n  ckey = ckey;\n       ^\n1 warning and 8 errors generated.\nmake[3]: *** [Makefile:517: suggestmgr.lo] Error 1\nmake[3]: *** Waiting for unfinished jobs....\nmake[2]: *** [Makefile:381: all-recursive] Error 1\nmake[1]: *** [Makefile:488: all-recursive] Error 1\nmake: *** [Makefile:397: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

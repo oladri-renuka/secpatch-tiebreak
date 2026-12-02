@@ -1,0 +1,12 @@
+{
+ "task_id": "20800",
+ "key": "c3b9e256c471d135863dd",
+ "n_chars": 594,
+ "testcase_seconds": 122.40311622619629,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "                   ^~~~~~~~~\n                            dwSignature\n./include/yara/pe.h:489:11: note: 'dwSignature' declared here\n    DWORD dwSignature;\n          ^\nmodules/pe/pe.c:344:42: error: use of undeclared identifier 'CV_SIGNATURE_RSDS'\n} else if (codeview_header->Signature == CV_SIGNATURE_RSDS) {\n                                         ^\nmodules/pe/pe.c:345:5: error: use of undeclared identifier 'CV_RSDS_HEADER'\n    CV_RSDS_HEADER* rsds_header = (CV_RSDS_HEADER*)codeview_header;\n    ^\nmodules/pe/pe.c:345:21: error: use of undeclared identifier 'rsds_header'\n    CV_RSDS_HEADER* rsds_header = (CV_RSDS_HEADER*)codeview_header;\n                    ^\nmodules/pe/pe.c:345:51: error: expected expression\n    CV_RSDS_HEADER* rsds_header = (CV_RSDS_HEADER*)codeview_header;\n                                                  ^\nmodules/pe/pe.c:345:36: error: use of undeclared identifier 'CV_RSDS_HEADER'\n    CV_RSDS_HEADER* rsds_header = (CV_RSDS_HEADER*)codeview_header;\n                                   ^\nmodules/pe/pe.c:346:34: error: use of undeclared identifier 'rsds_header'\n    pdb_path_len = strlen((char*)rsds_header->PdbFileName);\n                                 ^\nmodules/pe/pe.c:347:23: error: use of undeclared identifier 'rsds_header'\n    pdb_path = (char*)rsds_header->PdbFileName;\n                      ^\n16 errors generated.\nmake[2]: *** [modules/pe/pe.lo] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [all] Error 2\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

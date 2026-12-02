@@ -1,0 +1,12 @@
+{
+ "task_id": "11504",
+ "key": "c37251e3216d6946ce6c0",
+ "n_chars": 421,
+ "testcase_seconds": 518.726083278656,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "ake -j8 clean\n++ nproc\n+ make -j8 all\nencoding.c:500:26: warning: cast from 'const unsigned char *' to 'unsigned short *' increases required alignment from 1 to 2 [-Wcast-align]\n    unsigned short* in = (unsigned short*) inb;\n                         ^~~~~~~~~~~~~~~~~~~~~\nencoding.c:582:27: warning: cast from 'unsigned char *' to 'unsigned short *' increases required alignment from 1 to 2 [-Wcast-align]\n    unsigned short* out = (unsigned short*) outb;\n                          ^~~~~~~~~~~~~~~~~~~~~~\nencoding.c:738:26: warning: cast from 'const unsigned char *' to 'unsigned short *' increases required alignment from 1 to 2 [-Wcast-align]\n    unsigned short* in = (unsigned short*) inb;\n                         ^~~~~~~~~~~~~~~~~~~~~\nencoding.c:824:27: warning: cast from 'unsigned char *' to 'unsigned short *' increases required alignment from 1 to 2 [-Wcast-align]\n    unsigned short* out = (unsigned short*) outb;\n                          ^~~~~~~~~~~~~~~~~~~~~~\nSAX2.c:2272:14: error: no member named 'freeElemNr' in 'struct _xmlParserCtxt'; did you mean 'freeElemsNr'?\nparser_ctxt->freeElemNr--;\n             ^~~~~~~~~~\n             freeElemsNr\n./include/libxml/parser.h:293:23: note: 'freeElemsNr' declared here\n    int               freeElemsNr;  /* number of freed element nodes */\n                      ^\n1 error generated.\nmake[2]: *** [SAX2.lo] Error 1\nmake[2]: *** Waiting for unfinished jobs....\n4 warnings generated.\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

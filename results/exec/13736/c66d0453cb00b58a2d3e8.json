@@ -1,0 +1,12 @@
+{
+ "task_id": "13736",
+ "key": "c66d0453cb00b58a2d3e8",
+ "n_chars": 715,
+ "testcase_seconds": 450.9578912258148,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "y arguments to function call, expected 0, have 1\n    offsets.init (0);\n    ~~~~~~~~~~~~  ^\n./hb-vector.hh:51:3: note: 'init' declared here\n  void init ()\n  ^\n1 error generated.\nmake[4]: *** [libharfbuzz_la-hb-ot-cff1-table.lo] Error 1\nmake[4]: *** Waiting for unfinished jobs....\nIn file included from hb-ot-cff2-table.cc:27:\nIn file included from ./hb-ot-cff2-table.hh:31:\n./hb-ot-cff-common.hh:522:19: error: too many arguments to function call, expected 0, have 1\n    offsets.init (0);\n    ~~~~~~~~~~~~  ^\n./hb-vector.hh:51:3: note: 'init' declared here\n  void init ()\n  ^\n1 error generated.\nmake[4]: *** [libharfbuzz_la-hb-ot-cff2-table.lo] Error 1\nIn file included from hb-ot-face.cc:31:\nIn file included from ./hb-ot-cff1-table.hh:31:\n./hb-ot-cff-common.hh:522:19: error: too many arguments to function call, expected 0, have 1\n    offsets.init (0);\n    ~~~~~~~~~~~~  ^\n./hb-vector.hh:51:3: note: 'init' declared here\n  void init ()\n  ^\nIn file included from hb-ot-font.cc:37:\nIn file included from ./hb-ot-cff1-table.hh:31:\n./hb-ot-cff-common.hh:522:19: error: too many arguments to function call, expected 0, have 1\n    offsets.init (0);\n    ~~~~~~~~~~~~  ^\n./hb-vector.hh:51:3: note: 'init' declared here\n  void init ()\n  ^\n1 error generated.\n1 error generated.\nmake[4]: *** [libharfbuzz_la-hb-ot-font.lo] Error 1\nmake[4]: *** [libharfbuzz_la-hb-ot-face.lo] Error 1\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

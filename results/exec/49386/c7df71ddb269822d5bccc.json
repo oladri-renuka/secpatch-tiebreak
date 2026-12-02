@@ -1,0 +1,12 @@
+{
+ "task_id": "49386",
+ "key": "c7df71ddb269822d5bccc",
+ "n_chars": 755,
+ "testcase_seconds": 178.6210060119629,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": ");\n                                           ^\ncmsio0.c:793:39: error: no member named 'Signature' in 'cmsTagEntry'\n        Icc->TagLinked[i]  = TagEntry.Signature;\n                             ~~~~~~~~ ^\ncmsio0.c:794:39: error: no member named 'Offset' in 'cmsTagEntry'; did you mean 'offset'?\n        Icc->TagOffsets[i] = TagEntry.Offset;\n                                      ^~~~~~\n                                      offset\n../include/lcms2.h:653:26: note: 'offset' declared here\n    cmsUInt32Number      offset;         // Start of tag\n                         ^\ncmsio0.c:795:39: error: no member named 'Size' in 'cmsTagEntry'; did you mean 'size'?\n        Icc->TagSizes[i]   = TagEntry.Size;\n                                      ^~~~\n                                      size\n../include/lcms2.h:654:26: note: 'size' declared here\n    cmsUInt32Number      size;           // Size in bytes\n                         ^\ncmsio0.c:799:12: warning: implicit declaration of function 'SetLinks' is invalid in C99 [-Wimplicit-function-declaration]\n    return SetLinks(Icc);\n           ^\ncmsio0.c:1320:9: error: static declaration of 'SetLinks' follows non-static declaration\ncmsBool SetLinks( _cmsICCPROFILE* Icc)\n        ^\ncmsio0.c:799:12: note: previous implicit declaration is here\n    return SetLinks(Icc);\n           ^\n1 warning and 12 errors generated.\nmake[1]: *** [Makefile:522: cmsio0.lo] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [Makefile:482: all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

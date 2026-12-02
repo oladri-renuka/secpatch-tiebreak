@@ -1,0 +1,12 @@
+{
+ "task_id": "19902",
+ "key": "cf147da0b91e1f57056b5",
+ "n_chars": 532,
+ "testcase_seconds": 239.48118710517883,
+ "testcase_returncode": 1,
+ "testcase": "error: no matching regex case (1)",
+ "stderr_tail": "  pend\n/src/mruby/src/string.c:2495:23: note: 'pend' declared here\n  const char *p, *n, *pend;\n                      ^\n/src/mruby/src/string.c:2538:9: error: use of undeclared identifier 'end'; did you mean 'pend'?\n    if (end<pend) goto bad;\n        ^~~\n        pend\n/src/mruby/src/string.c:2495:23: note: 'pend' declared here\n  const char *p, *n, *pend;\n                      ^\n/src/mruby/src/string.c:2538:12: warning: self-comparison always evaluates to false [-Wtautological-compare]\n    if (end<pend) goto bad;\n           ^\n/src/mruby/src/string.c:2540:10: error: use of undeclared identifier 'd'\n  return d;\n         ^\n2 warnings and 13 errors generated.\nrake aborted!\nCommand failed with status (1): [clang -std=gnu99 -O1 -fno-omit-frame-point...]\n/src/mruby/lib/mruby/build/command.rb:39:in `_run'\n/src/mruby/lib/mruby/build/command.rb:44:in `rescue in _run'\n/src/mruby/lib/mruby/build/command.rb:40:in `_run'\n/src/mruby/lib/mruby/build/command.rb:98:in `run'\n/src/mruby/lib/mruby/build/command.rb:122:in `block (2 levels) in define_rules'\nCommand failed with status (1): [clang -std=gnu99 -O1 -fno-omit-frame-point...]\n/src/mruby/lib/mruby/build/command.rb:41:in `_run'\n/src/mruby/lib/mruby/build/command.rb:98:in `run'\n/src/mruby/lib/mruby/build/command.rb:122:in `block (2 levels) in define_rules'\nTasks: TOP => all => /src/mruby/build/host/lib/libmruby.flags.mak => /src/mruby/build/host/lib/libmruby.a => /src/mruby/build/host/src/string.o\n(See full trace by running task with --trace)\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

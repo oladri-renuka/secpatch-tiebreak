@@ -1,0 +1,12 @@
+{
+ "task_id": "19956",
+ "key": "cd8fb9a41bd089e24e570",
+ "n_chars": 776,
+ "testcase_seconds": 769.2476842403412,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": ";\n                                                                  ^\n./hb-ot-layout-common.hh:1908:36: error: no member named 'static_size' in 'OT::VarRegionList'\nunsigned int size = VarRegionList::static_size + src->axisCount * VarAxis::static_size + src->regionCount * VarRegion::static_size;\n                    ~~~~~~~~~~~~~~~^\n./hb-ot-layout-common.hh:1908:109: error: use of undeclared identifier 'VarRegion'\nunsigned int size = VarRegionList::static_size + src->axisCount * VarAxis::static_size + src->regionCount * VarRegion::static_size;\n                                                                                                            ^\n./hb-ot-layout-common.hh:1913:24: error: unknown type name 'VarAxis'\n  new (dest->axes + i) VarAxis (src->axes[i]);\n                       ^\n./hb-ot-layout-common.hh:1918:42: error: no member named 'get_value' in 'hb_bimap_t'\n  unsigned int src_index = regionmapping.get_value (i);\n                           ~~~~~~~~~~~~~ ^\n./hb-ot-layout-common.hh:1920:14: error: no member named 'regions' in 'OT::VarRegionList'\n  new (dest->regions + i) VarRegion (src->regions[src_index]);\n       ~~~~  ^\n./hb-ot-layout-common.hh:1913:14: error: no member named 'axes' in 'OT::VarRegionList'\n  new (dest->axes + i) VarAxis (src->axes[i]);\n       ~~~~  ^\n7 errors generated.\nmake[4]: *** [libharfbuzz_la-hb-aat-layout.lo] Error 1\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

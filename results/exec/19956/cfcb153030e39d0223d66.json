@@ -1,0 +1,12 @@
+{
+ "task_id": "19956",
+ "key": "cfcb153030e39d0223d66",
+ "n_chars": 831,
+ "testcase_seconds": 358.0222692489624,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "d from hb-common.cc:1089:\nIn file included from ./hb-static.cc:34:\n./hb-ot-layout-common.hh:1910:87: error: use of undeclared identifier 'VarRegion'\n    unsigned int size = VarRegionList::min_size + src->axisCount * src->regionCount * VarRegion::static_size;\n                                                                                      ^\n./hb-ot-layout-common.hh:1915:46: error: no member named 'get_value' in 'hb_bimap_t'\n      unsigned int src_index = regionmapping.get_value (i);\n                               ~~~~~~~~~~~~~ ^\n./hb-ot-layout-common.hh:1916:13: error: unknown type name 'VarRegion'\n      const VarRegion &src_region = src->regions[src_index];\n            ^\n./hb-ot-layout-common.hh:1916:42: error: no member named 'regions' in 'OT::VarRegionList'\n      const VarRegion &src_region = src->regions[src_index];\n                                    ~~~  ^\n./hb-ot-layout-common.hh:1917:7: error: unknown type name 'VarRegion'\n      VarRegion &dest_region = dest->regions[i];\n      ^\n./hb-ot-layout-common.hh:1917:38: error: no member named 'regions' in 'OT::VarRegionList'\n      VarRegion &dest_region = dest->regions[i];\n                               ~~~~  ^\n6 errors generated.\nmake[4]: *** [libharfbuzz_la-hb-common.lo] Error 1\nmake[4]: *** Waiting for unfinished jobs....\n6 errors generated.\nmake[4]: *** [libharfbuzz_la-hb-aat-layout.lo] Error 1\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

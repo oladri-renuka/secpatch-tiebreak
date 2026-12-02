@@ -1,0 +1,12 @@
+{
+ "task_id": "20800",
+ "key": "ce1eeae5b0296a2e1cd05",
+ "n_chars": 745,
+ "testcase_seconds": 123.6685700416565,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "\n./include/yara/pe.h:490:11: note: 'dwOffset' declared here\n    DWORD dwOffset;\n          ^\nmodules/pe/pe.c:345:35: error: no member named 'Signature' in 'struct _CV_HEADER'; did you mean 'dwSignature'?\n      } else if (codeview_header->Signature == CV_SIGNATURE_RSDS) {\n                                  ^~~~~~~~~\n                                  dwSignature\n./include/yara/pe.h:489:11: note: 'dwSignature' declared here\n    DWORD dwSignature;\n          ^\nmodules/pe/pe.c:345:48: error: use of undeclared identifier 'CV_SIGNATURE_RSDS'\n      } else if (codeview_header->Signature == CV_SIGNATURE_RSDS) {\n                                               ^\nmodules/pe/pe.c:346:9: error: unknown type name 'PCV_RSDS_HEADER'; did you mean 'PCV_HEADER'?\n        PCV_RSDS_HEADER rsds_header = (PCV_RSDS_HEADER)(codeview_header + 1);\n        ^~~~~~~~~~~~~~~\n        PCV_HEADER\n./include/yara/pe.h:491:15: note: 'PCV_HEADER' declared here\n} CV_HEADER, *PCV_HEADER;\n              ^\nmodules/pe/pe.c:346:40: error: use of undeclared identifier 'PCV_RSDS_HEADER'\n        PCV_RSDS_HEADER rsds_header = (PCV_RSDS_HEADER)(codeview_header + 1);\n                                       ^\nmodules/pe/pe.c:347:33: error: no member named 'PdbFileName' in 'struct _CV_HEADER'\n        pdb_path = rsds_header->PdbFileName;\n                   ~~~~~~~~~~~  ^\n10 errors generated.\nmake[2]: *** [modules/pe/pe.lo] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [all] Error 2\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

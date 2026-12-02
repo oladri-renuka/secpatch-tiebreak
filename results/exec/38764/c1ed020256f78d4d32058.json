@@ -1,0 +1,12 @@
+{
+ "task_id": "38764",
+ "key": "c1ed020256f78d4d32058",
+ "n_chars": 1482,
+ "testcase_seconds": 725.0883619785309,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "at_iso9660.c:1021: undefined reference to `isonum_733'\n/usr/bin/ld: /src/libarchive/libarchive/archive_read_support_format_iso9660.c:1022: undefined reference to `isonum_711'\n/usr/bin/ld: /src/libarchive/libarchive/archive_read_support_format_iso9660.c:1022: undefined reference to `isonum_711'\n/usr/bin/ld: /src/libarchive/libarchive/archive_read_support_format_iso9660.c:1028: undefined reference to `isonum_723'\n/usr/bin/ld: /src/libarchive/libarchive/archive_read_support_format_iso9660.c:1028: undefined reference to `isonum_723'\n/usr/bin/ld: /src/libarchive/libarchive/archive_read_support_format_iso9660.c:1029: undefined reference to `isonum_723'\n/usr/bin/ld: /src/libarchive/libarchive/archive_read_support_format_iso9660.c:1029: undefined reference to `isonum_723'\n/usr/bin/ld: /src/libarchive/libarchive/archive_read_support_format_iso9660.c:1030: undefined reference to `isodate_7'\n/usr/bin/ld: /src/libarchive/libarchive/archive_read_support_format_iso9660.c:1030: undefined reference to `isodate_7'\nclang-14: error: linker command failed with exit code 1 (use -v to see invocation)\nmake[2]: *** [libarchive/test/CMakeFiles/libarchive_test.dir/build.make:4586: bin/libarchive_test] Error 1\nmake[1]: *** [CMakeFiles/Makefile2:1064: libarchive/test/CMakeFiles/libarchive_test.dir/all] Error 2\nmake: *** [Makefile:146: all] Error 2\n+ DEPS=/deps\n+ mkdir /deps\nmkdir: cannot create directory '/deps': File exists\n+ DEPS=/deps\n+ mkdir /deps\nmkdir: cannot create directory '/deps': File exists\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

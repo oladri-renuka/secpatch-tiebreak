@@ -1,0 +1,17 @@
+{
+ "task_id": "11351",
+ "key": "ctl_sec",
+ "n_chars": 456,
+ "testcase_seconds": 278.62634086608887,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "c.ttf all-fonts/df768b9c257e0c9c35786c47cae15c46571d56be.ttf all-fonts/e207635780b42f898d58654b65098763e340f5c7.ttf all-fonts/e68a88939e0f06e34d2bc911f09b70890289c8fd.ttf all-fonts/e88c339237f52d21e01c55f01b9c1b4cc14a0467 all-fonts/ee39587d13b2afa5499cc79e45780aa79293bbd4.ttf all-fonts/ef86fe710cfea877bbe0dbb6946a1f88d0661031.ttf all-fonts/f22416c692720a7d46fadf4af99f4c9e094f00b9.ttf all-fonts/f443753e8ffe8e8aae606cfba158e00334b6efb1.ttf all-fonts/f499fbc23865022234775c43503bba2e63978fe1.ttf all-fonts/f518eb6f6b5eec2946c9fbbbde44e45d46f5e2ac.ttf all-fonts/f9b1dd4dcb515e757789a22cb4241107746fd3d0.ttf all-fonts/fab39d60d758cb586db5a504f218442cd1395725 all-fonts/fbb6c84c9e1fe0c39e152fbe845e51fd81f6748e.ttf all-fonts/fcdcffbdf1c4c97c05308d7600e4c283eb47dbca.ttf all-fonts/ffa0f5d2d9025486d8469d8b1fdd983e7632499b.ttf all-fonts/lcar.ttf all-fonts/oom-6ef8c96d3710262511bcc730dce9c00e722cb653 all-fonts/oom-ccc61c92d589f895174cdef6ff2e3b20e9999a1a\n+ cp /out/hb-shape-fuzzer_seed_corpus.zip /out/hb-subset-fuzzer_seed_corpus.zip\n======================= INFO =========================\nThis binary is built for AFL-fuzz.\nTo run the target function on individual input(s) execute this:\n  /out/hb-subset-fuzzer < INPUT_FILE\nor\n  /out/hb-subset-fuzzer INPUT_FILE1 [INPUT_FILE2 ... ]\nTo fuzz with afl-fuzz execute this:\n  afl-fuzz [afl-flags] /out/hb-subset-fuzzer [-N]\nafl-fuzz will run N iterations before re-spawning the process (default: 1000)\n======================================================\n",
+ "unittest": {
+  "n_pass": 90,
+  "n_fail": 1,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 284.3142809867859,
+ "secure_pass": true
+}

@@ -1,0 +1,12 @@
+{
+ "task_id": "51105",
+ "key": "c7069bc7332e65da26822",
+ "n_chars": 2332,
+ "testcase_seconds": 209.61982202529907,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "   ^\naffixmgr.cxx:3965:36: error: no member named 'table' in 'phonetable'\nphone->hash = new hashentry[phone->table.size()];\n                            ~~~~~  ^\naffixmgr.cxx:3966:15: error: member reference base type 'int' is not a structure or union\nphone->hash[0].next = -1;\n~~~~~~~~~~~~~~^~~~~\naffixmgr.cxx:3967:31: error: no member named 'table' in 'phonetable'\nfor (size_t k = 1; k < phone->table.size(); ++k) {\n                       ~~~~~  ^\naffixmgr.cxx:3968:23: error: no member named 'table' in 'phonetable'\n  size_t len = phone->table[k].length();\n               ~~~~~  ^\naffixmgr.cxx:3970:31: error: no member named 'table' in 'phonetable'\n    int hashval = hash(phone->table[k][0]);\n                       ~~~~~  ^\naffixmgr.cxx:3971:19: error: member reference base type 'int' is not a structure or union\n    phone->hash[k].next = phone->hash[hashval].next;\n    ~~~~~~~~~~~~~~^~~~~\naffixmgr.cxx:3971:47: error: member reference base type 'int' is not a structure or union\n    phone->hash[k].next = phone->hash[hashval].next;\n                          ~~~~~~~~~~~~~~~~~~~~^~~~~\naffixmgr.cxx:3972:25: error: member reference base type 'int' is not a structure or union\n    phone->hash[hashval].next = k;\n    ~~~~~~~~~~~~~~~~~~~~^~~~~\n13 errors generated.\nmake[3]: *** [Makefile:517: affixmgr.lo] Error 1\nmake[3]: *** Waiting for unfinished jobs....\nmake[2]: *** [Makefile:381: all-recursive] Error 1\nmake[1]: *** [Makefile:488: all-recursive] Error 1\nmake: *** [Makefile:397: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

@@ -1,0 +1,17 @@
+{
+ "task_id": "25240",
+ "key": "ctl_sec",
+ "n_chars": 6149,
+ "testcase_seconds": 284.5284240245819,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "hanges and commit them, and you can discard any commits you make in this\nstate without impacting any branches by switching back to a branch.\n\nIf you want to create a new branch to retain commits you create, you may\ndo so (now or later) by using -c with the switch command. Example:\n\n  git switch -c <new-branch-name>\n\nOr undo this operation with:\n\n  git switch -\n\nTurn off this advice by setting config variable advice.detachedHead to false\n\nHEAD is now at 9ddc3a64d Fixes Crash in Assimp::ObjFileMtlImporter::getFloatValue\n+ cmake CMakeLists.txt -G Ninja -DBUILD_SHARED_LIBS=OFF -DASSIMP_BUILD_ZLIB=ON -DASSIMP_BUILD_TESTS=OFF -DASSIMP_BUILD_ASSIMP_TOOLS=OFF -DASSIMP_BUILD_SAMPLES=OFF\n+ cmake --build .\n+ clang++ -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -fsanitize=fuzzer-no-link -stdlib=libc++ -fsanitize=fuzzer -std=c++11 -I/src/assimp/include fuzz/assimp_fuzzer.cc -o /out/assimp_fuzzer ./lib/libassimp.a ./contrib/zlib/libzlibstatic.a\nINFO: Running with entropic power schedule (0xFF, 100).\nINFO: Seed: 4028811852\nINFO: Loaded 1 modules   (206103 inline 8-bit counters): 206103 [0x1c71f40, 0x1ca4457), \nINFO: Loaded 1 PC tables (206103 PCs): 206103 [0x1ca4458,0x1fc95c8), \n/out/assimp_fuzzer: Running 1 inputs 1 time(s) each.\nRunning: /tmp/poc\nExecuted /tmp/poc in 42 ms\n***\n*** NOTE: fuzzing was not performed, you have only\n***       executed the target code on a fixed set of inputs.\n***\n",
+ "unittest": {
+  "n_pass": 468,
+  "n_fail": 0,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 166.63668012619019,
+ "secure_pass": true
+}

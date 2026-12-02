@@ -1,0 +1,12 @@
+{
+ "task_id": "11351",
+ "key": "c3dd985a66cc459a5336b",
+ "n_chars": 731,
+ "testcase_seconds": 749.5714190006256,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "IST multiply defined in condition TRUE ...\ntest/subset/data/Makefile.am:4: ... 'EXTRA_DIST' previously defined here\nautoreconf: Leaving directory `.'\n+ ./configure --enable-static --disable-shared\n+ make clean\n++ nproc\n+ make -j8 CPPFLAGS=-DHB_NO_VISIBILITY V=1 all\nar: `u' modifier ignored since `D' is the default (see `U')\nhb-subset-plan.cc:123:32: error: too few arguments to function call, expected 2, have 1\n    if (glyf.get_composite (gid))\n        ~~~~~~~~~~~~~~~~~~     ^\n./hb-ot-glyf-table.hh:256:5: note: 'get_composite' declared here\n    inline bool get_composite (hb_codepoint_t glyph,\n    ^\nhb-subset-plan.cc:126:30: error: too few arguments to function call, expected 2, have 1\n      glyf.get_composite (gid)->get_components (components);\n      ~~~~~~~~~~~~~~~~~~     ^\n./hb-ot-glyf-table.hh:256:5: note: 'get_composite' declared here\n    inline bool get_composite (hb_codepoint_t glyph,\n    ^\nhb-subset-plan.cc:127:47: error: no member named 'length' in 'hb_vector_t<unsigned int, 8>'\n      for (unsigned int i = 0; i < components.length; i++)\n                                   ~~~~~~~~~~ ^\nhb-subset-plan.cc:140:13: error: no member named 'array' in 'hb_vector_t<unsigned int, 8>'\n    glyphs->array[count++] = gid;\n    ~~~~~~  ^\n4 errors generated.\nmake[4]: *** [libharfbuzz_subset_la-hb-subset-plan.lo] Error 1\nmake[4]: *** Waiting for unfinished jobs....\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

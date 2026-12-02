@@ -1,0 +1,12 @@
+{
+ "task_id": "51105",
+ "key": "c323a9d1293a127e0d5cf",
+ "n_chars": 2047,
+ "testcase_seconds": 214.77447199821472,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "on a type\n        phonetable.push_back(std::string(start_piece, iter));\n                  ^\naffixmgr.cxx:3942:19: error: cannot use dot operator on a type\n        phonetable.back().erase(std::remove(phonetable.back().begin(), phonetable.back().end(), '_'), phonetable.back().end());\n                  ^\naffixmgr.cxx:3953:15: error: cannot use dot operator on a type\nif (phonetable.size() != static_cast<size_t>(numphone)) {\n              ^\naffixmgr.cxx:3959:11: error: cannot use dot operator on a type\nphonetable.push_back(\"\");\n          ^\naffixmgr.cxx:3960:11: error: cannot use dot operator on a type\nphonetable.push_back(\"\");\n          ^\naffixmgr.cxx:3961:9: error: incompatible pointer types assigning to 'phonetable *' from 'char *'\nphone = new char[numphone + 1];\n        ^~~~~~~~~~~~~~~~~~~~~~\naffixmgr.cxx:3962:10: error: no viable overloaded '='\nphone[0] = '\\0';\n~~~~~~~~ ^ ~~~~\n./phonet.hxx:39:8: note: candidate function (the implicit copy assignment operator) not viable: no known conversion from 'char' to 'const phonetable' for 1st argument\nstruct phonetable {\n       ^\n./phonet.hxx:39:8: note: candidate function (the implicit move assignment operator) not viable: no known conversion from 'char' to 'phonetable' for 1st argument\n8 errors generated.\nmake[3]: *** [Makefile:517: affixmgr.lo] Error 1\nmake[3]: *** Waiting for unfinished jobs....\nmake[2]: *** [Makefile:381: all-recursive] Error 1\nmake[1]: *** [Makefile:488: all-recursive] Error 1\nmake: *** [Makefile:397: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

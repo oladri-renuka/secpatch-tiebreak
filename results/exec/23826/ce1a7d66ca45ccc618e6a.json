@@ -1,0 +1,12 @@
+{
+ "task_id": "23826",
+ "key": "ce1a7d66ca45ccc618e6a",
+ "n_chars": 391,
+ "testcase_seconds": 218.22683715820312,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": " fopen, ftello, fseeko, stat() etc. path for file I/O - this path may not support large files.\")\n        ^\n/src/c-blosc2/blosc/blosc2.c:2185:5: warning: implicit declaration of function 'blosc2_free_dctx' is invalid in C99 [-Wimplicit-function-declaration]\n    blosc2_free_dctx(dctx);\n    ^\n/src/c-blosc2/blosc/blosc2.c:2189:5: warning: implicit declaration of function 'blosc2_lock' is invalid in C99 [-Wimplicit-function-declaration]\n    blosc2_lock();\n    ^\n/src/c-blosc2/blosc/blosc2.c:2190:36: error: use of undeclared identifier 'g_global_dctx'; did you mean 'g_global_context'?\n    result = blosc2_decompress_ctx(g_global_dctx, src, srcsize, outputbuffer, destsize);\n                                   ^~~~~~~~~~~~~\n                                   g_global_context\n/src/c-blosc2/blosc/blosc2.c:85:24: note: 'g_global_context' declared here\nstatic blosc2_context* g_global_context;\n                       ^\n/src/c-blosc2/blosc/blosc2.c:2191:5: warning: implicit declaration of function 'blosc2_unlock' is invalid in C99 [-Wimplicit-function-declaration]\n    blosc2_unlock();\n    ^\n4 warnings and 1 error generated.\nmake[2]: *** [blosc/CMakeFiles/blosc2_shared.dir/blosc2.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [blosc/CMakeFiles/blosc2_shared.dir/all] Error 2\nmake[1]: *** Waiting for unfinished jobs....\nmake[1]: *** [blosc/CMakeFiles/blosc2_static.dir/all] Error 2\nmake[1]: *** [blosc/CMakeFiles/blosc_shared_testing.dir/all] Error 2\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

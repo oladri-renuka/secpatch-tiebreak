@@ -1,0 +1,12 @@
+{
+ "task_id": "59650",
+ "key": "cd23349c7a5335be5133c",
+ "n_chars": 361,
+ "testcase_seconds": 760.6156320571899,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "sions.cpp:137:24: note: in instantiation of member function 'pcpp::TLVRecordReader<pcpp::IPv6TLVOptionHeader::IPv6Option>::getNextTLVRecord' requested here\n        return m_OptionReader.getNextTLVRecord(option, getDataPtr() + sizeof(ipv6_ext_base_header), getExtensionLen() - sizeof(ipv6_ext_base_header));\n                              ^\n/src/PcapPlusPlus/Packet++/header/IPv6Extensions.h:208:13: note: candidate constructor not viable: requires single argument 'optionRawData', but 2 arguments were provided\n                        explicit IPv6Option(uint8_t* optionRawData) : TLVRecord(optionRawData) { }\n                                 ^\n/src/PcapPlusPlus/Packet++/header/IPv6Extensions.h:197:9: note: candidate constructor (the implicit copy constructor) not viable: requires 1 argument, but 2 were provided\n                class IPv6Option : public TLVRecord<uint8_t, uint8_t>\n                      ^\nIn file included from /src/PcapPlusPlus/Packet++/src/IPv6Extensions.cpp:6:\nIn file included from /src/PcapPlusPlus/Packet++/header/IPv6Extensions.h:7:\n/src/PcapPlusPlus/Packet++/header/TLVData.h:302:13: error: no member named 'isValid' in 'pcpp::IPv6TLVOptionHeader::IPv6Option'\nif (!resRec.isValid())\n     ~~~~~~ ^\n2 errors generated.\nmake[2]: *** [Packet++/CMakeFiles/Packet++.dir/build.make:356: Packet++/CMakeFiles/Packet++.dir/src/IPv6Extensions.cpp.o] Error 1\nmake[1]: *** [CMakeFiles/Makefile2:1125: Packet++/CMakeFiles/Packet++.dir/all] Error 2\nmake: *** [Makefile:166: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

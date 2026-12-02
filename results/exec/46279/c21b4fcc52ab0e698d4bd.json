@@ -1,0 +1,12 @@
+{
+ "task_id": "46279",
+ "key": "c21b4fcc52ab0e698d4bd",
+ "n_chars": 192,
+ "testcase_seconds": 502.8230769634247,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": ">bytes = &filters->vm->memory[lastfilteraddress];\n                                        ^\n/src/libarchive/libarchive/archive_read_support_format_rar.c:3384:26: error: use of undeclared identifier 'lastfilterlength'\n  filters->bytes_ready = lastfilterlength;\n                         ^\n/src/libarchive/libarchive/archive_read_support_format_rar.c:3340:11: warning: comparison of integers of different signs: 'int64_t' (aka 'long') and 'unsigned long' [-Wsign-compare]\n  if (end != start + filter->blocklength)\n      ~~~ ^  ~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/src/libarchive/libarchive/archive_read_support_format_rar.c:3377:39: warning: comparison of integers of different signs: 'size_t' (aka 'unsigned long') and 'int64_t' (aka 'long') [-Wsign-compare]\n    if (filters->stack->blockstartpos < end)\n        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^ ~~~\n3 warnings and 16 errors generated.\nmake[2]: *** [libarchive/CMakeFiles/archive_static.dir/build.make:930: libarchive/CMakeFiles/archive_static.dir/archive_read_support_format_rar.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [CMakeFiles/Makefile2:1012: libarchive/CMakeFiles/archive.dir/all] Error 2\nmake[1]: *** Waiting for unfinished jobs....\nmake[1]: *** [CMakeFiles/Makefile2:1038: libarchive/CMakeFiles/archive_static.dir/all] Error 2\nmake: *** [Makefile:146: all] Error 2\n+ DEPS=/deps\n+ mkdir /deps\nmkdir: cannot create directory '/deps': File exists\n+ DEPS=/deps\n+ mkdir /deps\nmkdir: cannot create directory '/deps': File exists\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

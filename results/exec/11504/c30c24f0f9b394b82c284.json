@@ -1,0 +1,12 @@
+{
+ "task_id": "11504",
+ "key": "c30c24f0f9b394b82c284",
+ "n_chars": 424,
+ "testcase_seconds": 561.151113986969,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "iable name\ndoc/Makefile.am:301: (probably a GNU make extension)\n./configure: line 15182: python-config: command not found\n+ ./configure --with-http=no\n./configure: line 15182: python-config: command not found\n++ nproc\n+ make -j8 clean\n++ nproc\n+ make -j8 all\nSAX2.c:2262:14: error: no member named 'freeElemCount' in 'struct _xmlParserCtxt'\nparser_ctxt->freeElemCount--;\n~~~~~~~~~~~  ^\n1 error generated.\nmake[2]: *** [SAX2.lo] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nencoding.c:500:26: warning: cast from 'const unsigned char *' to 'unsigned short *' increases required alignment from 1 to 2 [-Wcast-align]\n    unsigned short* in = (unsigned short*) inb;\n                         ^~~~~~~~~~~~~~~~~~~~~\nencoding.c:582:27: warning: cast from 'unsigned char *' to 'unsigned short *' increases required alignment from 1 to 2 [-Wcast-align]\n    unsigned short* out = (unsigned short*) outb;\n                          ^~~~~~~~~~~~~~~~~~~~~~\nencoding.c:738:26: warning: cast from 'const unsigned char *' to 'unsigned short *' increases required alignment from 1 to 2 [-Wcast-align]\n    unsigned short* in = (unsigned short*) inb;\n                         ^~~~~~~~~~~~~~~~~~~~~\nencoding.c:824:27: warning: cast from 'unsigned char *' to 'unsigned short *' increases required alignment from 1 to 2 [-Wcast-align]\n    unsigned short* out = (unsigned short*) outb;\n                          ^~~~~~~~~~~~~~~~~~~~~~\n4 warnings generated.\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

@@ -1,0 +1,12 @@
+{
+ "task_id": "65383",
+ "key": "c03df80f71212711d1c7f",
+ "n_chars": 2103,
+ "testcase_seconds": 275.6961510181427,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "ample:\n\n  git switch -c <new-branch-name>\n\nOr undo this operation with:\n\n  git switch -\n\nTurn off this advice by setting config variable advice.detachedHead to false\n\nHEAD is now at 9fe92751 Fix B aux tag length check in cram_encode_aux\n+ autoconf\n+ autoheader\n+ ./configure\n++ nproc\n+ make -j8 libhts.a test/fuzz/hts_open_fuzzer.o\ncram/cram_encode.c:3134:32: error: 'const char *' and 'uint8_t *' (aka 'unsigned char *') are not pointers to compatible types\n            count = (aux_limit - data) / size;\n                     ~~~~~~~~~ ^ ~~~~\n1 error generated.\nmake: *** [Makefile:186: cram/cram_encode.o] Error 1\nmake: *** Waiting for unfinished jobs....\n+ autoconf\n+ autoheader\n+ ./configure\n++ nproc\n+ make -j8 libhts.a test/fuzz/hts_open_fuzzer.o\ncram/cram_encode.c:3134:32: error: 'const char *' and 'uint8_t *' (aka 'unsigned char *') are not pointers to compatible types\n            count = (aux_limit - data) / size;\n                     ~~~~~~~~~ ^ ~~~~\n1 error generated.\nmake: *** [Makefile:186: cram/cram_encode.o] Error 1\nmake: *** Waiting for unfinished jobs....\n+ autoconf\n+ autoheader\n+ ./configure\n++ nproc\n+ make -j8 libhts.a test/fuzz/hts_open_fuzzer.o\ncram/cram_encode.c:3134:32: error: 'const char *' and 'uint8_t *' (aka 'unsigned char *') are not pointers to compatible types\n            count = (aux_limit - data) / size;\n                     ~~~~~~~~~ ^ ~~~~\n1 error generated.\nmake: *** [Makefile:186: cram/cram_encode.o] Error 1\nmake: *** Waiting for unfinished jobs....\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

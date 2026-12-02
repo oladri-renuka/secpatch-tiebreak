@@ -1,0 +1,12 @@
+{
+ "task_id": "11351",
+ "key": "cf9a104e948f1424c0218",
+ "n_chars": 704,
+ "testcase_seconds": 424.6221010684967,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "togen.sh\nautoreconf: Entering directory `.'\nautoreconf: configure.ac: not using Gettext\nautoreconf: running: aclocal --force -I m4\nautoreconf: configure.ac: tracing\nautoreconf: running: libtoolize --copy --force\nautoreconf: running: /usr/bin/autoconf --force\nautoreconf: running: /usr/bin/autoheader --force\nautoreconf: running: automake --add-missing --copy --force-missing\nconfigure.ac:15: installing './compile'\nconfigure.ac:12: installing './missing'\nsrc/Makefile.am: installing './depcomp'\ntest/api/Makefile.am:55: warning: variable 'test_subset_codepoints_LDADD' is defined but no program or\ntest/api/Makefile.am:55: library has 'test_subset_codepoints' as canonical name (possible typo)\ntest/subset/data/Makefile.am:8: warning: EXTRA_DIST multiply defined in condition TRUE ...\ntest/subset/data/Makefile.am:4: ... 'EXTRA_DIST' previously defined here\nautoreconf: Leaving directory `.'\n+ ./configure --enable-static --disable-shared\n+ make clean\n++ nproc\n+ make -j8 CPPFLAGS=-DHB_NO_VISIBILITY V=1 all\nar: `u' modifier ignored since `D' is the default (see `U')\nhb-subset-plan.cc:123:14: error: no member named 'get_composite_glyphs' in 'OT::glyf::accelerator_t'\n    if (glyf.get_composite_glyphs (gid, full_glyphs_to_retain))\n        ~~~~ ^\n1 error generated.\nmake[4]: *** [libharfbuzz_subset_la-hb-subset-plan.lo] Error 1\nmake[4]: *** Waiting for unfinished jobs....\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

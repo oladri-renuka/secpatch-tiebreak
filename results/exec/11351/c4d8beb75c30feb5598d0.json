@@ -1,0 +1,12 @@
+{
+ "task_id": "11351",
+ "key": "c4d8beb75c30feb5598d0",
+ "n_chars": 744,
+ "testcase_seconds": 745.4272291660309,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "           ^\nhb-subset-plan.cc:135:51: error: no member named 'length' in 'hb_vector_t<unsigned int, 8>'\n  full_glyphs_to_retain->next_many (&gid, glyphs->length, &glyph_ptr);\n                                          ~~~~~~  ^\nhb-subset-plan.cc:135:26: error: no member named 'next_many' in 'hb_set_t'; did you mean 'next_range'?\n  full_glyphs_to_retain->next_many (&gid, glyphs->length, &glyph_ptr);\n                         ^~~~~~~~~\n                         next_range\n./hb-set.hh:600:15: note: 'next_range' declared here\n  inline bool next_range (hb_codepoint_t *first, hb_codepoint_t *last) const\n              ^\nhb-subset-plan.cc:137:3: error: use of undeclared identifier '_create_old_gid_to_new_gid_map'\n  _create_old_gid_to_new_gid_map (*glyphs, &glyph_map);\n  ^\nhb-subset-plan.cc:144:18: error: no member named 'length' in 'hb_vector_t<unsigned int, 8>'\n  return glyphs->length ? hb_set_from_array (glyphs->arrayZ, glyphs->length) : hb_set_get_empty ();\n         ~~~~~~  ^\nhb-subset-plan.cc:144:70: error: no member named 'length' in 'hb_vector_t<unsigned int, 8>'\n  return glyphs->length ? hb_set_from_array (glyphs->arrayZ, glyphs->length) : hb_set_get_empty ();\n                                                             ~~~~~~  ^\n8 errors generated.\nmake[4]: *** [libharfbuzz_subset_la-hb-subset-plan.lo] Error 1\nmake[4]: *** Waiting for unfinished jobs....\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

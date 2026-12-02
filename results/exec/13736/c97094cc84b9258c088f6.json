@@ -1,0 +1,12 @@
+{
+ "task_id": "13736",
+ "key": "c97094cc84b9258c088f6",
+ "n_chars": 545,
+ "testcase_seconds": 401.3441300392151,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "'unlikely'\n#define unlikely(expr) (__builtin_expect (!!(expr), 0))\n                                             ^~~~\n./hb-vector.hh:92:20: note: candidate function not viable: requires 0 arguments, but 1 was provided\n  hb_array_t<Type> as_array ()\n                   ^\n./hb-vector.hh:94:26: note: candidate function not viable: requires 0 arguments, but 1 was provided\n  hb_array_t<const Type> as_array () const\n                         ^\nIn file included from hb-ot-face.cc:31:\nIn file included from ./hb-ot-cff1-table.hh:31:\n./hb-ot-cff-common.hh:532:38: error: no matching member function for call to 'as_array'\n    if (unlikely (!c->embed (offsets.as_array (fdCount + 1), (fdCount + 1) * offsetSize)))\n                             ~~~~~~~~^~~~~~~~\n./hb.hh:271:46: note: expanded from macro 'unlikely'\n#define unlikely(expr) (__builtin_expect (!!(expr), 0))\n                                             ^~~~\n./hb-vector.hh:92:20: note: candidate function not viable: requires 0 arguments, but 1 was provided\n  hb_array_t<Type> as_array ()\n                   ^\n./hb-vector.hh:94:26: note: candidate function not viable: requires 0 arguments, but 1 was provided\n  hb_array_t<const Type> as_array () const\n                         ^\n1 error generated.\nmake[4]: *** [libharfbuzz_la-hb-ot-font.lo] Error 1\n1 error generated.\nmake[4]: *** [libharfbuzz_la-hb-ot-face.lo] Error 1\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

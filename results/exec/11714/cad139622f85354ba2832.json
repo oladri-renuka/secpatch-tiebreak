@@ -1,0 +1,12 @@
+{
+ "task_id": "11714",
+ "key": "cad139622f85354ba2832",
+ "n_chars": 770,
+ "testcase_seconds": 423.85000228881836,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": ";\n                                               ^~~~~~~~~~\n                                               pop_uint\n./hb-cff-interp-common.hh:553:23: note: 'pop_uint' declared here\n  inline unsigned int pop_uint (void)\n                      ^\nIn file included from hb-ot-cff2-table.cc:28:\n./hb-cff2-interp-cs.hh:239:10: error: no member named 'vector' in namespace 'std'\n    std::vector<F26Dot6> blend_values;\n    ~~~~~^\n./hb-cff2-interp-cs.hh:239:17: error: use of undeclared identifier 'F26Dot6'\n    std::vector<F26Dot6> blend_values;\n                ^\n./hb-cff2-interp-cs.hh:239:26: error: use of undeclared identifier 'blend_values'\n    std::vector<F26Dot6> blend_values;\n                         ^\n./hb-cff2-interp-cs.hh:241:9: error: use of undeclared identifier 'blend_values'\n        blend_values.push_back(interp_env.argStack.pop_f26dot6());\n        ^\n./hb-cff2-interp-cs.hh:241:52: error: no member named 'pop_f26dot6' in 'CFF::ArgStack<CFF::BlendArg>'\n        blend_values.push_back(interp_env.argStack.pop_f26dot6());\n                               ~~~~~~~~~~~~~~~~~~~ ^\n./hb-cff2-interp-cs.hh:245:36: error: use of undeclared identifier 'blend_values'\n    param.apply_blend(blend_index, blend_values);\n                                   ^\n8 errors generated.\nmake[4]: *** [libharfbuzz_la-hb-ot-cff2-table.lo] Error 1\nmake[4]: *** Waiting for unfinished jobs....\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

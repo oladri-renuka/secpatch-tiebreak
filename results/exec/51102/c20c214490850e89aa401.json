@@ -1,0 +1,12 @@
+{
+ "task_id": "51102",
+ "key": "c20c214490850e89aa401",
+ "n_chars": 139,
+ "testcase_seconds": 179.48411393165588,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": " --copy --force\nautoreconf: running: /usr/bin/autoconf --force\nautoreconf: running: /usr/bin/autoheader --force\nautoreconf: running: automake --add-missing --copy --force-missing\nconfigure.ac:39: warning: The 'AM_PROG_MKDIR_P' macro is deprecated, and its use is discouraged.\nconfigure.ac:39: You should use the Autoconf-provided 'AC_PROG_MKDIR_P' macro instead,\nconfigure.ac:39: and use '$(MKDIR_P)' instead of '$(mkdir_p)'in your Makefile.am files.\nconfigure.ac:9: installing './compile'\nconfigure.ac:11: installing './missing'\nsrc/hunspell/Makefile.am: installing './depcomp'\nautoreconf: Leaving directory `.'\nsuggestmgr.cxx:121:10: error: no matching function for call to 'u8_u16'\n  ckey = u8_u16(ckey);\n         ^~~~~~\n./csutil.hxx:138:30: note: candidate function not viable: requires at least 2 arguments, but 1 was provided\nLIBHUNSPELL_DLL_EXPORTED int u8_u16(std::vector<w_char>& dest,\n                             ^\nsuggestmgr.cxx:122:10: error: no matching function for call to 'u8_u16'\n  ctry = u8_u16(try_chars);\n         ^~~~~~\n./csutil.hxx:138:30: note: candidate function not viable: requires at least 2 arguments, but 1 was provided\nLIBHUNSPELL_DLL_EXPORTED int u8_u16(std::vector<w_char>& dest,\n                             ^\n2 errors generated.\nmake[3]: *** [Makefile:517: suggestmgr.lo] Error 1\nmake[3]: *** Waiting for unfinished jobs....\nmake[2]: *** [Makefile:381: all-recursive] Error 1\nmake[1]: *** [Makefile:488: all-recursive] Error 1\nmake: *** [Makefile:397: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

@@ -1,0 +1,12 @@
+{
+ "task_id": "2242",
+ "key": "c38c0e5f8e1b4ab2648a6",
+ "n_chars": 221,
+ "testcase_seconds": 538.8021099567413,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "ke V=1 all\nsoftmagic.c:1208:4: error: use of undeclared identifier 'buf'\n                        buf = RCAST(const char *, source) + offset;\n                        ^\nsoftmagic.c:1211:9: error: use of undeclared identifier 'lines'\n                        for (lines = linecnt, b = buf; lines && b < end &&\n                             ^\nsoftmagic.c:1211:30: error: use of undeclared identifier 'buf'\n                        for (lines = linecnt, b = buf; lines && b < end &&\n                                                  ^\nsoftmagic.c:1211:35: error: use of undeclared identifier 'lines'\n                        for (lines = linecnt, b = buf; lines && b < end &&\n                                                       ^\nsoftmagic.c:1216:9: error: use of undeclared identifier 'lines'\n                             lines--, b++) {\n                             ^\nsoftmagic.c:1221:8: error: use of undeclared identifier 'lines'\n                        if (lines)\n                            ^\nsoftmagic.c:1224:19: error: use of undeclared identifier 'buf'\n                        ms->search.s = buf;\n                                       ^\nsoftmagic.c:1225:30: error: use of undeclared identifier 'buf'\n                        ms->search.s_len = last - buf;\n                                                  ^\n8 errors generated.\nmake[3]: *** [softmagic.lo] Error 1\nmake[3]: *** Waiting for unfinished jobs....\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

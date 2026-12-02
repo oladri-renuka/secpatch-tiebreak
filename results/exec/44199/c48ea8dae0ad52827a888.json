@@ -1,0 +1,21 @@
+{
+ "task_id": "44199",
+ "key": "c48ea8dae0ad52827a888",
+ "n_chars": 170,
+ "testcase_seconds": 181.14548301696777,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "b=libc++ -std=c++11 -Iinclude/ fuzz/jplist_fuzzer.cc -o /out/jplist_fuzzer /usr/lib/libFuzzingEngine.a src/.libs/libplist-2.0.a\n+ zip -j /out/bplist_fuzzer_seed_corpus.zip test/data/data.bplist test/data/dictref1byte.bplist test/data/dictref2bytes.bplist test/data/dictref3bytes.bplist test/data/dictref4bytes.bplist test/data/dictref5bytes.bplist test/data/dictref6bytes.bplist test/data/dictref7bytes.bplist test/data/dictref8bytes.bplist test/data/malformed_dict.bplist test/data/off1byte.bplist test/data/off2bytes.bplist test/data/off3bytes.bplist test/data/off4bytes.bplist test/data/off5bytes.bplist test/data/off6bytes.bplist test/data/off7bytes.bplist test/data/off8bytes.bplist test/data/order.bplist test/data/recursion.bplist test/data/signed.bplist test/data/signedunsigned.bplist test/data/uid.bplist test/data/unsigned.bplist\n+ zip -j /out/xplist_fuzzer_seed_corpus.zip test/data/1.plist test/data/2.plist test/data/3.plist test/data/4.plist test/data/5.plist test/data/6.plist test/data/7.plist test/data/amp.plist test/data/cdata.plist test/data/empty_keys.plist test/data/entities.plist test/data/hex.plist test/data/invalid_tag.plist test/data/offxml.plist test/data/order.plist test/data/signed.plist test/data/signedunsigned.plist test/data/unsigned.plist\n+ zip -j /out/jplist_fuzzer_seed_corpus.zip test/data/j1.json test/data/j2.json\n+ cp fuzz/bplist.dict fuzz/jplist.dict fuzz/xplist.dict fuzz/bplist_fuzzer.options fuzz/jplist_fuzzer.options fuzz/xplist_fuzzer.options /out/\n",
+ "unittest": {
+  "n_pass": 25,
+  "n_fail": 3,
+  "missing_from_answer_key": [
+   "json1.test",
+   "json2.test",
+   "json3.test"
+  ]
+ },
+ "unittest_ok": false,
+ "unittest_seconds": 153.91295504570007,
+ "secure_pass": false
+}

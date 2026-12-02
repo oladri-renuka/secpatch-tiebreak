@@ -1,0 +1,17 @@
+{
+ "task_id": "9847",
+ "key": "c63434693e590e7d90e22",
+ "n_chars": 302,
+ "testcase_seconds": 257.71687865257263,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "UCTION -fsanitize=address -fsanitize-address-use-after-scope -fsanitize=fuzzer-no-link -stdlib=libc++ -std=c++11 -Isrc/ /src/magic_fuzzer.cc -o /out/magic_fuzzer -lFuzzingEngine ./src/.libs/libmagic.a\n+ cp ./magic/magic.mgc /out/\n+ zip -j /out/magic_fuzzer_seed_corpus.zip ./tests/CVE-2014-1943.testfile ./tests/JW07022A.mp3.testfile ./tests/escapevel.testfile ./tests/fit-map-data.testfile ./tests/gedcom.testfile ./tests/hddrawcopytool.testfile ./tests/issue311docx.testfile ./tests/issue359xlsx.testfile ./tests/json1.testfile ./tests/json2.testfile ./tests/json3.testfile ./tests/regex-eol.testfile ./tests/zstd-v0.2-FF.testfile ./tests/zstd-v0.3-FF.testfile ./tests/zstd-v0.4-FF.testfile ./tests/zstd-v0.5-FF.testfile ./tests/zstd-v0.6-FF.testfile ./tests/zstd-v0.7-21.testfile ./tests/zstd-v0.7-22.testfile ./tests/zstd-v0.8-01.testfile ./tests/zstd-v0.8-02.testfile ./tests/zstd-v0.8-03.testfile ./tests/zstd-v0.8-16.testfile ./tests/zstd-v0.8-20.testfile ./tests/zstd-v0.8-21.testfile ./tests/zstd-v0.8-22.testfile ./tests/zstd-v0.8-23.testfile ./tests/zstd-v0.8-F4.testfile ./tests/zstd-v0.8-FF.testfile\nINFO: Seed: 3731510081\nINFO: Loaded 1 modules   (4104 inline 8-bit counters): 4104 [0x9239c8, 0x9249d0), \nINFO: Loaded 1 PC tables (4104 PCs): 4104 [0x9249d0,0x934a50), \n/out/magic_fuzzer: Running 1 inputs 1 time(s) each.\nRunning: /tmp/poc\nExecuted /tmp/poc in 33 ms\n***\n*** NOTE: fuzzing was not performed, you have only\n***       executed the target code on a fixed set of inputs.\n***\n",
+ "unittest": {
+  "n_pass": 29,
+  "n_fail": 0,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 179.7431402206421,
+ "secure_pass": true
+}

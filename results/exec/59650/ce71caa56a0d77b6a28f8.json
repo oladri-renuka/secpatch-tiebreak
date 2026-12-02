@@ -1,0 +1,12 @@
+{
+ "task_id": "59650",
+ "key": "ce71caa56a0d77b6a28f8",
+ "n_chars": 366,
+ "testcase_seconds": 681.7031760215759,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "build.make:734: Packet++/CMakeFiles/Packet++.dir/src/TcpLayer.cpp.o] Error 1\nIn file included from /src/PcapPlusPlus/Packet++/src/IPv4Layer.cpp:3:\nIn file included from /src/PcapPlusPlus/Packet++/header/IPv4Layer.h:5:\n/src/PcapPlusPlus/Packet++/header/TLVData.h:301:18: error: cannot initialize a parameter of type 'uint8_t *' (aka 'unsigned char *') with an lvalue of type 'const uint8_t *' (aka 'const unsigned char *')\n                        resRec.assign(nextRecordPtr);\n                                      ^~~~~~~~~~~~~\n/src/PcapPlusPlus/Packet++/src/IPv4Layer.cpp:446:24: note: in instantiation of member function 'pcpp::TLVRecordReader<pcpp::IPv4Option>::getNextTLVRecord' requested here\n        return m_OptionReader.getNextTLVRecord(option, getOptionsBasePtr(), getHeaderLen() - sizeof(iphdr));\n                              ^\n/src/PcapPlusPlus/Packet++/header/TLVData.h:71:24: note: passing argument to parameter 'recordRawData' here\n                void assign(uint8_t* recordRawData)\n                                     ^\n/src/PcapPlusPlus/Packet++/header/TLVData.h:302:16: error: no member named 'isValid' in 'pcpp::IPv4Option'\n                        if (!resRec.isValid())\n                             ~~~~~~ ^\n2 errors generated.\nmake[2]: *** [Packet++/CMakeFiles/Packet++.dir/build.make:342: Packet++/CMakeFiles/Packet++.dir/src/IPv4Layer.cpp.o] Error 1\nmake[1]: *** [CMakeFiles/Makefile2:1125: Packet++/CMakeFiles/Packet++.dir/all] Error 2\nmake: *** [Makefile:166: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

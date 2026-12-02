@@ -1,0 +1,17 @@
+{
+ "task_id": "38766",
+ "key": "ctl_sec",
+ "n_chars": 589,
+ "testcase_seconds": 748.0788059234619,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "                          ^\n1 warning generated.\n/src/libarchive/libarchive/archive_string.c:2050:29: warning: passing 'const char **' to parameter of type 'char **' discards qualifiers in nested pointer types [-Wincompatible-pointer-types-discards-qualifiers]\n                size_t result = iconv(cd, &itp, &remaining, &outp, &avail);\n                                          ^~~~\n/usr/include/iconv.h:42:54: note: passing argument to parameter '__inbuf' here\nextern size_t iconv (iconv_t __cd, char **__restrict __inbuf,\n                                                     ^\n1 warning generated.\n+ cp /src/libarchive/contrib/oss-fuzz/corpus.zip /out/libarchive_fuzzer_seed_corpus.zip\n+ clang++ -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -fsanitize=fuzzer-no-link -stdlib=libc++ -I../libarchive /src/libarchive_fuzzer.cc -o /out/libarchive_fuzzer -fsanitize=fuzzer ./libarchive/libarchive.a -lcrypto -lacl -llzma -llz4 -lbz2 -lz /deps/libxml2.a\nINFO: Running with entropic power schedule (0xFF, 100).\nINFO: Seed: 54103681\nINFO: Loaded 1 modules   (69217 inline 8-bit counters): 69217 [0xcb9530, 0xcca391), \nINFO: Loaded 1 PC tables (69217 PCs): 69217 [0xadb000,0xbe9610), \n/out/libarchive_fuzzer: Running 1 inputs 1 time(s) each.\nRunning: /tmp/poc\nExecuted /tmp/poc in 39 ms\n***\n*** NOTE: fuzzing was not performed, you have only\n***       executed the target code on a fixed set of inputs.\n***\n",
+ "unittest": {
+  "n_pass": 705,
+  "n_fail": 18,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 950.1427292823792,
+ "secure_pass": true
+}

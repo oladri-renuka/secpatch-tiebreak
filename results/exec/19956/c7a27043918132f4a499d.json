@@ -1,0 +1,12 @@
+{
+ "task_id": "19956",
+ "key": "c7a27043918132f4a499d",
+ "n_chars": 813,
+ "testcase_seconds": 720.9179809093475,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "f1-table.cc:31:\nIn file included from ./hb-ot-cff1-table.hh:31:\nIn file included from ./hb-ot-cff-common.hh:31:\n./hb-ot-layout-common.hh:1909:107: error: use of undeclared identifier 'VarRegion'\nunsigned int size = VarRegionList::min_size + src->axisCount * HBUINT16::static_size + src->regionCount * VarRegion::static_size;\n                                                                                                          ^\n./hb-ot-layout-common.hh:1910:1: error: unknown type name 'VarRegion'\nVarRegion *region_dest = c->allocate_size<VarRegion> (size);\n^\n./hb-ot-layout-common.hh:1910:43: error: use of undeclared identifier 'VarRegion'\nVarRegion *region_dest = c->allocate_size<VarRegion> (size);\n                                          ^\n./hb-ot-layout-common.hh:1910:54: error: expected unqualified-id\nVarRegion *region_dest = c->allocate_size<VarRegion> (size);\n                                                     ^\n./hb-ot-layout-common.hh:1915:37: error: no member named 'axisValues' in 'OT::VarRegionList'\n  region_dest->axisValues[i] = src->axisValues[i];\n                               ~~~  ^\n./hb-ot-layout-common.hh:1922:34: error: no member named 'regions' in 'OT::VarRegionList'\n  region_dest->regions[i] = src->regions[mapped_index];\n                            ~~~  ^\n6 errors generated.\nmake[4]: *** [libharfbuzz_la-hb-ot-cff1-table.lo] Error 1\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

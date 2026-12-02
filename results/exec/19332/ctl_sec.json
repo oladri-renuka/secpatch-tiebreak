@@ -1,0 +1,17 @@
+{
+ "task_id": "19332",
+ "key": "ctl_sec",
+ "n_chars": 4263,
+ "testcase_seconds": 307.07219099998474,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": " conflicts [-Wconflicts-sr]\n+ make install\n+ cd ..\n+ cd ndpi\n+ sh autogen.sh\nautoreconf: Entering directory `.'\nautoreconf: configure.ac: not using Gettext\nautoreconf: running: aclocal --force -I m4\nautoreconf: configure.ac: tracing\nautoreconf: running: libtoolize --copy --force\nautoreconf: running: /usr/bin/autoconf --force\nautoreconf: running: /usr/bin/autoheader --force\nautoreconf: running: automake --add-missing --copy --force-missing\nconfigure.ac:7: installing './compile'\nconfigure.ac:7: installing './config.guess'\nconfigure.ac:7: installing './config.sub'\nconfigure.ac:5: installing './install-sh'\nconfigure.ac:5: installing './missing'\nfuzz/Makefile.am: installing './depcomp'\nparallel-tests: installing './test-driver'\nautoreconf: Leaving directory `.'\nconfigure: WARNING: you should use --build, --host, --target\n+ ./configure --enable-fuzztargets\n+ make\n+ grep -v '\\.'\n+ read i\n+ ls fuzz/fuzz_process_packet fuzz/fuzz_process_packet.c fuzz/fuzz_process_packet.o\n+ cp fuzz/fuzz_process_packet /out/\n+ read i\n======================= INFO =========================\nThis binary is built for AFL-fuzz.\nTo run the target function on individual input(s) execute this:\n  /out/fuzz_process_packet < INPUT_FILE\nor\n  /out/fuzz_process_packet INPUT_FILE1 [INPUT_FILE2 ... ]\nTo fuzz with afl-fuzz execute this:\n  afl-fuzz [afl-flags] /out/fuzz_process_packet [-N]\nafl-fuzz will run N iterations before re-spawning the process (default: 1000)\n======================================================\n",
+ "unittest": {
+  "n_pass": 96,
+  "n_fail": 0,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 245.3704960346222,
+ "secure_pass": true
+}

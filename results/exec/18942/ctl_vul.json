@@ -1,0 +1,12 @@
+{
+ "task_id": "18942",
+ "key": "ctl_vul",
+ "n_chars": 2001,
+ "testcase_seconds": 186.9104449748993,
+ "testcase_returncode": 1,
+ "testcase": "crash",
+ "stderr_tail": "ec cp '{}' /out ';'\n+ find /src/yara/tests/oss-fuzz -name '*.options' -exec cp '{}' /out ';'\nINFO: Seed: 3739898138\nINFO: Loaded 1 modules   (9768 inline 8-bit counters): 9768 [0x7c2490, 0x7c4ab8), \nINFO: Loaded 1 PC tables (9768 PCs): 9768 [0x557d00,0x57df80), \n/out/rules_fuzzer: Running 1 inputs 1 time(s) each.\nRunning: /tmp/poc\ngrammar.y:1297:9: runtime error: index 4 out of bounds for type 'YR_LOOP_CONTEXT [4]'\n    #0 0x4ed3d4 in yara_yyparse /src/yara/libyara/grammar.y:1297:46\n    #1 0x4bb101 in yr_lex_parse_rules_string /src/yara/libyara/lexer.l:867:3\n    #2 0x4b4532 in LLVMFuzzerTestOneInput /src/yara/tests/oss-fuzz/rules_fuzzer.cc:63:7\n    #3 0x443711 in fuzzer::Fuzzer::ExecuteCallback(unsigned char const*, unsigned long) /src/llvm/projects/compiler-rt/lib/fuzzer/FuzzerLoop.cpp:556:15\n    #4 0x42e331 in fuzzer::RunOneTest(fuzzer::Fuzzer*, char const*, unsigned long) /src/llvm/projects/compiler-rt/lib/fuzzer/FuzzerDriver.cpp:292:6\n    #5 0x433fee in fuzzer::FuzzerDriver(int*, char***, int (*)(unsigned char const*, unsigned long)) /src/llvm/projects/compiler-rt/lib/fuzzer/FuzzerDriver.cpp:774:9\n    #6 0x45e162 in main /src/llvm/projects/compiler-rt/lib/fuzzer/FuzzerMain.cpp:19:10\n    #7 0x7ffffe6dc83f in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2083f)\n    #8 0x4076e8 in _start (/out/rules_fuzzer+0x4076e8)\n\nDEDUP_TOKEN: yara_yyparse--yr_lex_parse_rules_string--LLVMFuzzerTestOneInput\nSUMMARY: UndefinedBehaviorSanitizer: undefined-behavior grammar.y:1297:9 in \n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

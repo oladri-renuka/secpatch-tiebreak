@@ -1,0 +1,17 @@
+{
+ "task_id": "59650",
+ "key": "ctl_sec",
+ "n_chars": 523,
+ "testcase_seconds": 280.72661995887756,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": ".pcap tests/status_code-98.pcap tests/status_code-99.pcap tests/stp-heapoverflow-1.pcap tests/stp-heapoverflow-2.pcap tests/stp-heapoverflow-3.pcap tests/stp-heapoverflow-4.pcap tests/stp-v4-length-sigsegv.pcap tests/syslog_udp.pcap tests/tcp-auth-heapoverflow.pcap tests/tcp-handshake-nano.pcap tests/tcp_header_heapoverflow.pcap tests/tcp_rst_data-trunc.pcap tests/tcp_rst_data.pcap tests/telnet-iac-check-oobr.pcap tests/tfo-5c1fa7f9ae91.pcap tests/tftp-heapoverflow.pcap tests/tftp.pcap tests/tok2str-oobr-1.pcap tests/tok2str-oobr-2.pcap tests/truncated-aack.pcap tests/udp-length-heapoverflow.pcap tests/unaligned-nfs-1.pcap tests/unsupported-link-type-160.pcap tests/unsupported-link-type-dbus.pcap tests/various_gre.pcap tests/vqp-oobr.pcap tests/vrrp-vrrp_print-oobr-2.pcap tests/vrrp-vrrp_print-oobr.pcap tests/vrrp.pcap tests/vtp_asan-2.pcap tests/vtp_asan-3.pcap tests/vtp_asan.pcap tests/vxlan.pcap tests/wb-oobr.pcap tests/wccp_redirect_gre.pcap tests/whois.pcap tests/zephyr-oobr.pcap tests/zmtp1.pcap\n+ cp FuzzTarget_seed_corpus.zip /out/\nINFO: Running with entropic power schedule (0xFF, 100).\nINFO: Seed: 1085236066\nINFO: Loaded 1 modules   (36038 inline 8-bit counters): 36038 [0xab48e8, 0xabd5ae), \nINFO: Loaded 1 PC tables (36038 PCs): 36038 [0xabd5b0,0xb4a210), \n/out/FuzzTarget: Running 1 inputs 1 time(s) each.\nRunning: /tmp/poc\nExecuted /tmp/poc in 15 ms\n***\n*** NOTE: fuzzing was not performed, you have only\n***       executed the target code on a fixed set of inputs.\n***\n",
+ "unittest": {
+  "n_pass": 52,
+  "n_fail": 0,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 291.93799090385437,
+ "secure_pass": true
+}

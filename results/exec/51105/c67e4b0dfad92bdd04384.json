@@ -1,0 +1,12 @@
+{
+ "task_id": "51105",
+ "key": "c67e4b0dfad92bdd04384",
+ "n_chars": 15126,
+ "testcase_seconds": 320.7919249534607,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": " use dot operator on a type\nphonetable.push_back(\"\");\n          ^\naffixmgr.cxx:3964:11: error: cannot use dot operator on a type\nphonetable.push_back(\"\");\n          ^\naffixmgr.cxx:3965:11: error: cannot use dot operator on a type\nphonetable.push_back(\"\");\n          ^\naffixmgr.cxx:3966:11: error: cannot use dot operator on a type\nphonetable.push_back(\"\");\n          ^\naffixmgr.cxx:3967:11: error: cannot use dot operator on a type\nphonetable.push_back(\"\");\n          ^\naffixmgr.cxx:3968:11: error: cannot use dot operator on a type\nphonetable.push_back(\"\");\n          ^\naffixmgr.cxx:3969:11: error: cannot use dot operator on a type\nphonetable.push_back(\"\");\n          ^\naffixmgr.cxx:3970:11: error: cannot use dot operator on a type\nphonetable.push_back(\"\");\n          ^\naffixmgr.cxx:3971:11: error: cannot use dot operator on a type\nphonetable.push_back(\"\");\n          ^\naffixmgr.cxx:3972:11: error: cannot use dot operator on a type\nphonetable.push_back(\"\");\n          ^\naffixmgr.cxx:3973:11: error: cannot use dot operator on a type\nphonetable.push_back(\"\");\n          ^\naffixmgr.cxx:3974:11: error: cannot use dot operator on a type\nphonetable.push_back(\"\");\n          ^\nfatal error: too many errors emitted, stopping now [-ferror-limit=]\n20 errors generated.\nmake[3]: *** [Makefile:517: affixmgr.lo] Error 1\nmake[3]: *** Waiting for unfinished jobs....\nmake[2]: *** [Makefile:381: all-recursive] Error 1\nmake[1]: *** [Makefile:488: all-recursive] Error 1\nmake: *** [Makefile:397: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

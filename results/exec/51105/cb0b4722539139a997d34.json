@@ -1,0 +1,12 @@
+{
+ "task_id": "51105",
+ "key": "cb0b4722539139a997d34",
+ "n_chars": 2690,
+ "testcase_seconds": 205.1924271583557,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "here\nstruct phonetable {\n       ^\naffixmgr.cxx:3953:21: error: cannot use dot operator on a type\n          phonetable.back().pattern2.erase(underscore_pos, 1);\n                    ^\naffixmgr.cxx:3954:28: error: 'phonetable' does not refer to a value\n          underscore_pos = phonetable.back().pattern2.find('_');\n                           ^\n./phonet.hxx:39:8: note: declared here\nstruct phonetable {\n       ^\naffixmgr.cxx:3959:19: error: cannot use dot operator on a type\n        phonetable.back().pattern3.assign(start_piece, iter);\n                  ^\naffixmgr.cxx:3970:15: error: cannot use dot operator on a type\nif (phonetable.size() != static_cast<size_t>(numphone)) {\n              ^\naffixmgr.cxx:3976:11: error: cannot use dot operator on a type\nphonetable.push_back(patentry()); // add empty string\n          ^\naffixmgr.cxx:3977:11: error: cannot use dot operator on a type\nphonetable.back().pattern = \"\";\n          ^\naffixmgr.cxx:3978:11: error: cannot use dot operator on a type\nphonetable.back().pattern2 = \"\";\n          ^\naffixmgr.cxx:3979:11: error: cannot use dot operator on a type\nphonetable.back().pattern3 = \"\";\n          ^\naffixmgr.cxx:3980:11: error: cannot use dot operator on a type\nphonetable.init_hash();\n          ^\n17 errors generated.\nmake[3]: *** [Makefile:517: affixmgr.lo] Error 1\nmake[3]: *** Waiting for unfinished jobs....\nmake[2]: *** [Makefile:381: all-recursive] Error 1\nmake[1]: *** [Makefile:488: all-recursive] Error 1\nmake: *** [Makefile:397: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

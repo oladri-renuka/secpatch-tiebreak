@@ -1,0 +1,12 @@
+{
+ "task_id": "20800",
+ "key": "c78039459b40b5176193d",
+ "n_chars": 634,
+ "testcase_seconds": 121.4763343334198,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "nature, \"NB10\", 4) == 0)\n               ~~~~~~~~~~~~~~~  ^\nmodules/pe/pe.c:340:87: error: no member named 'Signature' in 'struct _CV_HEADER'\n    if (memcmp(codeview_header->Signature, \"RSDS\", 4) == 0 || memcmp(codeview_header->Signature, \"NB10\", 4) == 0)\n                                                                     ~~~~~~~~~~~~~~~  ^\nmodules/pe/pe.c:342:7: error: unknown type name 'PCV_HEADER_PDB'; did you mean 'PCV_HEADER'?\n      PCV_HEADER_PDB pdb_header = (PCV_HEADER_PDB) codeview_header;\n      ^~~~~~~~~~~~~~\n      PCV_HEADER\n./include/yara/pe.h:491:15: note: 'PCV_HEADER' declared here\n} CV_HEADER, *PCV_HEADER;\n              ^\nmodules/pe/pe.c:342:36: error: use of undeclared identifier 'PCV_HEADER_PDB'\n      PCV_HEADER_PDB pdb_header = (PCV_HEADER_PDB) codeview_header;\n                                   ^\nmodules/pe/pe.c:344:45: error: no member named 'PdbFileNameLen' in 'struct _CV_HEADER'\n      pdb_path_len = yr_le32toh(pdb_header->PdbFileNameLen);\n                                ~~~~~~~~~~  ^\n./include/yara/endian.h:93:24: note: expanded from macro 'yr_le32toh'\n#define yr_le32toh(x) (x)\n                       ^\nmodules/pe/pe.c:350:40: error: no member named 'PdbFileName' in 'struct _CV_HEADER'\n          memcpy(pdb_path, pdb_header->PdbFileName, pdb_path_len);\n                           ~~~~~~~~~~  ^\n6 errors generated.\nmake[2]: *** [modules/pe/pe.lo] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [all] Error 2\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

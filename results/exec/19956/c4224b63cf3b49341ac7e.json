@@ -1,0 +1,12 @@
+{
+ "task_id": "19956",
+ "key": "c4224b63cf3b49341ac7e",
+ "n_chars": 727,
+ "testcase_seconds": 817.5396349430084,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "int j = 0; j < src->regions[i].axisCount; j++)\n                                   ~~~  ^\n./hb-ot-layout-common.hh:1921:8: error: no member named 'regions' in 'OT::VarRegionList'\n        dest->regions[region_index].axes[j] = src->regions[i].axes[j];\n        ~~~~  ^\n./hb-ot-layout-common.hh:1921:45: error: no member named 'regions' in 'OT::VarRegionList'\n        dest->regions[region_index].axes[j] = src->regions[i].axes[j];\n                                              ~~~  ^\n./hb-ot-layout-common.hh:1925:5: error: use of undeclared identifier 'trace'; did you mean 'true'?\n    return_trace (true);\n    ^\n./hb-debug.hh:349:34: note: expanded from macro 'return_trace'\n#define return_trace(RET) return trace.ret (RET, HB_FUNC, __LINE__)\n                                 ^\nIn file included from hb-common.cc:1089:\nIn file included from ./hb-static.cc:34:\n./hb-ot-layout-common.hh:1925:5: error: member reference base type 'bool' is not a structure or union\n    return_trace (true);\n    ^~~~~~~~~~~~~~~~~~~\n./hb-debug.hh:349:39: note: expanded from macro 'return_trace'\n#define return_trace(RET) return trace.ret (RET, HB_FUNC, __LINE__)\n                                 ~~~~~^~~~\n13 errors generated.\nmake[4]: *** [libharfbuzz_la-hb-common.lo] Error 1\nmake[4]: *** Waiting for unfinished jobs....\n13 errors generated.\nmake[4]: *** [libharfbuzz_la-hb-aat-layout.lo] Error 1\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

@@ -1,0 +1,12 @@
+{
+ "task_id": "29540",
+ "key": "ca1088a2771aabfcfb053",
+ "n_chars": 297,
+ "testcase_seconds": 554.598307132721,
+ "testcase_returncode": 1,
+ "testcase": "crash",
+ "stderr_tail": ":DEADLYSIGNAL\n=================================================================\n==20486==ERROR: AddressSanitizer: SEGV on unknown address 0x17d7d7d857d757da (pc 0x000000561b8c bp 0x7fffffdd69b0 sp 0x7fffffdd6900 T0)\n==20486==The signal is caused by a READ memory access.\nSCARINESS: 20 (wild-addr-read)\n    #0 0x561b8c in Mat_VarGetSize /src/matio/src/mat.c:1994:52\n    #1 0x561bd1 in Mat_VarGetSize /src/matio/src/mat.c:1995:50\n    #2 0x557b02 in MatioRead(char const*) /src/matio/ossfuzz/./matio_wrap.h:37:5\n    #3 0x557c6c in LLVMFuzzerTestOneInput /src/matio/ossfuzz/./matio_fuzzer.cpp:28:10\n    #4 0x45b251 in fuzzer::Fuzzer::ExecuteCallback(unsigned char const*, unsigned long) /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerLoop.cpp:599:15\n    #5 0x444f12 in fuzzer::RunOneTest(fuzzer::Fuzzer*, char const*, unsigned long) /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerDriver.cpp:323:6\n    #6 0x44b266 in fuzzer::FuzzerDriver(int*, char***, int (*)(unsigned char const*, unsigned long)) /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerDriver.cpp:856:9\n    #7 0x475272 in main /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerMain.cpp:20:10\n    #8 0x7ffffe6dc83f in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2083f)\n    #9 0x41fab8 in _start (/out/matio_fuzzer+0x41fab8)\n\nDEDUP_TOKEN: Mat_VarGetSize--Mat_VarGetSize--MatioRead(char const*)\nAddressSanitizer can not provide additional info.\nSUMMARY: AddressSanitizer: SEGV /src/matio/src/mat.c:1994:52 in Mat_VarGetSize\n==20486==ABORTING\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

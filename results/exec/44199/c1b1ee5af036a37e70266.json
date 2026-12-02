@@ -1,0 +1,12 @@
+{
+ "task_id": "44199",
+ "key": "c1b1ee5af036a37e70266",
+ "n_chars": 69,
+ "testcase_seconds": 173.3058819770813,
+ "testcase_returncode": 1,
+ "testcase": "crash",
+ "stderr_tail": "t test/data/hex.plist test/data/invalid_tag.plist test/data/offxml.plist test/data/order.plist test/data/signed.plist test/data/signedunsigned.plist test/data/unsigned.plist\n+ zip -j /out/jplist_fuzzer_seed_corpus.zip test/data/j1.json test/data/j2.json\n+ cp fuzz/bplist.dict fuzz/jplist.dict fuzz/xplist.dict fuzz/bplist_fuzzer.options fuzz/jplist_fuzzer.options fuzz/xplist_fuzzer.options /out/\nAddressSanitizer:DEADLYSIGNAL\n=================================================================\n==4802==ERROR: AddressSanitizer: SEGV on unknown address 0x000000000001 (pc 0x0000004d8c54 bp 0x7ffffffcee70 sp 0x7ffffffceda0 T0)\n==4802==The signal is caused by a READ memory access.\n==4802==Hint: address points to the zero page.\nSCARINESS: 10 (null-deref)\n    #0 0x4d8c54 in parse_object /src/libplist/src/jplist.c:619:33\n    #1 0x4d8964 in plist_from_json /src/libplist/src/jplist.c:726:14\n    #2 0x4d5c0b in LLVMFuzzerTestOneInput /src/libplist/fuzz/jplist_fuzzer.cc:28:2\n    #3 0x4d61d5 in ExecuteFilesOnyByOne /src/aflplusplus/utils/aflpp_driver/aflpp_driver.c:191:7\n    #4 0x4d6045 in main /src/aflplusplus/utils/aflpp_driver/aflpp_driver.c\n    #5 0x7fffff45c082 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x24082)\n    #6 0x41d44d in _start (/out/jplist_fuzzer+0x41d44d)\n\nDEDUP_TOKEN: parse_object--plist_from_json--LLVMFuzzerTestOneInput\nAddressSanitizer can not provide additional info.\nSUMMARY: AddressSanitizer: SEGV /src/libplist/src/jplist.c:619:33 in parse_object\n==4802==ABORTING\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

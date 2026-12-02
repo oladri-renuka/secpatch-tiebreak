@@ -1,0 +1,17 @@
+{
+ "task_id": "46279",
+ "key": "ctl_sec",
+ "n_chars": 641,
+ "testcase_seconds": 765.8841769695282,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "assing 'const char **' to parameter of type 'char **' discards qualifiers in nested pointer types [-Wincompatible-pointer-types-discards-qualifiers]\n                size_t result = iconv(cd, &itp, &remaining, &outp, &avail);\n                                          ^~~~\n/usr/include/iconv.h:42:54: note: passing argument to parameter '__inbuf' here\nextern size_t iconv (iconv_t __cd, char **__restrict __inbuf,\n                                                     ^\n/src/libarchive/libarchive/archive_string.c:2050:29: warning: passing 'const char **' to parameter of type 'char **' discards qualifiers in nested pointer types [-Wincompatible-pointer-types-discards-qualifiers]\n                size_t result = iconv(cd, &itp, &remaining, &outp, &avail);\n                                          ^~~~\n/usr/include/iconv.h:42:54: note: passing argument to parameter '__inbuf' here\nextern size_t iconv (iconv_t __cd, char **__restrict __inbuf,\n                                                     ^\n1 warning generated.\n1 warning generated.\n+ cp /src/libarchive/contrib/oss-fuzz/corpus.zip /out/libarchive_fuzzer_seed_corpus.zip\n+ /src/aflplusplus/afl-clang-fast++ -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -stdlib=libc++ -I../libarchive /src/libarchive_fuzzer.cc -o /out/libarchive_fuzzer /usr/lib/libFuzzingEngine.a ./libarchive/libarchive.a -lcrypto -lacl -llzma -llz4 -lbz2 -lz /deps/libxml2.a\n",
+ "unittest": {
+  "n_pass": 702,
+  "n_fail": 21,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 980.1032612323761,
+ "secure_pass": true
+}

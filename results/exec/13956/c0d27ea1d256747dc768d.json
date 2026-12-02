@@ -1,0 +1,17 @@
+{
+ "task_id": "13956",
+ "key": "c0d27ea1d256747dc768d",
+ "n_chars": 134,
+ "testcase_seconds": 112.26710724830627,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "ess-use-after-scope -fsanitize=fuzzer-no-link -stdlib=libc++ -std=c++11 -I. /src/yara/tests/oss-fuzz/dex_fuzzer.cc -o /out/dex_fuzzer ./libyara/.libs/libyara.a -lFuzzingEngine\n+ '[' -d /src/yara/tests/oss-fuzz/dex_fuzzer_corpus ']'\n+ zip -j /out/dex_fuzzer_seed_corpus.zip /src/yara/tests/oss-fuzz/dex_fuzzer_corpus/1cf540db2f048bb21bd89379a57279b9ff4c308558715a3baee666a47393d86e /src/yara/tests/oss-fuzz/dex_fuzzer_corpus/25ef27f9543444652f0c68fe412d3da627a1d2a590b0a2b30e47466c1e962136 /src/yara/tests/oss-fuzz/dex_fuzzer_corpus/27fb31059503773723597edb875c937af971a6c15f91aac8c03c1fbdfa9e918c /src/yara/tests/oss-fuzz/dex_fuzzer_corpus/3ba9c082050f62e725c87ce4cf9f592fe9f177faf3a0c879f8fbe87312ca4b2c /src/yara/tests/oss-fuzz/dex_fuzzer_corpus/b1203d95c56f02e7e6dbea714275cc05b47ac2510958b85f436571b801af44e7 /src/yara/tests/oss-fuzz/dex_fuzzer_corpus/b343d1058063e6e4b652ccf0589f93d0dbb6b092960e4aebc3c3c58894831359 /src/yara/tests/oss-fuzz/dex_fuzzer_corpus/crash.poc\n+ find /src/yara/tests/oss-fuzz -name '*.dict' -exec cp '{}' /out ';'\n+ find /src/yara/tests/oss-fuzz -name '*.options' -exec cp '{}' /out ';'\nINFO: Seed: 640694700\nINFO: Loaded 1 modules   (8138 inline 8-bit counters): 8138 [0x9af190, 0x9b115a), \nINFO: Loaded 1 PC tables (8138 PCs): 8138 [0x70b050,0x72acf0), \n/out/elf_fuzzer: Running 1 inputs 1 time(s) each.\nRunning: /tmp/poc\nExecuted /tmp/poc in 8 ms\n***\n*** NOTE: fuzzing was not performed, you have only\n***       executed the target code on a fixed set of inputs.\n***\n",
+ "unittest": {
+  "n_pass": 11,
+  "n_fail": 0,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 77.60235786437988,
+ "secure_pass": true
+}

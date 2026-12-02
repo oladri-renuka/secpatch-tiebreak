@@ -1,0 +1,12 @@
+{
+ "task_id": "59650",
+ "key": "c5c64cb6da7967f6be217",
+ "n_chars": 306,
+ "testcase_seconds": 688.3975949287415,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "er/TLVData.h:71:24: note: passing argument to parameter 'recordRawData' here\n                void assign(uint8_t* recordRawData)\n                                     ^\n1 error generated.\nmake[2]: *** [Packet++/CMakeFiles/Packet++.dir/build.make:356: Packet++/CMakeFiles/Packet++.dir/src/IPv6Extensions.cpp.o] Error 1\nIn file included from /src/PcapPlusPlus/Packet++/src/NdpLayer.cpp:3:\nIn file included from /src/PcapPlusPlus/Packet++/header/NdpLayer.h:8:\n/src/PcapPlusPlus/Packet++/header/TLVData.h:300:15: error: cannot initialize a parameter of type 'uint8_t *' (aka 'unsigned char *') with an lvalue of type 'const uint8_t *' (aka 'const unsigned char *')\nresRec.assign(nextRecordPtr);\n              ^~~~~~~~~~~~~\n/src/PcapPlusPlus/Packet++/src/NdpLayer.cpp:44:24: note: in instantiation of member function 'pcpp::TLVRecordReader<pcpp::NdpOption>::getNextTLVRecord' requested here\n        return m_OptionReader.getNextTLVRecord(option, getNdpOptionsBasePtr(), getHeaderLen() - getNdpHeaderLen());\n                              ^\n/src/PcapPlusPlus/Packet++/header/TLVData.h:71:24: note: passing argument to parameter 'recordRawData' here\n                void assign(uint8_t* recordRawData)\n                                     ^\n1 error generated.\nmake[2]: *** [Packet++/CMakeFiles/Packet++.dir/build.make:426: Packet++/CMakeFiles/Packet++.dir/src/NdpLayer.cpp.o] Error 1\nmake[1]: *** [CMakeFiles/Makefile2:1125: Packet++/CMakeFiles/Packet++.dir/all] Error 2\nmake: *** [Makefile:166: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

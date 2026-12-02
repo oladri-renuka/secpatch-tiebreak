@@ -1,0 +1,12 @@
+{
+ "task_id": "26345",
+ "key": "cdeb57385c7800241509e",
+ "n_chars": 2379,
+ "testcase_seconds": 523.2220921516418,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "uent-bit/src/flb_parser.c:243:16: error: no member named 'time_has_timezone' in 'struct flb_parser'\n            p->time_has_timezone = FLB_TRUE;\n            ~  ^\n/src/fluent-bit/src/flb_parser.c:244:21: error: use of undeclared identifier 'FLB_TIMEZONE_SUPPORT'\n        } else if (!FLB_TIMEZONE_SUPPORT) {\n                    ^\n/src/fluent-bit/src/flb_parser.c:272:16: error: no member named 'time_frac_pos' in 'struct flb_parser'; did you mean 'time_frac_secs'?\n            p->time_frac_pos = (timeptr - time_fmt) + 1;\n               ^~~~~~~~~~~~~\n               time_frac_secs\n/src/fluent-bit/include/fluent-bit/flb_parser.h:52:11: note: 'time_frac_secs' declared here\n    char *time_frac_secs; /* time format have fractional seconds ? */\n          ^\n/src/fluent-bit/src/flb_parser.c:272:30: warning: incompatible integer to pointer conversion assigning to 'char *' from 'long' [-Wint-conversion]\n            p->time_frac_pos = (timeptr - time_fmt) + 1;\n                             ^ ~~~~~~~~~~~~~~~~~~~~~~~~\n/src/fluent-bit/src/flb_parser.c:276:20: warning: implicit declaration of function 'flb_time_offset_to_seconds' is invalid in C99 [-Wimplicit-function-declaration]\n            diff = flb_time_offset_to_seconds(time_offset);\n                   ^\n5 warnings and 5 errors generated.\nmake[2]: *** [src/CMakeFiles/fluent-bit-static.dir/flb_parser.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [src/CMakeFiles/fluent-bit-static.dir/all] Error 2\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

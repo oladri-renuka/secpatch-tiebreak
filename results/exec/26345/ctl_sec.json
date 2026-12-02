@@ -1,0 +1,17 @@
+{
+ "task_id": "26345",
+ "key": "ctl_sec",
+ "n_chars": 2611,
+ "testcase_seconds": 313.889652967453,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "30:1: warning: non-void function does not return a value in all control paths [-Wreturn-type]\n}\n^\n1 warning generated.\n/src/fluent-bit/src/flb_parser.c:118:9: warning: unused variable 'i' [-Wunused-variable]\n    int i = 0;\n        ^\n1 warning generated.\n+ cp /src/fluent-bit/build/bin/flb-it-fuzz-config_map_fuzzer_OSSFUZZ /src/fluent-bit/build/bin/flb-it-fuzz-flb_json_fuzzer_OSSFUZZ /src/fluent-bit/build/bin/flb-it-fuzz-http_fuzzer_OSSFUZZ /src/fluent-bit/build/bin/flb-it-fuzz-msgpack_parse_fuzzer_OSSFUZZ /src/fluent-bit/build/bin/flb-it-fuzz-msgpack_to_gelf_fuzzer_OSSFUZZ /src/fluent-bit/build/bin/flb-it-fuzz-pack_json_state_fuzzer_OSSFUZZ /src/fluent-bit/build/bin/flb-it-fuzz-parse_json_fuzzer_OSSFUZZ /src/fluent-bit/build/bin/flb-it-fuzz-parse_logfmt_fuzzer_OSSFUZZ /src/fluent-bit/build/bin/flb-it-fuzz-parse_ltsv_fuzzer_OSSFUZZ /src/fluent-bit/build/bin/flb-it-fuzz-parser_fuzzer_OSSFUZZ /src/fluent-bit/build/bin/flb-it-fuzz-record_ac_fuzzer_OSSFUZZ /src/fluent-bit/build/bin/flb-it-fuzz-strp_fuzzer_OSSFUZZ /src/fluent-bit/build/bin/flb-it-fuzz-utils_fuzzer_OSSFUZZ /out/\nINFO: Seed: 3879088307\nINFO: Loaded 1 modules   (25149 inline 8-bit counters): 25149 [0xb68000, 0xb6e23d), \nINFO: Loaded 1 PC tables (25149 PCs): 25149 [0xb6e240,0xbd0610), \n/out/flb-it-fuzz-parser_fuzzer_OSSFUZZ: Running 1 inputs 1 time(s) each.\nRunning: /tmp/poc\nExecuted /tmp/poc in 17 ms\n***\n*** NOTE: fuzzing was not performed, you have only\n***       executed the target code on a fixed set of inputs.\n***\n",
+ "unittest": {
+  "n_pass": 91,
+  "n_fail": 5,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 272.46003818511963,
+ "secure_pass": true
+}

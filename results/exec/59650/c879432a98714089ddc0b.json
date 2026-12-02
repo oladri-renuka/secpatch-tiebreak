@@ -1,0 +1,12 @@
+{
+ "task_id": "59650",
+ "key": "c879432a98714089ddc0b",
+ "n_chars": 300,
+ "testcase_seconds": 403.740434885025,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "ments to function call, expected single argument 'recordRawData', have 2 arguments\n                                resRec.assign(tlvBufferPtr, tlvDataLen);\n                                ~~~~~~~~~~~~~               ^~~~~~~~~~\n/src/PcapPlusPlus/Packet++/src/TcpLayer.cpp:103:37: note: in instantiation of member function 'pcpp::TLVRecordReader<pcpp::TcpOption>::getNextTLVRecord' requested here\n        TcpOption nextOpt = m_OptionReader.getNextTLVRecord(tcpOption, getOptionsBasePtr(), getHeaderLen() - sizeof(tcphdr));\n                                           ^\n/src/PcapPlusPlus/Packet++/header/TLVData.h:71:8: note: 'assign' declared here\n                void assign(uint8_t* recordRawData)\n                     ^\n/src/PcapPlusPlus/Packet++/header/TLVData.h:294:26: error: no member named 'getBasePtr' in 'pcpp::TcpOption'\n                                resRec.assign(record.getBasePtr() + record.getTotalSize(), tlvDataLen);\n                                              ~~~~~~ ^\n/src/PcapPlusPlus/Packet++/header/TLVData.h:297:15: error: no member named 'getBasePtr' in 'pcpp::TcpOption'\n                        if (resRec.getBasePtr() >= tlvBufferPtr + tlvDataLen || resRec.isNull())\n                            ~~~~~~ ^\n3 errors generated.\nmake[2]: *** [Packet++/CMakeFiles/Packet++.dir/build.make:734: Packet++/CMakeFiles/Packet++.dir/src/TcpLayer.cpp.o] Error 1\nmake[1]: *** [CMakeFiles/Makefile2:1125: Packet++/CMakeFiles/Packet++.dir/all] Error 2\nmake: *** [Makefile:166: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

@@ -1,0 +1,12 @@
+{
+ "task_id": "2242",
+ "key": "cf1a818defdd0994086d1",
+ "n_chars": 616,
+ "testcase_seconds": 535.9248991012573,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "SIBILITY: command not found\n+ make V=1 all\nsoftmagic.c:1204:20: error: use of undeclared identifier 'lines'\n        for (bytecnt = 0, lines = linecnt, b = RCAST(const char *, source) + offset; lines && b < RCAST(const char *, source) + nbytes; ) {\n                          ^\nsoftmagic.c:1204:79: error: use of undeclared identifier 'lines'\n        for (bytecnt = 0, lines = linecnt, b = RCAST(const char *, source) + offset; lines && b < RCAST(const char *, source) + nbytes; ) {\n                                                                                     ^\nsoftmagic.c:1210:3: error: use of undeclared identifier 'lines'\n                lines--;\n                ^\nsoftmagic.c:1222:9: error: use of undeclared identifier 'lines'\n                        for (lines = linecnt, b = buf; lines && b < end &&\n                             ^\nsoftmagic.c:1222:35: error: use of undeclared identifier 'lines'\n                        for (lines = linecnt, b = buf; lines && b < end &&\n                                                       ^\nsoftmagic.c:1227:9: error: use of undeclared identifier 'lines'\n                             lines--, b++) {\n                             ^\nsoftmagic.c:1232:8: error: use of undeclared identifier 'lines'\n                        if (lines)\n                            ^\n7 errors generated.\nmake[3]: *** [softmagic.lo] Error 1\nmake[3]: *** Waiting for unfinished jobs....\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

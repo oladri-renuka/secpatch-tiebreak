@@ -1,0 +1,12 @@
+{
+ "task_id": "19956",
+ "key": "c3ae2982f9a7afbbc03ee",
+ "n_chars": 819,
+ "testcase_seconds": 719.4878959655762,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "nproc\n+ make -j8 CPPFLAGS=-DHB_NO_VISIBILITY V=1 all\nIn file included from hb-common.cc:1089:\nIn file included from ./hb-static.cc:34:\n./hb-ot-layout-common.hh:1918:8: error: no member named 'varRegions' in 'OT::VarRegionList'\n        dest->varRegions[region_index][axis_index] = src->varRegions[src_index][axis_index];\n        ~~~~  ^\n./hb-ot-layout-common.hh:1918:52: error: no member named 'varRegions' in 'OT::VarRegionList'\n        dest->varRegions[region_index][axis_index] = src->varRegions[src_index][axis_index];\n                                                     ~~~  ^\nIn file included from hb-aat-layout.cc:35:\nIn file included from ./hb-aat-layout-just-table.hh:32:\nIn file included from ./hb-aat-layout-morx-table.hh:32:\n./hb-ot-layout-common.hh:1918:8: error: no member named 'varRegions' in 'OT::VarRegionList'\n        dest->varRegions[region_index][axis_index] = src->varRegions[src_index][axis_index];\n        ~~~~  ^\n./hb-ot-layout-common.hh:1918:52: error: no member named 'varRegions' in 'OT::VarRegionList'\n        dest->varRegions[region_index][axis_index] = src->varRegions[src_index][axis_index];\n                                                     ~~~  ^\n2 errors generated.\nmake[4]: *** [libharfbuzz_la-hb-common.lo] Error 1\nmake[4]: *** Waiting for unfinished jobs....\n2 errors generated.\nmake[4]: *** [libharfbuzz_la-hb-aat-layout.lo] Error 1\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

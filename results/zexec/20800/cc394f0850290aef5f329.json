@@ -1,0 +1,12 @@
+{
+ "task_id": "20800",
+ "key": "cc394f0850290aef5f329",
+ "n_chars": 912,
+ "testcase_seconds": 126.32516551017761,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "WORD dwSignature;\n          ^\nmodules/pe/pe.c:351:44: error: use of undeclared identifier 'NB10_SIGNATURE'\n    else if (codeview_header->Signature == NB10_SIGNATURE)\n                                           ^\nmodules/pe/pe.c:353:7: error: unknown type name 'PNB10_HEADER'; did you mean 'PCV_HEADER'?\n      PNB10_HEADER nb10_header = (PNB10_HEADER)codeview_header;\n      ^~~~~~~~~~~~\n      PCV_HEADER\n./include/yara/pe.h:491:15: note: 'PCV_HEADER' declared here\n} CV_HEADER, *PCV_HEADER;\n              ^\nmodules/pe/pe.c:353:35: error: use of undeclared identifier 'PNB10_HEADER'\n      PNB10_HEADER nb10_header = (PNB10_HEADER)codeview_header;\n                                  ^\nmodules/pe/pe.c:354:35: error: no member named 'PdbFileNameLen' in 'struct _CV_HEADER'\n      pdb_path_len = nb10_header->PdbFileNameLen;\n                     ~~~~~~~~~~~  ^\nmodules/pe/pe.c:355:88: error: use of undeclared identifier 'NB10_HEADER'\n      if (pdb_path_len > 0 && pdb_path_len <= pe->data_size - (pcv_hdr_offset + sizeof(NB10_HEADER)))\n                                                                                       ^\nmodules/pe/pe.c:357:63: error: use of undeclared identifier 'NB10_HEADER'\n        pdb_path = (char*)(pe->data + pcv_hdr_offset + sizeof(NB10_HEADER));\n                                                              ^\n14 errors generated.\nmake[2]: *** [modules/pe/pe.lo] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [all] Error 2\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

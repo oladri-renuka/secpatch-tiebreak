@@ -1,0 +1,12 @@
+{
+ "task_id": "11714",
+ "key": "cd965d22a2e03f51ff9d5",
+ "n_chars": 878,
+ "testcase_seconds": 346.6637818813324,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": " or\ntest/api/Makefile.am:58: library has 'test_subset_codepoints' as canonical name (possible typo)\ntest/subset/data/Makefile.am:8: warning: EXTRA_DIST multiply defined in condition TRUE ...\ntest/subset/data/Makefile.am:4: ... 'EXTRA_DIST' previously defined here\nautoreconf: Leaving directory `.'\n+ ./configure --enable-static --disable-shared\n+ make clean\n++ nproc\n+ make -j8 CPPFLAGS=-DHB_NO_VISIBILITY V=1 all\nar: `u' modifier ignored since `D' is the default (see `U')\nIn file included from hb-ot-cff2-table.cc:28:\n./hb-cff2-interp-cs.hh:240:10: error: no member named 'vector' in namespace 'std'\n    std::vector<int> blend_values;\n    ~~~~~^\n./hb-cff2-interp-cs.hh:240:20: error: expected '(' for function-style cast or type construction\n    std::vector<int> blend_values;\n                ~~~^\n./hb-cff2-interp-cs.hh:240:22: error: use of undeclared identifier 'blend_values'\n    std::vector<int> blend_values;\n                     ^\n./hb-cff2-interp-cs.hh:242:9: error: use of undeclared identifier 'blend_values'\n        blend_values.push_back(interp_env.argStack.pop_int());\n        ^\n./hb-cff2-interp-cs.hh:246:23: error: use of undeclared identifier 'blend_values'\n    param.apply_blend(blend_values, numeric_value);\n                      ^\n5 errors generated.\nmake[4]: *** [libharfbuzz_la-hb-ot-cff2-table.lo] Error 1\nmake[4]: *** Waiting for unfinished jobs....\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

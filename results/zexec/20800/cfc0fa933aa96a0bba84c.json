@@ -1,0 +1,12 @@
+{
+ "task_id": "20800",
+ "key": "cfc0fa933aa96a0bba84c",
+ "n_chars": 758,
+ "testcase_seconds": 125.40676879882812,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "           ^~~~~~~~~\n                                         dwSignature\n./include/yara/endian.h:93:24: note: expanded from macro 'yr_le32toh'\n#define yr_le32toh(x) (x)\n                       ^\n./include/yara/pe.h:489:11: note: 'dwSignature' declared here\n    DWORD dwSignature;\n          ^\nmodules/pe/pe.c:352:56: error: use of undeclared identifier 'CV_RSDS_PDB'\n    else if (yr_le32toh(codeview_header->Signature) == CV_RSDS_PDB)\n                                                       ^\nmodules/pe/pe.c:354:7: error: use of undeclared identifier 'PDB_20_HEADER'\n      PDB_20_HEADER* pdb20_header = (PDB_20_HEADER*) (codeview_header + 1);\n      ^\nmodules/pe/pe.c:354:22: error: use of undeclared identifier 'pdb20_header'\n      PDB_20_HEADER* pdb20_header = (PDB_20_HEADER*) (codeview_header + 1);\n                     ^\nmodules/pe/pe.c:354:52: error: expected expression\n      PDB_20_HEADER* pdb20_header = (PDB_20_HEADER*) (codeview_header + 1);\n                                                   ^\nmodules/pe/pe.c:354:38: error: use of undeclared identifier 'PDB_20_HEADER'\n      PDB_20_HEADER* pdb20_header = (PDB_20_HEADER*) (codeview_header + 1);\n                                     ^\nmodules/pe/pe.c:355:18: error: use of undeclared identifier 'pdb20_header'\n      pdb_path = pdb20_header->PdbFileName;\n                 ^\n14 errors generated.\nmake[2]: *** [modules/pe/pe.lo] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [all] Error 2\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

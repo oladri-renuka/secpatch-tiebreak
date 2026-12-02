@@ -1,0 +1,12 @@
+{
+ "task_id": "51105",
+ "key": "c61ac0b37e7f28c333a09",
+ "n_chars": 2868,
+ "testcase_seconds": 216.36329197883606,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "able.back().pattern2.resize(slash_pos);\n                    ^\naffixmgr.cxx:3956:21: error: cannot use dot operator on a type\n          phonetable.back().cond2 = pHMgr->decode_flag(chunk);\n                    ^\naffixmgr.cxx:3961:19: error: cannot use dot operator on a type\n        phonetable.back().pattern3.assign(start_piece, iter);\n                  ^\naffixmgr.cxx:3962:9: error: use of undeclared identifier 'simplified'; did you mean 'simplifiedcpd'?\n        simplified = 1;\n        ^~~~~~~~~~\n        simplifiedcpd\n./affixmgr.hxx:131:7: note: 'simplifiedcpd' declared here\n  int simplifiedcpd;\n      ^\naffixmgr.cxx:3973:15: error: cannot use dot operator on a type\nif (phonetable.size() != static_cast<size_t>(numphone)) {\n              ^\naffixmgr.cxx:3979:11: error: cannot use dot operator on a type\nphonetable.push_back(patentry());\n          ^\naffixmgr.cxx:3980:11: error: cannot use dot operator on a type\nphonetable.back().pattern = \"\";\n          ^\naffixmgr.cxx:3981:11: error: cannot use dot operator on a type\nphonetable.back().pattern2 = \"\";\n          ^\naffixmgr.cxx:3982:11: error: cannot use dot operator on a type\nphonetable.back().pattern3 = \"\";\n          ^\nfatal error: too many errors emitted, stopping now [-ferror-limit=]\n20 errors generated.\nmake[3]: *** [Makefile:517: affixmgr.lo] Error 1\nmake[3]: *** Waiting for unfinished jobs....\nmake[2]: *** [Makefile:381: all-recursive] Error 1\nmake[1]: *** [Makefile:488: all-recursive] Error 1\nmake: *** [Makefile:397: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

@@ -1,0 +1,12 @@
+{
+ "task_id": "20800",
+ "key": "cd63060a67516efc03e0d",
+ "n_chars": 432,
+ "testcase_seconds": 119.72242450714111,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "                   dwSignature\n./include/yara/endian.h:93:24: note: expanded from macro 'yr_le32toh'\n#define yr_le32toh(x) (x)\n                       ^\n./include/yara/pe.h:489:11: note: 'dwSignature' declared here\n    DWORD dwSignature;\n          ^\nmodules/pe/pe.c:340:51: error: use of undeclared identifier 'CV_SIGNATURE_PDB70'\n    if (yr_le32toh(codeview_header->Signature) == CV_SIGNATURE_PDB70)\n                                                  ^\nmodules/pe/pe.c:342:7: error: unknown type name 'PDB70_HEADER'; did you mean 'PCV_HEADER'?\n      PDB70_HEADER* pdb70_header = (PDB70_HEADER*) codeview_header;\n      ^~~~~~~~~~~~\n      PCV_HEADER\n./include/yara/pe.h:491:15: note: 'PCV_HEADER' declared here\n} CV_HEADER, *PCV_HEADER;\n              ^\nmodules/pe/pe.c:342:50: error: expected expression\n      PDB70_HEADER* pdb70_header = (PDB70_HEADER*) codeview_header;\n                                                 ^\nmodules/pe/pe.c:342:37: error: use of undeclared identifier 'PDB70_HEADER'\n      PDB70_HEADER* pdb70_header = (PDB70_HEADER*) codeview_header;\n                                    ^\nmodules/pe/pe.c:343:39: error: member reference base type 'PCV_HEADER' (aka 'struct _CV_HEADER *') is not a structure or union\n      pdb_path = (char*) (pdb70_header->PdbFileName);\n                          ~~~~~~~~~~~~^ ~~~~~~~~~~~\n6 errors generated.\nmake[2]: *** [modules/pe/pe.lo] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [all] Error 2\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

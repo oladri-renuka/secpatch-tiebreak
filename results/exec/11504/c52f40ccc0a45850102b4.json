@@ -1,0 +1,12 @@
+{
+ "task_id": "11504",
+ "key": "c52f40ccc0a45850102b4",
+ "n_chars": 384,
+ "testcase_seconds": 497.13465094566345,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "rom 'const unsigned char *' to 'unsigned short *' increases required alignment from 1 to 2 [-Wcast-align]\n    unsigned short* in = (unsigned short*) inb;\n                         ^~~~~~~~~~~~~~~~~~~~~\nencoding.c:824:27: warning: cast from 'unsigned char *' to 'unsigned short *' increases required alignment from 1 to 2 [-Wcast-align]\n    unsigned short* out = (unsigned short*) outb;\n                          ^~~~~~~~~~~~~~~~~~~~~~\n4 warnings generated.\nxmlIO.c:3771:36: warning: unused parameter 'ctxt' [-Wunused-parameter]\nxmlCheckHTTPInput(xmlParserCtxtPtr ctxt, xmlParserInputPtr ret) {\n                                   ^\n1 warning generated.\nSAX2.c:2263:1: warning: implicit declaration of function 'xmlNodeBlankNodes' is invalid in C99 [-Wimplicit-function-declaration]\nxmlNodeBlankNodes(ret);\n^\nSAX2.c:2263:1: warning: this function declaration is not a prototype [-Wstrict-prototypes]\n2 warnings generated.\nar: `u' modifier ignored since `D' is the default (see `U')\nar: `u' modifier ignored since `D' is the default (see `U')\n./.libs/libxml2.so: undefined reference to `xmlNodeBlankNodes'\n./.libs/libxml2.so: undefined reference to `xmlNodeBlankNodes'\nclang-8: clang-8: errorerror: : linker command failed with exit code 1 (use -v to see invocation)linker command failed with exit code 1 (use -v to see invocation)\n\nmake[2]: *** [xmllint] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[2]: *** [xmlcatalog] Error 1\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

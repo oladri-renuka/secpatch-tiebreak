@@ -1,0 +1,12 @@
+{
+ "task_id": "13736",
+ "key": "c6e7eb2cfe82f5b266e18",
+ "n_chars": 621,
+ "testcase_seconds": 464.4189441204071,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "inery.hh:590:9: note: candidate template ignored: invalid explicitly-specified argument for template parameter 'Type'\n  Type *allocate_size (unsigned int size)\n        ^\n1 error generated.\nmake[4]: *** [libharfbuzz_la-hb-ot-cff2-table.lo] Error 1\nIn file included from hb-ot-font.cc:37:\nIn file included from ./hb-ot-cff1-table.hh:31:\n./hb-ot-cff-common.hh:520:45: error: no matching member function for call to 'allocate_size'\nunsigned int *offsets = (unsigned int *) c->allocate_size<4> (fdCount);\n                                         ~~~^~~~~~~~~~~~~~~~\n./hb-machinery.hh:590:9: note: candidate template ignored: invalid explicitly-specified argument for template parameter 'Type'\n  Type *allocate_size (unsigned int size)\n        ^\nIn file included from hb-ot-face.cc:31:\nIn file included from ./hb-ot-cff1-table.hh:31:\n./hb-ot-cff-common.hh:520:45: error: no matching member function for call to 'allocate_size'\nunsigned int *offsets = (unsigned int *) c->allocate_size<4> (fdCount);\n                                         ~~~^~~~~~~~~~~~~~~~\n./hb-machinery.hh:590:9: note: candidate template ignored: invalid explicitly-specified argument for template parameter 'Type'\n  Type *allocate_size (unsigned int size)\n        ^\n1 error generated.\nmake[4]: *** [libharfbuzz_la-hb-ot-font.lo] Error 1\n1 error generated.\nmake[4]: *** [libharfbuzz_la-hb-ot-face.lo] Error 1\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

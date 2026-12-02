@@ -1,0 +1,12 @@
+{
+ "task_id": "19466",
+ "key": "c3e35acbbdbbce468936f",
+ "n_chars": 1401,
+ "testcase_seconds": 477.68832898139954,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "ssing\nconfigure.ac:7: installing './compile'\nconfigure.ac:5: installing './missing'\nfuzz/Makefile.am: installing './depcomp'\nautoreconf: Leaving directory `.'\nconfigure: WARNING: you should use --build, --host, --target\n+ ./configure --enable-fuzztargets\n+ make\nprotocols/tls.c:409:5: error: use of undeclared identifier 'extension_id'\nif (extension_id == 0) {\n    ^\nprotocols/tls.c:410:38: error: use of undeclared identifier 'offset'\n  server_name_len = (packet->payload[offset + 5] << 8) + packet->payload[offset + 6];\n                                     ^\nprotocols/tls.c:410:74: error: use of undeclared identifier 'offset'\n  server_name_len = (packet->payload[offset + 5] << 8) + packet->payload[offset + 6];\n                                                                         ^\nprotocols/tls.c:413:8: error: use of undeclared identifier 'offset'\n  if ((offset + 7 + server_name_len) < packet->payload_packet_len) {\n       ^\nprotocols/tls.c:414:50: error: use of undeclared identifier 'offset'\n    strncpy(server_name, (char*)&packet->payload[offset + 7], server_name_len);\n                                                 ^\nprotocols/tls.c:418:9: warning: implicit declaration of function 'ndpi_is_valid_hostname_or_ip' is invalid in C99 [-Wimplicit-function-declaration]\n    if (ndpi_is_valid_hostname_or_ip(server_name)) {\n        ^\n1 warning and 5 errors generated.\nmake[1]: *** [protocols/tls.o] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

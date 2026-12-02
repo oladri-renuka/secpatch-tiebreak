@@ -1,0 +1,12 @@
+{
+ "task_id": "20800",
+ "key": "cd1d3b0733d7dae19df3e",
+ "n_chars": 957,
+ "testcase_seconds": 121.43527626991272,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "                                                                     ^\nmodules/pe/pe.c:351:27: error: no member named 'Signature' in 'struct _CV_HEADER'; did you mean 'dwSignature'?\nelse if (codeview_header->Signature == CV4_SIGNATURE)\n                          ^~~~~~~~~\n                          dwSignature\n./include/yara/pe.h:489:11: note: 'dwSignature' declared here\n    DWORD dwSignature;\n          ^\nmodules/pe/pe.c:351:40: error: use of undeclared identifier 'CV4_SIGNATURE'\nelse if (codeview_header->Signature == CV4_SIGNATURE)\n                                       ^\nmodules/pe/pe.c:353:5: error: use of undeclared identifier 'PCV4_CODEVIEW_SIGNATURE'\n    PCV4_CODEVIEW_SIGNATURE cv4_codeview = (PCV4_CODEVIEW_SIGNATURE)codeview_header;\n    ^\nmodules/pe/pe.c:354:27: error: use of undeclared identifier 'cv4_codeview'\n    pdb_path_len = strlen(cv4_codeview->PdbFileName);\n                          ^\nmodules/pe/pe.c:355:85: error: use of undeclared identifier 'CV4_CODEVIEW_SIGNATURE'\n    if (pdb_path_len > 0 && pdb_path_len <= pe->data_size - pcv_hdr_offset - sizeof(CV4_CODEVIEW_SIGNATURE))\n                                                                                    ^\nmodules/pe/pe.c:357:20: error: use of undeclared identifier 'cv4_codeview'\n        pdb_path = cv4_codeview->PdbFileName;\n                   ^\n14 errors generated.\nmake[2]: *** [modules/pe/pe.lo] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [all] Error 2\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

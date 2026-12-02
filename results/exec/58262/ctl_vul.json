@@ -1,0 +1,12 @@
+{
+ "task_id": "58262",
+ "key": "ctl_vul",
+ "n_chars": 460,
+ "testcase_seconds": 592.981232881546,
+ "testcase_returncode": 1,
+ "testcase": "crash",
+ "stderr_tail": "/llvm-project/compiler-rt/lib/asan/asan_interceptors_memintrinsics.cpp:22:3 in __asan_memcpy\nShadow bytes around the buggy address:\n  0x0c047fff9210: fa fa fd fa fa fa fd fd fa fa fd fd fa fa fd fd\n  0x0c047fff9220: fa fa fd fd fa fa fd fd fa fa fd fd fa fa fd fd\n  0x0c047fff9230: fa fa fd fd fa fa fd fd fa fa fd fd fa fa fd fd\n  0x0c047fff9240: fa fa fd fd fa fa fd fd fa fa fd fd fa fa fd fd\n  0x0c047fff9250: fa fa fd fa fa fa 00 05 fa fa 00 06 fa fa fd fa\n=>0x0c047fff9260: fa fa 07 fa fa fa 00 06 fa fa[01]fa fa fa 00 00\n  0x0c047fff9270: fa fa 00 00 fa fa 00 00 fa fa 00 00 fa fa 04 fa\n  0x0c047fff9280: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x0c047fff9290: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x0c047fff92a0: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x0c047fff92b0: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\nShadow byte legend (one shadow byte represents 8 application bytes):\n  Addressable:           00\n  Partially addressable: 01 02 03 04 05 06 07 \n  Heap left redzone:       fa\n  Freed heap region:       fd\n  Stack left redzone:      f1\n  Stack mid redzone:       f2\n  Stack right redzone:     f3\n  Stack after return:      f5\n  Stack use after scope:   f8\n  Global redzone:          f9\n  Global init order:       f6\n  Poisoned by user:        f7\n  Container overflow:      fc\n  Array cookie:            ac\n  Intra object redzone:    bb\n  ASan internal:           fe\n  Left alloca redzone:     ca\n  Right alloca redzone:    cb\n==20914==ABORTING\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

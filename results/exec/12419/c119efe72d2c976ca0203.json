@@ -1,0 +1,17 @@
+{
+ "task_id": "12419",
+ "key": "c119efe72d2c976ca0203",
+ "n_chars": 332,
+ "testcase_seconds": 199.3561909198761,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "E_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -fsanitize-coverage=trace-pc-guard -stdlib=libc++ -std=c++11 -Iinclude/ /src/libxml2_xml_read_memory_fuzzer.cc -o /out/libxml2_xml_read_memory_fuzzer -lFuzzingEngine .libs/libxml2.a\n+ cp /src/xml.dict /out/libxml2_xml_read_memory_fuzzer.dict\n+ cp /out/xml_seed_corpus.zip /out/libxml2_xml_read_memory_fuzzer_seed_corpus.zip\n+ for fuzzer in libxml2_xml_read_memory_fuzzer libxml2_xml_reader_for_file_fuzzer\n+ clang++ -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -fsanitize-coverage=trace-pc-guard -stdlib=libc++ -std=c++11 -Iinclude/ /src/libxml2_xml_reader_for_file_fuzzer.cc -o /out/libxml2_xml_reader_for_file_fuzzer -lFuzzingEngine .libs/libxml2.a\n+ cp /src/xml.dict /out/libxml2_xml_reader_for_file_fuzzer.dict\n+ cp /out/xml_seed_corpus.zip /out/libxml2_xml_reader_for_file_fuzzer_seed_corpus.zip\n======================= INFO =========================\nThis binary is built for AFL-fuzz.\nTo run the target function on individual input(s) execute this:\n  /out/libxml2_xml_reader_for_file_fuzzer < INPUT_FILE\nor\n  /out/libxml2_xml_reader_for_file_fuzzer INPUT_FILE1 [INPUT_FILE2 ... ]\nTo fuzz with afl-fuzz execute this:\n  afl-fuzz [afl-flags] /out/libxml2_xml_reader_for_file_fuzzer [-N]\nafl-fuzz will run N iterations before re-spawning the process (default: 1000)\n======================================================\n",
+ "unittest": {
+  "n_pass": 46,
+  "n_fail": 0,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 261.0741271972656,
+ "secure_pass": true
+}

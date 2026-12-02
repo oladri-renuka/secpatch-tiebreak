@@ -1,0 +1,12 @@
+{
+ "task_id": "11714",
+ "key": "cd6cade439db57111ff23",
+ "n_chars": 388,
+ "testcase_seconds": 398.1389639377594,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "gnored since `D' is the default (see `U')\nIn file included from hb-ot-cff2-table.cc:28:\n./hb-cff2-interp-cs.hh:237:53: error: no member named 'pop_float' in 'CFF::ArgStack<CFF::BlendArg>'\n            float blend_value = interp_env.argStack.pop_float();\n                                ~~~~~~~~~~~~~~~~~~~ ^\n./hb-cff2-interp-cs.hh:238:19: error: no member named 'blend_array' in 'ExtentsParam'\n            param.blend_array[j] += blend_value * param.default_values[j];\n            ~~~~~ ^\n./hb-cff2-interp-cs.hh:214:9: note: in instantiation of member function 'CFF::CFF2CSOpSet<CFF2CSOpSet_Extents, ExtentsParam, CFF2PathProcs_Extents>::process_blend' requested here\n        OPSET::process_blend (env, param);\n               ^\n./hb-cff-interp-cs-common.hh:888:14: note: in instantiation of member function 'CFF::CFF2CSOpSet<CFF2CSOpSet_Extents, ExtentsParam, CFF2PathProcs_Extents>::process_op' requested here\n      OPSET::process_op (SUPER::env.fetch_op (), SUPER::env, param);\n             ^\nhb-ot-cff2-table.cc:112:25: note: in instantiation of member function 'CFF::CSInterpreter<CFF::CFF2CSInterpEnv, CFF2CSOpSet_Extents, ExtentsParam>::interpret' requested here\n  if (unlikely (!interp.interpret (param))) return false;\n                        ^\n2 errors generated.\nmake[4]: *** [libharfbuzz_la-hb-ot-cff2-table.lo] Error 1\nmake[4]: *** Waiting for unfinished jobs....\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

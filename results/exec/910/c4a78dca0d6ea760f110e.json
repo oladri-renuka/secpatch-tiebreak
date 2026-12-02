@@ -1,0 +1,12 @@
+{
+ "task_id": "910",
+ "key": "c4a78dca0d6ea760f110e",
+ "n_chars": 498,
+ "testcase_seconds": 367.4459071159363,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "ccef0b54c9f4167d95088d4727985133c52'.\n\nYou are in 'detached HEAD' state. You can look around, make experimental\nchanges and commit them, and you can discard any commits you make in this\nstate without impacting any branches by performing another checkout.\n\nIf you want to create a new branch to retain commits you create, you may\ndo so (now or later) by using -b with the checkout command again. Example:\n\n  git checkout -b <new-branch-name>\n\nHEAD is now at f9d75cc... [oss-fuzz] Fix corrupted tag detection on MPE\nar: creating /usr/lib/libFuzzingEngine.a\n+ ./configure\n++ nproc\n+ make -j8 all\ncmsio0.c:1552:31: error: no member named 'BaseType' in 'cmsTagDescriptor'\n    BaseType = TagDescriptor->BaseType;\n               ~~~~~~~~~~~~~  ^\n1 error generated.\nmake[1]: *** [cmsio0.lo] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [all-recursive] Error 1\n+ ./configure\n++ nproc\n+ make -j8 all\ncmsio0.c:1552:31: error: no member named 'BaseType' in 'cmsTagDescriptor'\n    BaseType = TagDescriptor->BaseType;\n               ~~~~~~~~~~~~~  ^\n1 error generated.\nmake[1]: *** [cmsio0.lo] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [all-recursive] Error 1\n+ ./configure\n++ nproc\n+ make -j8 all\ncmsio0.c:1552:31: error: no member named 'BaseType' in 'cmsTagDescriptor'\n    BaseType = TagDescriptor->BaseType;\n               ~~~~~~~~~~~~~  ^\n1 error generated.\nmake[1]: *** [cmsio0.lo] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

@@ -1,0 +1,17 @@
+{
+ "task_id": "43601",
+ "key": "ctl_sec",
+ "n_chars": 834,
+ "testcase_seconds": 122.17797708511353,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": ",returns-nonnull-attribute,shift,signed-integer-overflow,unreachable,vla-bound,vptr -fsanitize=fuzzer-no-link -c -Iinclude /src/cms_overwrite_transform_fuzzer.c -o /src/cms_overwrite_transform_fuzzer.o\n+ clang++ -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=array-bounds,bool,builtin,enum,float-divide-by-zero,function,integer-divide-by-zero,null,object-size,return,returns-nonnull-attribute,shift,signed-integer-overflow,unsigned-integer-overflow,unreachable,vla-bound,vptr -fno-sanitize-recover=array-bounds,bool,builtin,enum,float-divide-by-zero,function,integer-divide-by-zero,null,object-size,return,returns-nonnull-attribute,shift,signed-integer-overflow,unreachable,vla-bound,vptr -fsanitize=fuzzer-no-link -stdlib=libc++ /src/cms_overwrite_transform_fuzzer.o -o /out/cms_overwrite_transform_fuzzer -fsanitize=fuzzer src/.libs/liblcms2.a\n+ cp /src/icc.dict /src/cmsIT8_load_fuzzer.options /src/cms_overwrite_transform_fuzzer.options /src/cms_transform_fuzzer.options /out/\nINFO: Running with entropic power schedule (0xFF, 100).\nINFO: Seed: 1615879562\nINFO: Loaded 1 modules   (10615 inline 8-bit counters): 10615 [0x5d7a00, 0x5da377), \nINFO: Loaded 1 PC tables (10615 PCs): 10615 [0x554a50,0x57e1c0), \n/out/cms_overwrite_transform_fuzzer: Running 1 inputs 1 time(s) each.\nRunning: /tmp/poc\nExecuted /tmp/poc in 14 ms\n***\n*** NOTE: fuzzing was not performed, you have only\n***       executed the target code on a fixed set of inputs.\n***\n",
+ "unittest": {
+  "n_pass": 146,
+  "n_fail": 0,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 128.52244520187378,
+ "secure_pass": true
+}

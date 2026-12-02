@@ -1,0 +1,12 @@
+{
+ "task_id": "27503",
+ "key": "ctl_vul",
+ "n_chars": 12367,
+ "testcase_seconds": 340.99627208709717,
+ "testcase_returncode": 1,
+ "testcase": "crash",
+ "stderr_tail": "ccepting input from '/tmp/poc'\nUsage for fuzzing: honggfuzz -P [flags] -- /out/sndfile_fuzzer\nAddressSanitizer:DEADLYSIGNAL\n=================================================================\n==8347==ERROR: AddressSanitizer: BUS on unknown address (pc 0x0000005c2df7 bp 0x7fffffdd6c10 sp 0x7fffffdd6be8 T0)\n==8347==The signal is caused by a READ memory access.\n==8347==Hint: this fault was caused by a dereference of a high value address (see register values below).  Disassemble the provided pc to learn which register was used.\nSCARINESS: 20 (wild-addr-read)\n    #0 0x5c2df7 in __sanitizer_cov_trace_pc_indir (/out/sndfile_fuzzer+0x5c2df7)\n    #1 0x55e38e in psf_fseek /src/libsndfile/src/file_io.c:309:10\n    #2 0x4f113e in caf_read_header /src/libsndfile/src/caf.c:564:2\n    #3 0x4eefa2 in caf_open /src/libsndfile/src/caf.c:123:17\n    #4 0x4cc82d in psf_open_file /src/libsndfile/src/sndfile.c:3254:13\n    #5 0x4cd68e in sf_open_virtual /src/libsndfile/src/sndfile.c:517:9\n    #6 0x4cad7f in LLVMFuzzerTestOneInput /src/libsndfile/ossfuzz/sndfile_fuzzer.cc:120:13\n    #7 0x5bd72b in main (/out/sndfile_fuzzer+0x5bd72b)\n    #8 0x7ffffe6dc83f in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2083f)\n    #9 0x41ca98 in _start (/out/sndfile_fuzzer+0x41ca98)\n\nDEDUP_TOKEN: __sanitizer_cov_trace_pc_indir--psf_fseek--caf_read_header\nAddressSanitizer can not provide additional info.\nSUMMARY: AddressSanitizer: BUS (/out/sndfile_fuzzer+0x5c2df7) in __sanitizer_cov_trace_pc_indir\n==8347==ABORTING\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

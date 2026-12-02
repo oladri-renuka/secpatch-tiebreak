@@ -1,0 +1,12 @@
+{
+ "task_id": "32356",
+ "key": "cafe834e2e47130946e52",
+ "n_chars": 573,
+ "testcase_seconds": 171.54075574874878,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": ": no member named 'box_type_compatibility' in 'struct box_registry_entry'\nif (container->registry->box_type_compatibility && !container->registry->box_type_compatibility(container->type, a->type)) {\n                                                    ~~~~~~~~~~~~~~~~~~~  ^\n2 errors generated.\nmake[1]: *** [../config.mak:141: isomedia/box_funcs.o] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [Makefile:13: all] Error 2\n+ cd gpac\n+ ./configure --static-build '--extra-cflags=-O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope ' '--extra-ldflags=-O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope '\n+ make\nisomedia/box_funcs.c:1736:26: error: no member named 'box_type_compatibility' in 'struct box_registry_entry'\nif (container->registry->box_type_compatibility && !container->registry->box_type_compatibility(container->type, a->type)) {\n    ~~~~~~~~~~~~~~~~~~~  ^\nisomedia/box_funcs.c:1736:74: error: no member named 'box_type_compatibility' in 'struct box_registry_entry'\nif (container->registry->box_type_compatibility && !container->registry->box_type_compatibility(container->type, a->type)) {\n                                                    ~~~~~~~~~~~~~~~~~~~  ^\n2 errors generated.\nmake[1]: *** [../config.mak:141: isomedia/box_funcs.o] Error 1\nmake: *** [Makefile:13: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

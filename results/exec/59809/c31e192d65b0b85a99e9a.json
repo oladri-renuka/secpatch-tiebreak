@@ -1,0 +1,12 @@
+{
+ "task_id": "59809",
+ "key": "c31e192d65b0b85a99e9a",
+ "n_chars": 287,
+ "testcase_seconds": 564.2762188911438,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "ord<uint8_t, uint8_t>\n              ^\n2 errors generated.\n/src/PcapPlusPlus/Packet++/header/TLVData.h:264:8: error: no matching constructor for initialization of 'pcpp::IPv4Option'\nreturn TLVRecordType(type, recordPtr, length);\n       ^             ~~~~~~~~~~~~~~~~~~~~~~~\n/src/PcapPlusPlus/Packet++/src/IPv4Layer.cpp:441:24: note: in instantiation of member function 'pcpp::TLVRecordReader<pcpp::IPv4Option>::getFirstTLVRecord' requested here\n        return m_OptionReader.getFirstTLVRecord(getOptionsBasePtr(), getHeaderLen() - sizeof(iphdr));\n                              ^\n/src/PcapPlusPlus/Packet++/header/IPv4Layer.h:222:12: note: candidate constructor not viable: requires single argument 'optionRawData', but 3 arguments were provided\n                explicit IPv4Option(uint8_t* optionRawData) : TLVRecord(optionRawData) { }\n                         ^\n/src/PcapPlusPlus/Packet++/header/IPv4Layer.h:214:8: note: candidate constructor (the implicit copy constructor) not viable: requires 1 argument, but 3 were provided\n        class IPv4Option : public TLVRecord<uint8_t, uint8_t>\n              ^\nmake[2]: *** [Packet++/CMakeFiles/Packet++.dir/build.make:734: Packet++/CMakeFiles/Packet++.dir/src/TcpLayer.cpp.o] Error 1\n2 errors generated.\nmake[2]: *** [Packet++/CMakeFiles/Packet++.dir/build.make:342: Packet++/CMakeFiles/Packet++.dir/src/IPv4Layer.cpp.o] Error 1\nmake[1]: *** [CMakeFiles/Makefile2:1125: Packet++/CMakeFiles/Packet++.dir/all] Error 2\nmake: *** [Makefile:166: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

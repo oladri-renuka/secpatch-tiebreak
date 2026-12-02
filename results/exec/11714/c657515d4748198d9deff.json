@@ -1,0 +1,12 @@
+{
+ "task_id": "11714",
+ "key": "c657515d4748198d9deff",
+ "n_chars": 895,
+ "testcase_seconds": 392.01084899902344,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": ": Leaving directory `.'\n+ ./configure --enable-static --disable-shared\n+ make clean\n++ nproc\n+ make -j8 CPPFLAGS=-DHB_NO_VISIBILITY V=1 all\nar: `u' modifier ignored since `D' is the default (see `U')\nIn file included from hb-ot-cff2-table.cc:28:\n./hb-cff2-interp-cs.hh:236:29: error: no member named 'size' in 'CFF::ArgStack<CFF::BlendArg>'\n    if (interp_env.argStack.size() >= 2) { // Example condition, adjust based on actual needs\n        ~~~~~~~~~~~~~~~~~~~ ^\n./hb-cff2-interp-cs.hh:237:13: error: no viable conversion from 'CFF::BlendArg' to 'int'\n        int region_count = interp_env.argStack.pop();\n            ^              ~~~~~~~~~~~~~~~~~~~~~~~~~\n./hb-cff2-interp-cs.hh:238:13: error: no viable conversion from 'CFF::BlendArg' to 'int'\n        int numeric_value = interp_env.argStack.pop();\n            ^               ~~~~~~~~~~~~~~~~~~~~~~~~~\n./hb-cff2-interp-cs.hh:243:37: error: no member named 'size' in 'CFF::ArgStack<CFF::BlendArg>'\n            if (interp_env.argStack.size() > 0) {\n                ~~~~~~~~~~~~~~~~~~~ ^\n./hb-cff2-interp-cs.hh:244:21: error: no viable conversion from 'CFF::BlendArg' to 'int'\n                int blend_value = interp_env.argStack.pop();\n                    ^             ~~~~~~~~~~~~~~~~~~~~~~~~~\n5 errors generated.\nmake[4]: *** [libharfbuzz_la-hb-ot-cff2-table.lo] Error 1\nmake[4]: *** Waiting for unfinished jobs....\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

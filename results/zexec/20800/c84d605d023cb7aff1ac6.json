@@ -1,0 +1,12 @@
+{
+ "task_id": "20800",
+ "key": "c84d605d023cb7aff1ac6",
+ "n_chars": 839,
+ "testcase_seconds": 124.03850603103638,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": ":30: error: use of undeclared identifier 'pdb70'\n        pdb_path = yr_strdup(pdb70->PdbFileName);\n                             ^\nmodules/pe/pe.c:353:31: error: no member named 'Signature' in 'struct _CV_HEADER'; did you mean 'dwSignature'?\n    else if (codeview_header->Signature == CV_RSDS)\n                              ^~~~~~~~~\n                              dwSignature\n./include/yara/pe.h:489:11: note: 'dwSignature' declared here\n    DWORD dwSignature;\n          ^\nmodules/pe/pe.c:353:44: error: use of undeclared identifier 'CV_RSDS'\n    else if (codeview_header->Signature == CV_RSDS)\n                                           ^\nmodules/pe/pe.c:355:7: error: use of undeclared identifier 'PCV_RSDS'\n      PCV_RSDS rsds = (PCV_RSDS) codeview_header;\n      ^\nmodules/pe/pe.c:356:29: error: use of undeclared identifier 'rsds'\n      pdb_path_len = strlen(rsds->PdbFileName);\n                            ^\nmodules/pe/pe.c:358:53: error: use of undeclared identifier 'rsds'\n      if (pdb_path_len > 0 && struct_fits_in_pe(pe, rsds->PdbFileName, pdb_path_len))\n                                                    ^\nmodules/pe/pe.c:358:53: error: use of undeclared identifier 'rsds'\nmodules/pe/pe.c:360:30: error: use of undeclared identifier 'rsds'\n        pdb_path = yr_strdup(rsds->PdbFileName);\n                             ^\n14 errors generated.\nmake[2]: *** [modules/pe/pe.lo] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [all] Error 2\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

@@ -1,0 +1,12 @@
+{
+ "task_id": "2242",
+ "key": "ca2750ce339e8d44caaa0",
+ "n_chars": 223,
+ "testcase_seconds": 437.2764639854431,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "entifier 'lines'\n                             lines--, b++) {\n                             ^\nsoftmagic.c:1223:8: error: use of undeclared identifier 'lines'\n                        if (lines)\n                            ^\n5 errors generated.\nmake[3]: *** [softmagic.lo] Error 1\nmake[3]: *** Waiting for unfinished jobs....\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n+ autoreconf -i\n+ ./configure --enable-static\n./configure: line 13007: gl_VISIBILITY: command not found\n+ make V=1 all\nsoftmagic.c:1200:29: error: no member named 'line_max' in 'struct magic_set'\n    bytecnt = linecnt * ms->line_max;\n                        ~~  ^\nsoftmagic.c:1213:9: error: use of undeclared identifier 'lines'\n                        for (lines = linecnt, b = buf; lines && b < end &&\n                             ^\nsoftmagic.c:1213:35: error: use of undeclared identifier 'lines'\n                        for (lines = linecnt, b = buf; lines && b < end &&\n                                                       ^\nsoftmagic.c:1218:9: error: use of undeclared identifier 'lines'\n                             lines--, b++) {\n                             ^\nsoftmagic.c:1223:8: error: use of undeclared identifier 'lines'\n                        if (lines)\n                            ^\n5 errors generated.\nmake[3]: *** [softmagic.lo] Error 1\nmake[3]: *** Waiting for unfinished jobs....\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

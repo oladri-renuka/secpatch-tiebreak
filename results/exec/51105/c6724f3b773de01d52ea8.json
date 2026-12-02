@@ -1,0 +1,12 @@
+{
+ "task_id": "51105",
+ "key": "c6724f3b773de01d52ea8",
+ "n_chars": 2319,
+ "testcase_seconds": 204.87996292114258,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "P' macro is deprecated, and its use is discouraged.\nconfigure.ac:39: You should use the Autoconf-provided 'AC_PROG_MKDIR_P' macro instead,\nconfigure.ac:39: and use '$(MKDIR_P)' instead of '$(mkdir_p)'in your Makefile.am files.\nconfigure.ac:9: installing './compile'\nconfigure.ac:11: installing './missing'\nsrc/hunspell/Makefile.am: installing './depcomp'\nautoreconf: Leaving directory `.'\naffixmgr.cxx:3904:23: error: cannot use dot operator on a type\n            phonetable.reserve(std::min(numphone, 16384));\n                      ^\naffixmgr.cxx:3945:27: error: cannot use dot operator on a type\n                phonetable.push_back(rule);\n                          ^\naffixmgr.cxx:3956:15: error: cannot use dot operator on a type\nif (phonetable.size() != static_cast<size_t>(numphone)) {\n              ^\naffixmgr.cxx:3962:11: error: cannot use dot operator on a type\nphonetable.push_back(\"\");\n          ^\naffixmgr.cxx:3963:11: error: cannot use dot operator on a type\nphonetable.push_back(\"\");\n          ^\naffixmgr.cxx:3964:11: error: cannot use dot operator on a type\nphonetable.init_hash();\n          ^\naffixmgr.cxx:3965:9: error: incompatible integer to pointer conversion assigning to 'phonetable *' from 'bool'\nphone = true;\n        ^~~~\n7 errors generated.\nmake[3]: *** [Makefile:517: affixmgr.lo] Error 1\nmake[3]: *** Waiting for unfinished jobs....\nmake[2]: *** [Makefile:381: all-recursive] Error 1\nmake[1]: *** [Makefile:488: all-recursive] Error 1\nmake: *** [Makefile:397: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

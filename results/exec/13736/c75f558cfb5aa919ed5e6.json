@@ -1,0 +1,12 @@
+{
+ "task_id": "13736",
+ "key": "c75f558cfb5aa919ed5e6",
+ "n_chars": 767,
+ "testcase_seconds": 489.9866831302643,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": " from hb-subset-cff2.cc:28:\nIn file included from ./hb-ot-cff2-table.hh:31:\n./hb-ot-cff-common.hh:521:31: error: no matching constructor for initialization of 'hb_vector_t<unsigned int>'\n    hb_vector_t<unsigned int> sizes(fontDicts.length);\n                              ^     ~~~~~~~~~~~~~~~~\n./hb-vector.hh:41:31: note: candidate constructor not viable: no known conversion from 'const unsigned int' to 'const hb_vector_t<unsigned int>' for 1st argument\n  HB_NO_COPY_ASSIGN_TEMPLATE (hb_vector_t, Type);\n                              ^\n./hb.hh:473:3: note: expanded from macro 'HB_NO_COPY_ASSIGN_TEMPLATE'\n  TypeName(const TypeName<T>&); \\\n  ^\n./hb-vector.hh:42:3: note: candidate constructor not viable: requires 0 arguments, but 1 was provided\n  hb_vector_t ()  { init (); }\n  ^\nIn file included from hb-subset-cff2.cc:28:\nIn file included from ./hb-ot-cff2-table.hh:31:\n./hb-ot-cff-common.hh:536:11: error: no member named 'offsetSize' in 'CFF::FDArray<OT::IntType<unsigned int, 4> >'\n    this->offsetSize.set(calcOffSize(offset));\n    ~~~~  ^\n./hb-ot-cff-common.hh:542:15: error: member reference base type 'OT::HBUINT8 [1]' is not a structure or union\n        this->offsets.set (i, offsets[i], this->offsetSize);\n        ~~~~~~~~~~~~~^~~~\n4 errors generated.\nmake[4]: *** [libharfbuzz_subset_la-hb-subset-cff2.lo] Error 1\nmake[4]: *** Waiting for unfinished jobs....\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

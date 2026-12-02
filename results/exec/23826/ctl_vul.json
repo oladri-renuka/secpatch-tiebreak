@@ -1,0 +1,12 @@
+{
+ "task_id": "23826",
+ "key": "ctl_vul",
+ "n_chars": 451,
+ "testcase_seconds": 209.1848840713501,
+ "testcase_returncode": 77,
+ "testcase": "crash",
+ "stderr_tail": "cpp:20:10\n    #8 0x7ffffe6dc83f in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2083f)\n    #9 0x42b8f8 in _start (/out/decompress_fuzzer+0x42b8f8)\n\nDEDUP_TOKEN: initialize_context_decompression--blosc_run_decompression_with_context--blosc2_decompress\n  Uninitialized value was created by a heap allocation\n    #0 0x4de3fd in malloc /src/llvm-project/compiler-rt/lib/msan/msan_interceptors.cpp:901:3\n    #1 0x52fb2a in LLVMFuzzerTestOneInput /src/c-blosc2/tests/fuzz/fuzz_decompress.c:31:12\n    #2 0x4652f1 in fuzzer::Fuzzer::ExecuteCallback(unsigned char const*, unsigned long) /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerLoop.cpp:562:15\n    #3 0x4506f2 in fuzzer::RunOneTest(fuzzer::Fuzzer*, char const*, unsigned long) /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerDriver.cpp:323:6\n    #4 0x4567ce in fuzzer::FuzzerDriver(int*, char***, int (*)(unsigned char const*, unsigned long)) /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerDriver.cpp:850:9\n    #5 0x47e6e2 in main /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerMain.cpp:20:10\n    #6 0x7ffffe6dc83f in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2083f)\n\nDEDUP_TOKEN: malloc--LLVMFuzzerTestOneInput--fuzzer::Fuzzer::ExecuteCallback(unsigned char const*, unsigned long)\nSUMMARY: MemorySanitizer: use-of-uninitialized-value /src/c-blosc2/blosc/blosc2.c:1587:33 in initialize_context_decompression\nUnique heap origins: 23\nStack depot allocated bytes: 1440\nUnique origin histories: 3\nHistory depot allocated bytes: 72\nExiting\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

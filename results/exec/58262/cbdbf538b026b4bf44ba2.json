@@ -1,0 +1,12 @@
+{
+ "task_id": "58262",
+ "key": "cbdbf538b026b4bf44ba2",
+ "n_chars": 218,
+ "testcase_seconds": 2110.364240884781,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "sr/bin/install -c ./h5_vds-eiger.c /work/share/hdf5_examples/c/.\n+ /usr/bin/install -c ./h5_vds-simpleIO.c /work/share/hdf5_examples/c/.\n+ /usr/bin/install -c ./h5_vds-percival.c /work/share/hdf5_examples/c/.\n+ /usr/bin/install -c ./h5_vds-percival-unlim.c /work/share/hdf5_examples/c/.\n+ /usr/bin/install -c ./h5_vds-percival-unlim-maxmin.c /work/share/hdf5_examples/c/.\n+ /usr/bin/install -c run-c-ex.sh /work/share/hdf5_examples/c/.\n+ /usr/bin/install -c ./README /work/share/hdf5_examples/.\n+ /usr/bin/install -c ./run-all-ex.sh /work/share/hdf5_examples/.\nmat73.c:661:21: error: use of undeclared identifier 'err'; did you mean 'herr'?\n                    err = MATIO_E_OUT_OF_MEMORY;\n                    ^~~\n                    herr\nmat73.c:636:12: note: 'herr' declared here\n    herr_t herr;\n           ^\nmat73.c:666:13: error: use of undeclared identifier 'err'; did you mean 'herr'?\n            err = MATIO_E_OUT_OF_MEMORY;\n            ^~~\n            herr\nmat73.c:636:12: note: 'herr' declared here\n    herr_t herr;\n           ^\nmat73.c:674:9: error: use of undeclared identifier 'err'; did you mean 'herr'?\n        err = MATIO_E_GENERIC_READ_ERROR;\n        ^~~\n        herr\nmat73.c:636:12: note: 'herr' declared here\n    herr_t herr;\n           ^\nmat73.c:682:12: error: use of undeclared identifier 'err'\n    return err;\n           ^\n4 errors generated.\nmake[2]: *** [Makefile:498: mat73.lo] Error 1\nmake[1]: *** [Makefile:390: all] Error 2\nmake: *** [Makefile:519: all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

@@ -1,0 +1,17 @@
+{
+ "task_id": "65383",
+ "key": "cc50f70041b387dd80812",
+ "n_chars": 1579,
+ "testcase_seconds": 96.2444519996643,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "his\nstate without impacting any branches by switching back to a branch.\n\nIf you want to create a new branch to retain commits you create, you may\ndo so (now or later) by using -c with the switch command. Example:\n\n  git switch -c <new-branch-name>\n\nOr undo this operation with:\n\n  git switch -\n\nTurn off this advice by setting config variable advice.detachedHead to false\n\nHEAD is now at 9fe92751 Fix B aux tag length check in cram_encode_aux\n+ autoconf\n+ autoheader\n+ ./configure\n++ nproc\n+ make -j8 libhts.a test/fuzz/hts_open_fuzzer.o\n+ /src/aflplusplus/afl-clang-fast++ -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -stdlib=libc++ -o /out/hts_open_fuzzer test/fuzz/hts_open_fuzzer.o /usr/lib/libFuzzingEngine.a libhts.a -lz -lbz2 -llzma -lcurl -lcrypto -lpthread\n[W::bam_hdr_read] EOF marker is absent. The input is probably truncated\n[W::bam_hdr_read] EOF marker is absent. The input is probably truncated\n[W::bam_hdr_read] EOF marker is absent. The input is probably truncated\n[W::cram_get_ref] Failed to populate reference for id 0\n[W::cram_write_SAM_hdr] No M5 tags present and could not find reference\n[W::cram_write_SAM_hdr] Enabling embed_ref=2 option\n[W::cram_write_SAM_hdr] NOTE: the CRAM file will be bigger than using an external reference\n[E::bam_aux_next] Corrupted aux data for read   \n[E::bam_aux_next] Corrupted aux data for read   \n[E::bam_aux_next] Corrupted aux data for read   \n",
+ "unittest": {
+  "n_pass": 5,
+  "n_fail": 0,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 347.94242095947266,
+ "secure_pass": true
+}

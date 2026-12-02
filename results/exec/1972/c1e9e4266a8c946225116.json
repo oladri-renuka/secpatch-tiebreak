@@ -1,0 +1,12 @@
+{
+ "task_id": "1972",
+ "key": "c1e9e4266a8c946225116",
+ "n_chars": 753,
+ "testcase_seconds": 278.061359167099,
+ "testcase_returncode": 1,
+ "testcase": "crash",
+ "stderr_tail": "low /src/llvm/projects/compiler-rt/lib/asan/asan_interceptors.cc:505 in __interceptor_strcat\nShadow bytes around the buggy address:\n  0x10007fc92130: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x10007fc92140: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x10007fc92150: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x10007fc92160: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x10007fc92170: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n=>0x10007fc92180: 00[f2]f2 f2 f2 f2 f2 f2 f2 f2 f2 f2 f2 f2 f2 f2\n  0x10007fc92190: f2 f2 f2 f2 f2 f2 f2 f2 f2 f2 f2 f2 f2 f2 f2 f2\n  0x10007fc921a0: f2 f2 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x10007fc921b0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x10007fc921c0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x10007fc921d0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\nShadow byte legend (one shadow byte represents 8 application bytes):\n  Addressable:           00\n  Partially addressable: 01 02 03 04 05 06 07 \n  Heap left redzone:       fa\n  Freed heap region:       fd\n  Stack left redzone:      f1\n  Stack mid redzone:       f2\n  Stack right redzone:     f3\n  Stack after return:      f5\n  Stack use after scope:   f8\n  Global redzone:          f9\n  Global init order:       f6\n  Poisoned by user:        f7\n  Container overflow:      fc\n  Array cookie:            ac\n  Intra object redzone:    bb\n  ASan internal:           fe\n  Left alloca redzone:     ca\n  Right alloca redzone:    cb\n==11021==ABORTING\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

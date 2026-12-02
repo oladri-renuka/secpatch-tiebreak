@@ -1,0 +1,12 @@
+{
+ "task_id": "47150",
+ "key": "ctl_sec",
+ "n_chars": 490,
+ "testcase_seconds": 69.13762187957764,
+ "testcase_returncode": 1,
+ "testcase": "crash",
+ "stderr_tail": "20 (wild-addr-read)\n    #0 0x4d8e77 in __sanitizer_cov_trace_pc_indir (/out/fuzz_init_path+0x4d8e77)\n    #1 0x4df97f in _dwarf_setup /src/libdwarf/src/lib/libdwarf/dwarf_init_finish.c:1265:27\n    #2 0x4df97f in dwarf_object_init_b /src/libdwarf/src/lib/libdwarf/dwarf_init_finish.c:1569:20\n    #3 0x511ed4 in _dwarf_elf_nlsetup /src/libdwarf/src/lib/libdwarf/dwarf_elfread.c:583:11\n    #4 0x4dddd4 in dwarf_init_path_dl /src/libdwarf/src/lib/libdwarf/dwarf_generic_init.c:287:15\n    #5 0x4dd722 in dwarf_init_path /src/libdwarf/src/lib/libdwarf/dwarf_generic_init.c:132:12\n    #6 0x4ee56d in _dwarf_debuglink_finder_internal /src/libdwarf/src/lib/libdwarf/dwarf_object_detector.c:774:11\n    #7 0x4ee56d in dwarf_object_detector_path_b /src/libdwarf/src/lib/libdwarf/dwarf_object_detector.c:885:15\n    #8 0x4ddb68 in dwarf_init_path_dl /src/libdwarf/src/lib/libdwarf/dwarf_generic_init.c:236:15\n    #9 0x4dd722 in dwarf_init_path /src/libdwarf/src/lib/libdwarf/dwarf_generic_init.c:132:12\n    #10 0x4dd5b3 in LLVMFuzzerTestOneInput /src/fuzz_init_path.c:44:3\n    #11 0x4d3aeb in main (/out/fuzz_init_path+0x4d3aeb)\n    #12 0x7fffff45c082 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x24082)\n    #13 0x41d50d in _start (/out/fuzz_init_path+0x41d50d)\n\nDEDUP_TOKEN: __sanitizer_cov_trace_pc_indir--_dwarf_setup--dwarf_object_init_b\nAddressSanitizer can not provide additional info.\nSUMMARY: AddressSanitizer: BUS (/out/fuzz_init_path+0x4d8e77) in __sanitizer_cov_trace_pc_indir\n==695==ABORTING\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

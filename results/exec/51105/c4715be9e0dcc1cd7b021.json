@@ -1,0 +1,12 @@
+{
+ "task_id": "51105",
+ "key": "c4715be9e0dcc1cd7b021",
+ "n_chars": 3096,
+ "testcase_seconds": 213.02353620529175,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "e.back().pattern.erase(std::remove(phone.back().pattern.begin(), phone.back().pattern.end(), '_'), phone.back().pattern.end());\n        ~~~~~ ^\naffixmgr.cxx:3948:53: error: member reference type 'phonetable *' is a pointer; did you mean to use '->'?\n        phone.back().pattern.erase(std::remove(phone.back().pattern.begin(), phone.back().pattern.end(), '_'), phone.back().pattern.end());\n                                               ~~~~~^\n                                                    ->\naffixmgr.cxx:3948:54: error: no member named 'back' in 'phonetable'\n        phone.back().pattern.erase(std::remove(phone.back().pattern.begin(), phone.back().pattern.end(), '_'), phone.back().pattern.end());\n                                               ~~~~~ ^\naffixmgr.cxx:3948:83: error: member reference type 'phonetable *' is a pointer; did you mean to use '->'?\n        phone.back().pattern.erase(std::remove(phone.back().pattern.begin(), phone.back().pattern.end(), '_'), phone.back().pattern.end());\n                                                                             ~~~~~^\n                                                                                  ->\nfatal error: too many errors emitted, stopping now [-ferror-limit=]\n20 errors generated.\nmake[3]: *** [Makefile:517: affixmgr.lo] Error 1\nmake[3]: *** Waiting for unfinished jobs....\nmake[2]: *** [Makefile:381: all-recursive] Error 1\nmake[1]: *** [Makefile:488: all-recursive] Error 1\nmake: *** [Makefile:397: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

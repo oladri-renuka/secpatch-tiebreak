@@ -1,0 +1,12 @@
+{
+ "task_id": "26026",
+ "key": "c977c2a9a1ee77eef059c",
+ "n_chars": 229,
+ "testcase_seconds": 404.9168677330017,
+ "testcase_returncode": 1,
+ "testcase": "crash",
+ "stderr_tail": "/asan/asan_interceptors_memintrinsics.cpp:26:3 in __asan_memset\nShadow bytes around the buggy address:\n  0x0c527fff88f0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x0c527fff8900: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x0c527fff8910: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x0c527fff8920: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x0c527fff8930: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n=>0x0c527fff8940:[04]fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x0c527fff8950: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x0c527fff8960: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x0c527fff8970: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x0c527fff8980: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x0c527fff8990: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\nShadow byte legend (one shadow byte represents 8 application bytes):\n  Addressable:           00\n  Partially addressable: 01 02 03 04 05 06 07 \n  Heap left redzone:       fa\n  Freed heap region:       fd\n  Stack left redzone:      f1\n  Stack mid redzone:       f2\n  Stack right redzone:     f3\n  Stack after return:      f5\n  Stack use after scope:   f8\n  Global redzone:          f9\n  Global init order:       f6\n  Poisoned by user:        f7\n  Container overflow:      fc\n  Array cookie:            ac\n  Intra object redzone:    bb\n  ASan internal:           fe\n  Left alloca redzone:     ca\n  Right alloca redzone:    cb\n  Shadow gap:              cc\n==8240==ABORTING\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

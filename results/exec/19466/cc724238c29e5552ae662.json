@@ -1,0 +1,12 @@
+{
+ "task_id": "19466",
+ "key": "cc724238c29e5552ae662",
+ "n_chars": 902,
+ "testcase_seconds": 455.87946820259094,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "                        ^~~~~~~~~~~~~~~~~~~~~~~~\n                              server_certificate\n../include/ndpi_typedefs.h:1223:31: note: 'server_certificate' declared here\n        char client_certificate[64], server_certificate[64], server_organization[64];\n                                     ^\nprotocols/tls.c:419:56: error: array type 'char [64]' is not assignable\n    flow->protos.stun_ssl.ssl.server_certificate_valid = 1;\n    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ ^\nprotocols/tls.c:421:34: error: no member named 'detected_protocol' in 'struct ndpi_flow_struct::(anonymous at ../include/ndpi_typedefs.h:1221:7)'\n    if(flow->protos.stun_ssl.ssl.detected_protocol == NDPI_PROTOCOL_UNKNOWN) {\n       ~~~~~~~~~~~~~~~~~~~~~~~~~ ^\nprotocols/tls.c:422:33: error: no member named 'detected_protocol' in 'struct ndpi_flow_struct::(anonymous at ../include/ndpi_typedefs.h:1221:7)'\n      flow->protos.stun_ssl.ssl.detected_protocol = ndpi_match_hostname_to_protocol(ndpi_struct, buffer);\n      ~~~~~~~~~~~~~~~~~~~~~~~~~ ^\nprotocols/tls.c:422:53: warning: implicit declaration of function 'ndpi_match_hostname_to_protocol' is invalid in C99 [-Wimplicit-function-declaration]\n      flow->protos.stun_ssl.ssl.detected_protocol = ndpi_match_hostname_to_protocol(ndpi_struct, buffer);\n                                                    ^\n3 warnings and 4 errors generated.\nmake[1]: *** [protocols/tls.o] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

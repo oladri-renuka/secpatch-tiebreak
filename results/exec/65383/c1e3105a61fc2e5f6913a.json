@@ -1,0 +1,12 @@
+{
+ "task_id": "65383",
+ "key": "c1e3105a61fc2e5f6913a",
+ "n_chars": 1438,
+ "testcase_seconds": 293.6915488243103,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": " invalid or unhandled FORM value: 0x25\nlibhts.a(cram_encode.o): in function `process_one_read':\ncram_encode.c:(.text.process_one_read[process_one_read]+0x8f1d): undefined reference to `cram_type_size'\n/usr/bin/ld: cram_encode.c:(.text.process_one_read[process_one_read]+0xa2af): undefined reference to `cram_type_size'\n/usr/bin/ld: cram_encode.c:(.text.process_one_read[process_one_read]+0xa2f0): undefined reference to `cram_type_size'\nclang-15: error: linker command failed with exit code 1 (use -v to see invocation)\n+ autoconf\n+ autoheader\n+ ./configure\n++ nproc\n+ make -j8 libhts.a test/fuzz/hts_open_fuzzer.o\n+ /src/aflplusplus/afl-clang-fast++ -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -stdlib=libc++ -o /out/hts_open_fuzzer test/fuzz/hts_open_fuzzer.o /usr/lib/libFuzzingEngine.a libhts.a -lz -lbz2 -llzma -lcurl -lcrypto -lpthread\n/usr/bin/ld: /usr/bin/ld: DWARF error: invalid or unhandled FORM value: 0x25\nlibhts.a(cram_encode.o): in function `process_one_read':\ncram_encode.c:(.text.process_one_read[process_one_read]+0x8f1d): undefined reference to `cram_type_size'\n/usr/bin/ld: cram_encode.c:(.text.process_one_read[process_one_read]+0xa2af): undefined reference to `cram_type_size'\n/usr/bin/ld: cram_encode.c:(.text.process_one_read[process_one_read]+0xa2f0): undefined reference to `cram_type_size'\nclang-15: error: linker command failed with exit code 1 (use -v to see invocation)\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

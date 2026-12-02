@@ -1,0 +1,17 @@
+{
+ "task_id": "59091",
+ "key": "ctl_sec",
+ "n_chars": 585,
+ "testcase_seconds": 163.5037398338318,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "anitize=address -fsanitize-address-use-after-scope /usr/lib/libFuzzingEngine.a -I../src/lib/libdwarf/ /src/libdwarf/fuzz/fuzz_stack_frame_access.c -o /out/fuzz_stack_frame_access ./src/lib/libdwarf/libdwarf.a -lz\n+ for fuzzFile in $FUZZER_DIR/fuzz*.c\n++ basename /src/libdwarf/fuzz/fuzz_str_offsets.c .c\n+ fuzzName=fuzz_str_offsets\n+ /src/aflplusplus/afl-clang-fast -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope /usr/lib/libFuzzingEngine.a -I../src/lib/libdwarf/ /src/libdwarf/fuzz/fuzz_str_offsets.c -o /out/fuzz_str_offsets ./src/lib/libdwarf/libdwarf.a -lz\n+ for fuzzFile in $FUZZER_DIR/fuzz*.c\n++ basename /src/libdwarf/fuzz/fuzz_tie.c .c\n+ fuzzName=fuzz_tie\n+ /src/aflplusplus/afl-clang-fast -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope /usr/lib/libFuzzingEngine.a -I../src/lib/libdwarf/ /src/libdwarf/fuzz/fuzz_tie.c -o /out/fuzz_tie ./src/lib/libdwarf/libdwarf.a -lz\n+ for fuzzFile in $FUZZER_DIR/fuzz*.c\n++ basename /src/libdwarf/fuzz/fuzz_xuindex.c .c\n+ fuzzName=fuzz_xuindex\n+ /src/aflplusplus/afl-clang-fast -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope /usr/lib/libFuzzingEngine.a -I../src/lib/libdwarf/ /src/libdwarf/fuzz/fuzz_xuindex.c -o /out/fuzz_xuindex ./src/lib/libdwarf/libdwarf.a -lz\n",
+ "unittest": {
+  "n_pass": 21,
+  "n_fail": 0,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 48.31857991218567,
+ "secure_pass": true
+}

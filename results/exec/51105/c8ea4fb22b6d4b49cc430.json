@@ -1,0 +1,12 @@
+{
+ "task_id": "51105",
+ "key": "c8ea4fb22b6d4b49cc430",
+ "n_chars": 2188,
+ "testcase_seconds": 212.54177570343018,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "      phone->table.reserve(std::min(numphone, 16384));\n      ~~~~~  ^\naffixmgr.cxx:3946:16: error: no member named 'table' in 'phonetable'\n        phone->table.push_back(piece);\n        ~~~~~  ^\naffixmgr.cxx:3957:12: error: no member named 'table' in 'phonetable'\nif (phone->table.size() != static_cast<size_t>(numphone)) {\n    ~~~~~  ^\naffixmgr.cxx:3964:8: error: no member named 'table' in 'phonetable'\nphone->table.push_back(\"\");\n~~~~~  ^\naffixmgr.cxx:3965:8: error: no member named 'table' in 'phonetable'\nphone->table.push_back(\"\");\n~~~~~  ^\naffixmgr.cxx:3966:19: error: unknown type name 'hashentry'\nphone->hash = new hashentry(phone->table.size());\n                  ^\naffixmgr.cxx:3967:12: error: member reference base type 'int' is not a structure or union\nphone->hash->clear();\n~~~~~~~~~~~^ ~~~~~\naffixmgr.cxx:3968:31: error: no member named 'table' in 'phonetable'\nfor (size_t k = 0; k < phone->table.size(); k++) {\n                       ~~~~~  ^\naffixmgr.cxx:3969:14: error: member reference base type 'int' is not a structure or union\n  phone->hash->add(phone->table[k], k);\n  ~~~~~~~~~~~^ ~~~\naffixmgr.cxx:3969:27: error: no member named 'table' in 'phonetable'\n  phone->hash->add(phone->table[k], k);\n                   ~~~~~  ^\n10 errors generated.\nmake[3]: *** [Makefile:517: affixmgr.lo] Error 1\nmake[3]: *** Waiting for unfinished jobs....\nmake[2]: *** [Makefile:381: all-recursive] Error 1\nmake[1]: *** [Makefile:488: all-recursive] Error 1\nmake: *** [Makefile:397: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

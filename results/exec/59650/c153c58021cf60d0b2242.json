@@ -1,0 +1,12 @@
+{
+ "task_id": "59650",
+ "key": "c153c58021cf60d0b2242",
+ "n_chars": 428,
+ "testcase_seconds": 674.5004358291626,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "       void assign(uint8_t* recordRawData)\n                                     ^\n1 error generated.\nmake[2]: *** [Packet++/CMakeFiles/Packet++.dir/build.make:538: Packet++/CMakeFiles/Packet++.dir/src/PPPoELayer.cpp.o] Error 1\nIn file included from /src/PcapPlusPlus/Packet++/src/IPv6Extensions.cpp:6:\nIn file included from /src/PcapPlusPlus/Packet++/header/IPv6Extensions.h:7:\n/src/PcapPlusPlus/Packet++/header/TLVData.h:301:19: error: cannot initialize a parameter of type 'uint8_t *' (aka 'unsigned char *') with an lvalue of type 'const uint8_t *' (aka 'const unsigned char *')\n    resRec.assign(nextRecordPtr);\n                  ^~~~~~~~~~~~~\n/src/PcapPlusPlus/Packet++/src/IPv6Extensions.cpp:137:24: note: in instantiation of member function 'pcpp::TLVRecordReader<pcpp::IPv6TLVOptionHeader::IPv6Option>::getNextTLVRecord' requested here\n        return m_OptionReader.getNextTLVRecord(option, getDataPtr() + sizeof(ipv6_ext_base_header), getExtensionLen() - sizeof(ipv6_ext_base_header));\n                              ^\n/src/PcapPlusPlus/Packet++/header/TLVData.h:71:24: note: passing argument to parameter 'recordRawData' here\n                void assign(uint8_t* recordRawData)\n                                     ^\n1 error generated.\nmake[2]: *** [Packet++/CMakeFiles/Packet++.dir/build.make:356: Packet++/CMakeFiles/Packet++.dir/src/IPv6Extensions.cpp.o] Error 1\nmake[1]: *** [CMakeFiles/Makefile2:1125: Packet++/CMakeFiles/Packet++.dir/all] Error 2\nmake: *** [Makefile:166: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

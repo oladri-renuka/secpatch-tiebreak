@@ -1,0 +1,12 @@
+{
+ "task_id": "51105",
+ "key": "cf1cb0e04f0fc1c15b546",
+ "n_chars": 3157,
+ "testcase_seconds": 208.0031521320343,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": " a type\n  phonetable.back().pattern = phonetable.back().replacement = \"\";\n            ^\naffixmgr.cxx:3975:3: error: use of undeclared identifier 'phonetablehash'\n  phonetablehash = new hash_entry[phonetable.size()];\n  ^\naffixmgr.cxx:3975:24: error: unknown type name 'hash_entry'\n  phonetablehash = new hash_entry[phonetable.size()];\n                       ^\naffixmgr.cxx:3975:35: error: 'phonetable' does not refer to a value\n  phonetablehash = new hash_entry[phonetable.size()];\n                                  ^\n./phonet.hxx:39:8: note: declared here\nstruct phonetable {\n       ^\naffixmgr.cxx:3976:36: error: expected '(' for function-style cast or type construction\n  for (size_t j = 0; j < phonetable.size(); ++j)\n                         ~~~~~~~~~~^\naffixmgr.cxx:3977:5: error: unknown type name 'phonetablehash'; did you mean 'phonetable'?\n    phonetablehash[j].data = nullptr;\n    ^~~~~~~~~~~~~~\n    phonetable\n./phonet.hxx:39:8: note: 'phonetable' declared here\nstruct phonetable {\n       ^\naffixmgr.cxx:3977:19: warning: decomposition declarations are a C++17 extension [-Wc++17-extensions]\n    phonetablehash[j].data = nullptr;\n                  ^~~\nfatal error: too many errors emitted, stopping now [-ferror-limit=]\n1 warning and 20 errors generated.\nmake[3]: *** [Makefile:517: affixmgr.lo] Error 1\nmake[3]: *** Waiting for unfinished jobs....\nmake[2]: *** [Makefile:381: all-recursive] Error 1\nmake[1]: *** [Makefile:488: all-recursive] Error 1\nmake: *** [Makefile:397: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

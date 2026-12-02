@@ -1,0 +1,12 @@
+{
+ "task_id": "11351",
+ "key": "cea6ae6ff2edf07a65c2a",
+ "n_chars": 510,
+ "testcase_seconds": 859.339831829071,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "toreconf: Leaving directory `.'\n+ ./configure --enable-static --disable-shared\n+ make clean\n++ nproc\n+ make -j8 CPPFLAGS=-DHB_NO_VISIBILITY V=1 all\nar: `u' modifier ignored since `D' is the default (see `U')\nhb-subset-plan.cc:123:10: error: no member named 'get_components' in 'OT::glyf::accelerator_t'\n    glyf.get_components (gid, full_glyphs_to_retain);\n    ~~~~ ^\nhb-subset-plan.cc:129:32: error: cannot initialize a parameter of type 'hb_codepoint_t *' (aka 'unsigned int *') with an lvalue of type 'hb_codepoint_t' (aka 'unsigned int')\n  full_glyphs_to_retain->next (gid = HB_SET_VALUE_INVALID);\n                               ^~~~~~~~~~~~~~~~~~~~~~~~~~\n./hb-set.hh:538:37: note: passing argument to parameter 'codepoint' here\n  inline bool next (hb_codepoint_t *codepoint) const\n                                    ^\nhb-subset-plan.cc:132:13: error: reference to non-static member function must be called; did you mean to call it with no arguments?\n    glyphs->arrayZ[i++] = gid;\n    ~~~~~~~~^~~~~~\n                  ()\n./hb-vector.hh:74:17: note: possible target for call\n  inline Type * arrayZ (void)\n                ^\n./hb-vector.hh:76:23: note: possible target for call\n  inline const Type * arrayZ (void) const\n                      ^\n3 errors generated.\nmake[4]: *** [libharfbuzz_subset_la-hb-subset-plan.lo] Error 1\nmake[4]: *** Waiting for unfinished jobs....\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

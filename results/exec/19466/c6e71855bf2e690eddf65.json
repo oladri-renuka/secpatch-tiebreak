@@ -1,0 +1,12 @@
+{
+ "task_id": "19466",
+ "key": "c6e71855bf2e690eddf65",
+ "n_chars": 523,
+ "testcase_seconds": 473.54013895988464,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "f: running: /usr/bin/autoheader --force\nautoreconf: running: automake --add-missing --copy --force-missing\nconfigure.ac:7: installing './compile'\nconfigure.ac:5: installing './missing'\nfuzz/Makefile.am: installing './depcomp'\nautoreconf: Leaving directory `.'\nconfigure: WARNING: you should use --build, --host, --target\n+ ./configure --enable-fuzztargets\n+ make\nprotocols/tls.c:404:9: warning: implicit declaration of function 'checkServerName' is invalid in C99 [-Wimplicit-function-declaration]\n            if(checkServerName((char*)&packet->payload[i], packet->payload_packet_len - i, buffer, buffer_len)) {\n               ^\nprotocols/tls.c:405:6: warning: implicit declaration of function 'ndpi_is_valid_hostname' is invalid in C99 [-Wimplicit-function-declaration]\n  if(ndpi_is_valid_hostname(buffer) || ndpi_is_valid_ip(buffer)) {\n     ^\nprotocols/tls.c:405:40: warning: implicit declaration of function 'ndpi_is_valid_ip' is invalid in C99 [-Wimplicit-function-declaration]\n  if(ndpi_is_valid_hostname(buffer) || ndpi_is_valid_ip(buffer)) {\n                                       ^\nprotocols/tls.c:410:36: error: expected ')'\n    ndpi_protocol_match(ndpi_struct, flow, buffer);\n                                   ^\nprotocols/tls.c:410:24: note: to match this '('\n    ndpi_protocol_match(ndpi_struct, flow, buffer);\n                       ^\n3 warnings and 1 error generated.\nmake[1]: *** [protocols/tls.o] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

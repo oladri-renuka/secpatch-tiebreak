@@ -1,0 +1,12 @@
+{
+ "task_id": "51102",
+ "key": "cb05f774419a62ec6d251",
+ "n_chars": 222,
+ "testcase_seconds": 221.28144812583923,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": ") __THROW __attribute_pure__;\n              ^\nsuggestmgr.cxx:121:23: error: cannot initialize a parameter of type 'const wchar_t *' with an rvalue of type 'const std::basic_string<char>::value_type *' (aka 'const char *')\n    ckeyl = u8_wcslen(ckey.c_str());\n                      ^~~~~~~~~~~~\n/usr/include/wchar.h:222:38: note: passing argument to parameter '__s' here\nextern size_t wcslen (const wchar_t *__s) __THROW __attribute_pure__;\n                                     ^\nsuggestmgr.cxx:122:13: error: use of undeclared identifier 'u8_wcslen'; did you mean 'wcslen'?\n    ctryl = u8_wcslen(try_chars.c_str());\n            ^~~~~~~~~\n            wcslen\n/usr/include/wchar.h:222:15: note: 'wcslen' declared here\nextern size_t wcslen (const wchar_t *__s) __THROW __attribute_pure__;\n              ^\nsuggestmgr.cxx:122:23: error: cannot initialize a parameter of type 'const wchar_t *' with an rvalue of type 'const std::basic_string<char>::value_type *' (aka 'const char *')\n    ctryl = u8_wcslen(try_chars.c_str());\n                      ^~~~~~~~~~~~~~~~~\n/usr/include/wchar.h:222:38: note: passing argument to parameter '__s' here\nextern size_t wcslen (const wchar_t *__s) __THROW __attribute_pure__;\n                                     ^\n4 errors generated.\nmake[3]: *** [Makefile:517: suggestmgr.lo] Error 1\nmake[3]: *** Waiting for unfinished jobs....\nmake[2]: *** [Makefile:381: all-recursive] Error 1\nmake[1]: *** [Makefile:488: all-recursive] Error 1\nmake: *** [Makefile:397: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

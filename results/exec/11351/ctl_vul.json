@@ -1,0 +1,12 @@
+{
+ "task_id": "11351",
+ "key": "ctl_vul",
+ "n_chars": 382,
+ "testcase_seconds": 277.3507480621338,
+ "testcase_returncode": 1,
+ "testcase": "crash",
+ "stderr_tail": "::serialize(hb_serialize_context_t*, OT::hdmx const*, hb_subset_plan_t*) /src/harfbuzz/src/./hb-ot-hdmx-table.hh:157:45\n    #3 0x536965 in OT::hdmx::subset(hb_subset_plan_t*) const /src/harfbuzz/src/./hb-ot-hdmx-table.hh:181:37\n    #4 0x53383f in bool _subset<OT::hdmx const>(hb_subset_plan_t*) /src/harfbuzz/src/hb-subset.cc:125:21\n    #5 0x532cf5 in hb_subset /src/harfbuzz/src/hb-subset.cc:271:28\n    #6 0x53091d in trySubset(hb_face_t*, unsigned int const*, int, bool, bool) /src/harfbuzz/./test/fuzzing/hb-subset-fuzzer.cc:26:23\n    #7 0x53081c in trySubset(hb_face_t*, unsigned int const*, int) /src/harfbuzz/./test/fuzzing/hb-subset-fuzzer.cc:41:7\n    #8 0x5306e3 in LLVMFuzzerTestOneInput /src/harfbuzz/./test/fuzzing/hb-subset-fuzzer.cc:72:5\n    #9 0x530c2a in ExecuteFilesOnyByOne(int, char**) /src/libfuzzer/afl/afl_driver.cpp:301:5\n    #10 0x53118e in main /src/libfuzzer/afl/afl_driver.cpp:339:12\n    #11 0x7ffffe6de83f in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2083f)\n    #12 0x41ccc8 in _start (/out/hb-subset-fuzzer+0x41ccc8)\n\nDEDUP_TOKEN: BEInt<unsigned char, 1>::operator unsigned char() const--OT::DeviceRecord::serialize(hb_serialize_context_t*, OT::DeviceRecord::SubsetView const&)--OT::hdmx::serialize(hb_serialize_context_t*, OT::hdmx const*, hb_subset_plan_t*)\nAddressSanitizer can not provide additional info.\nSUMMARY: AddressSanitizer: SEGV /src/harfbuzz/src/./hb-machinery.hh:678:12 in BEInt<unsigned char, 1>::operator unsigned char() const\n==9236==ABORTING\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

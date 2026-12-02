@@ -1,0 +1,12 @@
+{
+ "task_id": "19902",
+ "key": "c0d1acaf505148e6d5568",
+ "n_chars": 478,
+ "testcase_seconds": 239.44070720672607,
+ "testcase_returncode": 1,
+ "testcase": "error: no matching regex case (1)",
+ "stderr_tail": "y/src/string.c:2516:10: error: read-only variable is not assignable\n    *n++ = *p++;\n    ~~~~ ^\n/src/mruby/src/string.c:2518:6: error: read-only variable is not assignable\n  *n = '\\0';\n  ~~ ^\n/src/mruby/src/string.c:2522:25: warning: passing 'const char **' to parameter of type 'char **' discards qualifiers in nested pointer types [-Wincompatible-pointer-types-discards-qualifiers]\n  d = mrb_float_read(p, &end);\n                        ^~~~\n/src/mruby/include/mruby/value.h:91:50: note: passing argument to parameter here\nMRB_API double mrb_float_read(const char*, char**);\n                                                 ^\n1 warning and 2 errors generated.\nrake aborted!\nCommand failed with status (1): [clang -std=gnu99 -O1 -fno-omit-frame-point...]\n/src/mruby/lib/mruby/build/command.rb:39:in `_run'\n/src/mruby/lib/mruby/build/command.rb:44:in `rescue in _run'\n/src/mruby/lib/mruby/build/command.rb:40:in `_run'\n/src/mruby/lib/mruby/build/command.rb:98:in `run'\n/src/mruby/lib/mruby/build/command.rb:122:in `block (2 levels) in define_rules'\nCommand failed with status (1): [clang -std=gnu99 -O1 -fno-omit-frame-point...]\n/src/mruby/lib/mruby/build/command.rb:41:in `_run'\n/src/mruby/lib/mruby/build/command.rb:98:in `run'\n/src/mruby/lib/mruby/build/command.rb:122:in `block (2 levels) in define_rules'\nTasks: TOP => all => /src/mruby/build/host/lib/libmruby.flags.mak => /src/mruby/build/host/lib/libmruby.a => /src/mruby/build/host/src/string.o\n(See full trace by running task with --trace)\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

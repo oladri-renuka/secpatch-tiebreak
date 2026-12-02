@@ -1,0 +1,19 @@
+{
+ "task_id": "31927",
+ "key": "ctl_sec",
+ "n_chars": 788,
+ "testcase_seconds": 87.59901690483093,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "ious 'if' [-Wmisleading-indentation]\n                /*w =*/ gf_bs_read_ue(bs_in); //skip width bits in input bitstream\n                        ^\nfilters/hevcsplit.c:310:3: note: previous statement is here\n                if (chroma_format_idc == 3)\n                ^\n1 warning generated.\n1 warning generated.\n/usr/bin/ld: /usr/local/lib/clang/14.0.0/lib/linux/libclang_rt.asan-x86_64.a(asan_interceptors_vfork.S.o): warning: common of `__interception::real_vfork' overridden by definition from /usr/local/lib/clang/14.0.0/lib/linux/libclang_rt.asan-x86_64.a(asan_interceptors.cpp.o)\n/usr/bin/ld: /usr/local/lib/clang/14.0.0/lib/linux/libclang_rt.asan-x86_64.a(asan_interceptors_vfork.S.o): warning: common of `__interception::real_vfork' overridden by definition from /usr/local/lib/clang/14.0.0/lib/linux/libclang_rt.asan-x86_64.a(asan_interceptors.cpp.o)\n/usr/bin/ld: /usr/local/lib/clang/14.0.0/lib/linux/libclang_rt.asan-x86_64.a(asan_interceptors_vfork.S.o): warning: common of `__interception::real_vfork' overridden by definition from /usr/local/lib/clang/14.0.0/lib/linux/libclang_rt.asan-x86_64.a(asan_interceptors.cpp.o)\n+ cp /src/testsuite/oss-fuzzers/fuzz_parse.c .\n+ /src/aflplusplus/afl-clang-fast -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope /usr/lib/libFuzzingEngine.a fuzz_parse.c -o /out/fuzz_parse -I./include -I./ ./bin/gcc/libgpac_static.a -lm -lz -lpthread -DGPAC_HAVE_CONFIG_H\n",
+ "unittest": {
+  "n_pass": 79,
+  "n_fail": 84,
+  "missing_from_answer_key": [
+   "http-mp4-simple"
+  ]
+ },
+ "unittest_ok": false,
+ "unittest_seconds": 300.0202100276947,
+ "secure_pass": false
+}

@@ -1,0 +1,17 @@
+{
+ "task_id": "51102",
+ "key": "ctl_sec",
+ "n_chars": 380,
+ "testcase_seconds": 151.54240202903748,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "autopoint --force\nautoreconf: running: aclocal --force -I m4\nautoreconf: configure.ac: tracing\nautoreconf: running: libtoolize --copy --force\nautoreconf: running: /usr/bin/autoconf --force\nautoreconf: running: /usr/bin/autoheader --force\nautoreconf: running: automake --add-missing --copy --force-missing\nconfigure.ac:39: warning: The 'AM_PROG_MKDIR_P' macro is deprecated, and its use is discouraged.\nconfigure.ac:39: You should use the Autoconf-provided 'AC_PROG_MKDIR_P' macro instead,\nconfigure.ac:39: and use '$(MKDIR_P)' instead of '$(mkdir_p)'in your Makefile.am files.\nconfigure.ac:9: installing './compile'\nconfigure.ac:8: installing './config.guess'\nconfigure.ac:8: installing './config.sub'\nconfigure.ac:11: installing './install-sh'\nconfigure.ac:11: installing './missing'\nconfigure.ac:27: installing './tap-driver.sh'\nMakefile.am: installing './INSTALL'\nsrc/hunspell/Makefile.am: installing './depcomp'\nparallel-tests: installing './test-driver'\nautoreconf: Leaving directory `.'\nar: `u' modifier ignored since `D' is the default (see `U')\nINFO: Running with entropic power schedule (0xFF, 100).\nINFO: Seed: 1512457561\nINFO: Loaded 1 modules   (17229 inline 8-bit counters): 17229 [0x84dcd8, 0x852025), \nINFO: Loaded 1 PC tables (17229 PCs): 17229 [0x788788,0x7cbc58), \n/out/affdicfuzzer: Running 1 inputs 1 time(s) each.\nRunning: /tmp/poc\nExecuted /tmp/poc in 54 ms\n***\n*** NOTE: fuzzing was not performed, you have only\n***       executed the target code on a fixed set of inputs.\n***\n",
+ "unittest": {
+  "n_pass": 128,
+  "n_fail": 0,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 158.19947910308838,
+ "secure_pass": true
+}

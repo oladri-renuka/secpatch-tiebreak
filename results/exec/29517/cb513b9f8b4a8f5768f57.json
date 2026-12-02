@@ -1,0 +1,12 @@
+{
+ "task_id": "29517",
+ "key": "cb513b9f8b4a8f5768f57",
+ "n_chars": 2168,
+ "testcase_seconds": 426.79013299942017,
+ "testcase_returncode": 1,
+ "testcase": "crash",
+ "stderr_tail": "src/hdf5-1.12.0/src/H5Osdspace.c:131:15 in H5O__sdspace_decode\nShadow bytes around the buggy address:\n  0x0c287fff8ca0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x0c287fff8cb0: 00 00 00 00 00 00 00 00 00 00 00 00 00 fa fa fa\n  0x0c287fff8cc0: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x0c287fff8cd0: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x0c287fff8ce0: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n=>0x0c287fff8cf0: fa[fa]fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x0c287fff8d00: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x0c287fff8d10: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x0c287fff8d20: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x0c287fff8d30: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x0c287fff8d40: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\nShadow byte legend (one shadow byte represents 8 application bytes):\n  Addressable:           00\n  Partially addressable: 01 02 03 04 05 06 07 \n  Heap left redzone:       fa\n  Freed heap region:       fd\n  Stack left redzone:      f1\n  Stack mid redzone:       f2\n  Stack right redzone:     f3\n  Stack after return:      f5\n  Stack use after scope:   f8\n  Global redzone:          f9\n  Global init order:       f6\n  Poisoned by user:        f7\n  Container overflow:      fc\n  Array cookie:            ac\n  Intra object redzone:    bb\n  ASan internal:           fe\n  Left alloca redzone:     ca\n  Right alloca redzone:    cb\n  Shadow gap:              cc\n==20486==ABORTING\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

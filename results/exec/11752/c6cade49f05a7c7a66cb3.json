@@ -1,0 +1,12 @@
+{
+ "task_id": "11752",
+ "key": "c6cade49f05a7c7a66cb3",
+ "n_chars": 1030,
+ "testcase_seconds": 384.80050897598267,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "       \n+ make clean\n++ nproc\n+ make -j8 all\nre.c:480:8: error: expected '(' after 'if'\n    if if (child->type == RE_NODE_RANGE && child->greedy == false && child->max > THRESHOLD) {\n       ^\n1 error generated.\nmake[2]: *** [re.lo] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [all] Error 2\nmake: *** [all-recursive] Error 1\n+ ./bootstrap.sh\nconfigure.ac:20: installing 'build-aux/compile'\nconfigure.ac:8: installing 'build-aux/missing'\nMakefile.am: installing 'build-aux/depcomp'\n+ ./configure --enable-debug --enable-dex --enable-dotnet --without-crypto\nconfigure: WARNING:\n\n*****************************************************************\n  Could not find OpenSSL library. Some features in \"pe\" module\n  have been disabled. If you want to enable all features please\n  install OpenSSL and run this script again.\n*****************************************************************\n\nconfigure: WARNING:\n\n*****************************************************************\n  Could not find alternative APIs for hash functions. The \"hash\"\n  module has been disabled.\n*****************************************************************\n            \n+ make clean\n++ nproc\n+ make -j8 all\nre.c:480:8: error: expected '(' after 'if'\n    if if (child->type == RE_NODE_RANGE && child->greedy == false && child->max > THRESHOLD) {\n       ^\n1 error generated.\nmake[2]: *** [re.lo] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [all] Error 2\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

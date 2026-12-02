@@ -1,0 +1,12 @@
+{
+ "task_id": "27812",
+ "key": "ctl_vul",
+ "n_chars": 384,
+ "testcase_seconds": 254.03142309188843,
+ "testcase_returncode": 1,
+ "testcase": "crash",
+ "stderr_tail": "================\n==1722==ERROR: AddressSanitizer: SEGV on unknown address 0x6080202020c3 (pc 0x0000005e6aa7 bp 0x7fffffdd6850 sp 0x7fffffdd67c0 T0)\n==1722==The signal is caused by a READ memory access.\nSCARINESS: 20 (wild-addr-read)\n    #0 0x5e6aa7 in frame_get_usermeta /src/c-blosc2/blosc/frame.c:932:5\n    #1 0x5e8587 in blosc2_frame_to_schunk /src/c-blosc2/blosc/frame.c:1267:18\n    #2 0x5d9386 in blosc2_schunk_open_sframe /src/c-blosc2/blosc/schunk.c:263:27\n    #3 0x561c98 in LLVMFuzzerTestOneInput /src/c-blosc2/tests/fuzz/fuzz_decompress_frame.c:23:27\n    #4 0x466931 in fuzzer::Fuzzer::ExecuteCallback(unsigned char const*, unsigned long) /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerLoop.cpp:599:15\n    #5 0x4506c2 in fuzzer::RunOneTest(fuzzer::Fuzzer*, char const*, unsigned long) /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerDriver.cpp:323:6\n    #6 0x456a05 in fuzzer::FuzzerDriver(int*, char***, int (*)(unsigned char const*, unsigned long)) /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerDriver.cpp:856:9\n    #7 0x4808b2 in main /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerMain.cpp:20:10\n    #8 0x7ffffe6dc83f in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2083f)\n    #9 0x42b5d8 in _start (/out/decompress_frame_fuzzer+0x42b5d8)\n\nDEDUP_TOKEN: frame_get_usermeta--blosc2_frame_to_schunk--blosc2_schunk_open_sframe\nAddressSanitizer can not provide additional info.\nSUMMARY: AddressSanitizer: SEGV /src/c-blosc2/blosc/frame.c:932:5 in frame_get_usermeta\n==1722==ABORTING\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

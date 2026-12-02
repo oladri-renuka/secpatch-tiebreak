@@ -1,0 +1,12 @@
+{
+ "task_id": "11504",
+ "key": "c5294d1a64c905347ea3b",
+ "n_chars": 422,
+ "testcase_seconds": 229.6238887310028,
+ "testcase_returncode": 1,
+ "testcase": "crash",
+ "stderr_tail": "yByOne(int, char**) /src/libfuzzer/afl/afl_driver.cpp:301:5\n    #10 0x532d9e in main /src/libfuzzer/afl/afl_driver.cpp:339:12\n    #11 0x7ffffe6de83f in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2083f)\n    #12 0x41d0c8 in _start (/out/libxml2_xml_reader_for_file_fuzzer+0x41d0c8)\n\nDEDUP_TOKEN: __interceptor_free--xmlFreeNode--xmlTextReaderStartElementNs\n0x619000000ad9 is located 89 bytes inside of 1048-byte region [0x619000000a80,0x619000000e98)\nallocated by thread T0 here:\n    #0 0x4ebe1f in malloc /src/llvm/projects/compiler-rt/lib/asan/asan_malloc_linux.cc:146\n    #1 0x605539 in xmlDictAddString /src/libxml2/dict.c:270:29\n    #2 0x604bfc in xmlDictLookup /src/libxml2/dict.c:955:11\n    #3 0x66ebba in xmlDetectSAX2 /src/libxml2/parser.c:1076:21\n    #4 0x683c19 in xmlParseChunk /src/libxml2/parser.c:12145:9\n    #5 0x5c1eaf in xmlTextReaderPushData /src/libxml2/xmlreader.c:876:12\n    #6 0x5bef41 in xmlTextReaderRead /src/libxml2/xmlreader.c:1315:12\n    #7 0x530b11 in LLVMFuzzerTestOneInput /src/libxml2_xml_reader_for_file_fuzzer.cc:43:10\n    #8 0x53283a in ExecuteFilesOnyByOne(int, char**) /src/libfuzzer/afl/afl_driver.cpp:301:5\n    #9 0x532d9e in main /src/libfuzzer/afl/afl_driver.cpp:339:12\n    #10 0x7ffffe6de83f in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2083f)\n\nDEDUP_TOKEN: malloc--xmlDictAddString--xmlDictLookup\nSUMMARY: AddressSanitizer: bad-free /src/llvm/projects/compiler-rt/lib/asan/asan_malloc_linux.cc:124 in __interceptor_free\n==8398==ABORTING\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

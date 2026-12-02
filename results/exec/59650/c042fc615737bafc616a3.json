@@ -1,0 +1,12 @@
+{
+ "task_id": "59650",
+ "key": "c042fc615737bafc616a3",
+ "n_chars": 404,
+ "testcase_seconds": 667.6103720664978,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "ld.make:132: Packet++/CMakeFiles/Packet++.dir/src/DhcpV6Layer.cpp.o] Error 1\nIn file included from /src/PcapPlusPlus/Packet++/src/IPv6Extensions.cpp:6:\nIn file included from /src/PcapPlusPlus/Packet++/header/IPv6Extensions.h:7:\n/src/PcapPlusPlus/Packet++/header/TLVData.h:302:30: error: too many arguments to function call, expected single argument 'recordRawData', have 2 arguments\nresRec.assign(nextRecordPtr, tlvBufferPtr + tlvDataLen - nextRecordPtr);\n~~~~~~~~~~~~~                ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/src/PcapPlusPlus/Packet++/src/IPv6Extensions.cpp:137:24: note: in instantiation of member function 'pcpp::TLVRecordReader<pcpp::IPv6TLVOptionHeader::IPv6Option>::getNextTLVRecord' requested here\n        return m_OptionReader.getNextTLVRecord(option, getDataPtr() + sizeof(ipv6_ext_base_header), getExtensionLen() - sizeof(ipv6_ext_base_header));\n                              ^\n/src/PcapPlusPlus/Packet++/header/TLVData.h:71:8: note: 'assign' declared here\n                void assign(uint8_t* recordRawData)\n                     ^\n/src/PcapPlusPlus/Packet++/header/TLVData.h:303:13: error: no member named 'isValid' in 'pcpp::IPv6TLVOptionHeader::IPv6Option'\nif (!resRec.isValid())\n     ~~~~~~ ^\n2 errors generated.\nmake[2]: *** [Packet++/CMakeFiles/Packet++.dir/build.make:356: Packet++/CMakeFiles/Packet++.dir/src/IPv6Extensions.cpp.o] Error 1\nmake[1]: *** [CMakeFiles/Makefile2:1125: Packet++/CMakeFiles/Packet++.dir/all] Error 2\nmake: *** [Makefile:166: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

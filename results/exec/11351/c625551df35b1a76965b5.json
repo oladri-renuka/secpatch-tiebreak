@@ -1,0 +1,12 @@
+{
+ "task_id": "11351",
+ "key": "c625551df35b1a76965b5",
+ "n_chars": 1025,
+ "testcase_seconds": 748.2506902217865,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "                     ~~~~ ^\nhb-subset-plan.cc:127:12: error: no member named 'get_glyph_contour_points' in 'OT::glyf::accelerator_t'\n      glyf.get_glyph_contour_points (gid, points.arrayZ, num_points);\n      ~~~~ ^\nhb-subset-plan.cc:128:43: error: no member named 'length' in 'hb_vector_t<unsigned int, 8>'\n      for (unsigned int i = 0; i < points.length; i++)\n                                   ~~~~~~ ^\nhb-subset-plan.cc:146:11: error: reference to non-static member function must be called; did you mean to call it with no arguments?\n  glyphs->arrayZ[j++] = gid;\n  ~~~~~~~~^~~~~~\n                ()\n./hb-vector.hh:74:17: note: possible target for call\n  inline Type * arrayZ (void)\n                ^\n./hb-vector.hh:76:23: note: possible target for call\n  inline const Type * arrayZ (void) const\n                      ^\nhb-subset-plan.cc:148:13: error: reference to non-static member function must be called; did you mean to call it with no arguments?\n    glyphs->arrayZ[j++] = gid;\n    ~~~~~~~~^~~~~~\n                  ()\n./hb-vector.hh:74:17: note: possible target for call\n  inline Type * arrayZ (void)\n                ^\n./hb-vector.hh:76:23: note: possible target for call\n  inline const Type * arrayZ (void) const\n                      ^\n6 errors generated.\nmake[4]: *** [libharfbuzz_subset_la-hb-subset-plan.lo] Error 1\nmake[4]: *** Waiting for unfinished jobs....\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

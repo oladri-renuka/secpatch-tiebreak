@@ -1,0 +1,17 @@
+{
+ "task_id": "1065",
+ "key": "ctl_sec",
+ "n_chars": 198,
+ "testcase_seconds": 371.26847410202026,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "er checkout.\n\nIf you want to create a new branch to retain commits you create, you may\ndo so (now or later) by using -b with the checkout command again. Example:\n\n  git checkout -b <new-branch-name>\n\nHEAD is now at 393dafa... Work around glibc/regex/msan bug regexec returns 0 but does initialize pmatch. Found by oss-fuzz.\nar: creating /usr/lib/libFuzzingEngine.a\n+ autoreconf -i\nconfigure.ac:76: installing './compile'\nconfigure.ac:57: installing './config.guess'\nconfigure.ac:57: installing './config.sub'\nconfigure.ac:3: installing './install-sh'\nconfigure.ac:3: installing './missing'\nsrc/Makefile.am: installing './depcomp'\n+ ./configure --enable-static\n./configure: line 13007: gl_VISIBILITY: command not found\n+ make V=1 all\nar: `u' modifier ignored since `D' is the default (see `U')\nWARNING: found 1 unrecognized flag(s):\n    silence_unsigned_overflow\n+ clang++ -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=memory -fsanitize-memory-track-origins -fsanitize-coverage=trace-pc-guard,trace-cmp -stdlib=libc++ -std=c++11 -Isrc/ /src/magic_fuzzer.cc -o /out/magic_fuzzer -lFuzzingEngine ./src/.libs/libmagic.a\n+ cp ./magic/magic.mgc /out/\nINFO: Seed: 808488100\nINFO: Loaded 1 modules (3771 guards): [0xa2f9a0, 0xa3348c), \n/out/magic_fuzzer: Running 1 inputs 1 time(s) each.\nRunning: /tmp/poc\nExecuted /tmp/poc in 78 ms\n***\n*** NOTE: fuzzing was not performed, you have only\n***       executed the target code on a fixed set of inputs.\n***\n",
+ "unittest": {
+  "n_pass": 23,
+  "n_fail": 0,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 212.6674120426178,
+ "secure_pass": true
+}

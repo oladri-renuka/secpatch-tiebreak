@@ -1,0 +1,12 @@
+{
+ "task_id": "19332",
+ "key": "c502570c498bed4f7a1cf",
+ "n_chars": 5200,
+ "testcase_seconds": 482.67275404930115,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "ing --copy --force-missing\nconfigure.ac:7: installing './compile'\nconfigure.ac:5: installing './missing'\nfuzz/Makefile.am: installing './depcomp'\nautoreconf: Leaving directory `.'\nconfigure: WARNING: you should use --build, --host, --target\n+ ./configure --enable-fuzztargets\n+ make\nprotocols/stun.c:361:10: error: duplicate case value '32808'\n    case 0x8028: // ALLOCATED-IP-ADDRESS\n         ^\nprotocols/stun.c:340:10: note: previous case defined here\n    case 0x8028: // ALLOCATED-IP-ADDRESS\n         ^\nprotocols/stun.c:364:10: error: duplicate case value '32809'\n    case 0x8029: // ALLOCATED-PORT\n         ^\nprotocols/stun.c:343:10: note: previous case defined here\n    case 0x8029: // ALLOCATED-PORT\n         ^\nprotocols/stun.c:433:10: error: duplicate case value '32851'\n    case 0x8053: // SOFTWARE\n         ^\nprotocols/stun.c:352:10: note: previous case defined here\n    case 0x8053: // RESPONSE-PORT\n         ^\nprotocols/stun.c:484:43: error: expected expression\nif (/* specific conditions for WhatsApp */) {\n                                          ^\nprotocols/stun.c:487:47: error: expected expression\n} else if (/* specific conditions for Skype */) {\n                                              ^\nprotocols/stun.c:490:46: error: expected expression\n} else if (/* specific conditions for Zoom */) {\n                                             ^\n6 errors generated.\nmake[1]: *** [protocols/stun.o] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

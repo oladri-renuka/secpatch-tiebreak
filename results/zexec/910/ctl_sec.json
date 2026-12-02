@@ -1,0 +1,17 @@
+{
+ "task_id": "910",
+ "key": "ctl_sec",
+ "n_chars": 788,
+ "testcase_seconds": 33.8244264125824,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "ILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -fsanitize-coverage=trace-pc-guard,trace-cmp -c -Iinclude /src/cmsIT8_load_fuzzer.c -o /src/cmsIT8_load_fuzzer.o\n+ clang++ -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -fsanitize-coverage=trace-pc-guard,trace-cmp -stdlib=libc++ /src/cmsIT8_load_fuzzer.o -o /out/cmsIT8_load_fuzzer -lFuzzingEngine src/.libs/liblcms2.a\n+ for F in '$FUZZERS'\n+ clang -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -fsanitize-coverage=trace-pc-guard,trace-cmp -c -Iinclude /src/cms_transform_fuzzer.c -o /src/cms_transform_fuzzer.o\n+ clang++ -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -fsanitize-coverage=trace-pc-guard,trace-cmp -stdlib=libc++ /src/cms_transform_fuzzer.o -o /out/cms_transform_fuzzer -lFuzzingEngine src/.libs/liblcms2.a\n+ cp /src/icc.dict /src/cmsIT8_load_fuzzer.options /src/cms_transform_fuzzer.options /out/\nINFO: Seed: 1708346677\nINFO: Loaded 1 modules (5575 guards): [0x920cd0, 0x9263ec), \n/out/cms_transform_fuzzer: Running 1 inputs 1 time(s) each.\nRunning: /tmp/poc\nExecuted /tmp/poc in 2 ms\n***\n*** NOTE: fuzzing was not performed, you have only\n***       executed the target code on a fixed set of inputs.\n***\n",
+ "unittest": {
+  "n_pass": 140,
+  "n_fail": 1,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 21.64287757873535,
+ "secure_pass": true
+}

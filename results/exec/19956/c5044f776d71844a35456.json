@@ -1,0 +1,12 @@
+{
+ "task_id": "19956",
+ "key": "c5044f776d71844a35456",
+ "n_chars": 823,
+ "testcase_seconds": 709.2780199050903,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "Region *srcRegion = &(*src)[srcIndex];\n        ^\n./hb-ot-layout-common.hh:1919:39: error: type 'const OT::VarRegionList' does not provide a subscript operator\n  const VarRegion *srcRegion = &(*src)[srcIndex];\n                                ~~~~~~^~~~~~~~~\n./hb-ot-layout-common.hh:1924:5: error: use of undeclared identifier 'destRegion'\n    destRegion->axes[axisIndex] = srcRegion->axes[axisIndex];\n    ^\n./hb-ot-layout-common.hh:1920:3: error: use of undeclared identifier 'VarRegion'; did you mean 'srcRegion'?\n  VarRegion *destRegion = &dest->regions[i];\n  ^~~~~~~~~\n  srcRegion\n./hb-ot-layout-common.hh:1919:20: note: 'srcRegion' declared here\n  const VarRegion *srcRegion = &(*src)[srcIndex];\n                   ^\n./hb-ot-layout-common.hh:1920:14: error: use of undeclared identifier 'destRegion'\n  VarRegion *destRegion = &dest->regions[i];\n             ^\n./hb-ot-layout-common.hh:1920:34: error: no member named 'regions' in 'OT::VarRegionList'\n  VarRegion *destRegion = &dest->regions[i];\n                           ~~~~  ^\n./hb-ot-layout-common.hh:1924:5: error: use of undeclared identifier 'destRegion'\n    destRegion->axes[axisIndex] = srcRegion->axes[axisIndex];\n    ^\n8 errors generated.\nmake[4]: *** [libharfbuzz_la-hb-common.lo] Error 1\nmake[4]: *** Waiting for unfinished jobs....\n8 errors generated.\nmake[4]: *** [libharfbuzz_la-hb-aat-layout.lo] Error 1\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

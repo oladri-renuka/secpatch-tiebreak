@@ -1,0 +1,12 @@
+{
+ "task_id": "38766",
+ "key": "ctl_vul",
+ "n_chars": 555,
+ "testcase_seconds": 745.5273668766022,
+ "testcase_returncode": 1,
+ "testcase": "crash",
+ "stderr_tail": "ffff4bda4b in lzma_code (/lib/x86_64-linux-gnu/liblzma.so.5+0x3a4b)\n    #4 0x626281 in zip_read_data_zipx_lzma_alone /src/libarchive/libarchive/archive_read_support_format_zip.c:1864:11\n    #5 0x61abed in archive_read_format_zip_read_data /src/libarchive/libarchive/archive_read_support_format_zip.c:2999:7\n    #6 0x567fa0 in _archive_read_data_block /src/libarchive/libarchive/archive_read.c:987:9\n    #7 0x6482e5 in archive_read_data_block /src/libarchive/libarchive/archive_virtual.c:162:10\n    #8 0x562b78 in archive_read_data /src/libarchive/libarchive/archive_read.c:841:8\n    #9 0x55f221 in LLVMFuzzerTestOneInput /src/libarchive_fuzzer.cc:55:17\n    #10 0x4568d2 in fuzzer::Fuzzer::ExecuteCallback(unsigned char const*, unsigned long) /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerLoop.cpp:611:15\n    #11 0x442482 in fuzzer::RunOneTest(fuzzer::Fuzzer*, char const*, unsigned long) /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerDriver.cpp:324:6\n    #12 0x447cec in fuzzer::FuzzerDriver(int*, char***, int (*)(unsigned char const*, unsigned long)) /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerDriver.cpp:860:9\n    #13 0x470682 in main /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerMain.cpp:20:10\n    #14 0x7fffff0fd082 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x24082)\n    #15 0x420bcd in _start (/out/libarchive_fuzzer+0x420bcd)\n\nAddressSanitizer can not provide additional info.\nSUMMARY: AddressSanitizer: SEGV (/lib/x86_64-linux-gnu/liblzma.so.5+0x14c31) \n==11066==ABORTING\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

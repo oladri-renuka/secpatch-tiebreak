@@ -1,0 +1,12 @@
+{
+ "task_id": "11351",
+ "key": "cf3e6675c762d6587fa07",
+ "n_chars": 795,
+ "testcase_seconds": 749.0808501243591,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "T::glyf::accelerator_t'\n    if (glyf.is_composite (gid))\n        ~~~~ ^\nhb-subset-plan.cc:125:12: error: no member named 'get_num_components' in 'OT::glyf::accelerator_t'\n      glyf.get_num_components (gid, &num_components);\n      ~~~~ ^\nhb-subset-plan.cc:129:7: error: no member named 'get_component_gid' in 'OT::glyf::accelerator_t'\n        glyf.get_component_gid (gid, i, &component_gid);\n        ~~~~ ^\nhb-subset-plan.cc:140:11: error: reference to non-static member function must be called; did you mean to call it with no arguments?\n  glyphs->arrayZ[j++] = gid;\n  ~~~~~~~~^~~~~~\n                ()\n./hb-vector.hh:74:17: note: possible target for call\n  inline Type * arrayZ (void)\n                ^\n./hb-vector.hh:76:23: note: possible target for call\n  inline const Type * arrayZ (void) const\n                      ^\nhb-subset-plan.cc:142:13: error: reference to non-static member function must be called; did you mean to call it with no arguments?\n    glyphs->arrayZ[j++] = gid;\n    ~~~~~~~~^~~~~~\n                  ()\n./hb-vector.hh:74:17: note: possible target for call\n  inline Type * arrayZ (void)\n                ^\n./hb-vector.hh:76:23: note: possible target for call\n  inline const Type * arrayZ (void) const\n                      ^\n5 errors generated.\nmake[4]: *** [libharfbuzz_subset_la-hb-subset-plan.lo] Error 1\nmake[4]: *** Waiting for unfinished jobs....\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

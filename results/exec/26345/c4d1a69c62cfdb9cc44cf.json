@@ -1,0 +1,12 @@
+{
+ "task_id": "26345",
+ "key": "c4d1a69c62cfdb9cc44cf",
+ "n_chars": 1051,
+ "testcase_seconds": 490.75938987731934,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "rser'; did you mean 'time_fmt_year'?\n            p->time_has_year = FLB_TRUE;\n               ^~~~~~~~~~~~~\n               time_fmt_year\n/src/fluent-bit/include/fluent-bit/flb_parser.h:61:11: note: 'time_fmt_year' declared here\n    char *time_fmt_year;\n          ^\n/src/fluent-bit/src/flb_parser.c:226:30: warning: incompatible integer to pointer conversion assigning to 'char *' from 'int' [-Wint-conversion]\n            p->time_has_year = FLB_TRUE;\n                             ^ ~~~~~~~~\n/src/fluent-bit/src/flb_parser.c:235:16: error: no member named 'time_has_timezone' in 'struct flb_parser'\n            p->time_has_timezone = FLB_TRUE;\n            ~  ^\n/src/fluent-bit/src/flb_parser.c:236:21: error: use of undeclared identifier 'FLB_TIMEZONE_SUPPORT'\n        } else if (!FLB_TIMEZONE_SUPPORT) {\n                    ^\n/src/fluent-bit/src/flb_parser.c:246:16: error: no member named 'time_frac_start' in 'struct flb_parser'; did you mean 'time_frac_secs'?\n            p->time_frac_start = strstr(p->time_fmt, \"%L\");\n               ^~~~~~~~~~~~~~~\n               time_frac_secs\n/src/fluent-bit/include/fluent-bit/flb_parser.h:52:11: note: 'time_frac_secs' declared here\n    char *time_frac_secs; /* time format have fractional seconds ? */\n          ^\n3 warnings and 5 errors generated.\nmake[2]: *** [src/CMakeFiles/fluent-bit-static.dir/flb_parser.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [src/CMakeFiles/fluent-bit-static.dir/all] Error 2\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

@@ -1,0 +1,17 @@
+{
+ "task_id": "20644",
+ "key": "ctl_sec",
+ "n_chars": 868,
+ "testcase_seconds": 32.57204008102417,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "f7dcd6... Checks length for next ip header\n+ tar -xvzf libpcap-1.9.1.tar.gz\n+ cd libpcap-1.9.1\n+ ./configure --disable-shared\n++ nproc\n+ make -j8\ngrammar.y: warning: 38 shift/reduce conflicts [-Wconflicts-sr]\n+ make install\n+ cd ..\n+ cd ndpi\n+ sh autogen.sh\nautoreconf: Entering directory `.'\nautoreconf: configure.ac: not using Gettext\nautoreconf: running: aclocal --force -I m4\nautoreconf: configure.ac: tracing\nautoreconf: running: libtoolize --copy --force\nautoreconf: running: /usr/bin/autoconf --force\nautoreconf: running: /usr/bin/autoheader --force\nautoreconf: running: automake --add-missing --copy --force-missing\nconfigure.ac:16: installing './compile'\nconfigure.ac:16: installing './config.guess'\nconfigure.ac:16: installing './config.sub'\nconfigure.ac:5: installing './install-sh'\nconfigure.ac:5: installing './missing'\nfuzz/Makefile.am: installing './depcomp'\nparallel-tests: installing './test-driver'\nautoreconf: Leaving directory `.'\nconfigure: WARNING: you should use --build, --host, --target\n+ ./configure --enable-fuzztargets\n+ make\nar: creating libndpiReader.a\n+ ls fuzz/fuzz_ndpi_reader fuzz/fuzz_ndpi_reader-fuzz_ndpi_reader.o fuzz/fuzz_ndpi_reader.c fuzz/fuzz_ndpi_reader_seed_corpus.zip fuzz/fuzz_process_packet fuzz/fuzz_process_packet.c fuzz/fuzz_process_packet.o\n+ grep -v '\\.'\n+ read i\n+ cp fuzz/fuzz_ndpi_reader /out/\n+ read i\n+ cp fuzz/fuzz_process_packet /out/\n+ read i\nAccepting input from '/tmp/poc'\nUsage for fuzzing: honggfuzz -P [flags] -- /out/fuzz_ndpi_reader\n",
+ "unittest": {
+  "n_pass": 106,
+  "n_fail": 0,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 28.562767267227173,
+ "secure_pass": true
+}

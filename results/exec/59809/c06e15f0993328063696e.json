@@ -1,0 +1,12 @@
+{
+ "task_id": "59809",
+ "key": "c06e15f0993328063696e",
+ "n_chars": 225,
+ "testcase_seconds": 855.5334739685059,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "ag(uint8_t* tagRawData) : TLVRecord(tagRawData) { }\n                                 ^\n/src/PcapPlusPlus/Packet++/header/PPPoELayer.h:232:9: note: candidate constructor (the implicit copy constructor) not viable: requires 1 argument, but 0 were provided\n                class PPPoETag : public TLVRecord<uint16_t, uint16_t>\n                      ^\nIn file included from /src/PcapPlusPlus/Packet++/src/PPPoELayer.cpp:3:\nIn file included from /src/PcapPlusPlus/Packet++/header/PPPoELayer.h:5:\n/src/PcapPlusPlus/Packet++/header/TLVData.h:260:15: error: no matching constructor for initialization of 'pcpp::PPPoEDiscoveryLayer::PPPoETag'\nTLVRecordType firstRecord;\n              ^\n/src/PcapPlusPlus/Packet++/header/PPPoELayer.h:239:13: note: candidate constructor not viable: requires single argument 'tagRawData', but no arguments were provided\n                        explicit PPPoETag(uint8_t* tagRawData) : TLVRecord(tagRawData) { }\n                                 ^\n/src/PcapPlusPlus/Packet++/header/PPPoELayer.h:232:9: note: candidate constructor (the implicit copy constructor) not viable: requires 1 argument, but 0 were provided\n                class PPPoETag : public TLVRecord<uint16_t, uint16_t>\n                      ^\n2 errors generated.\nmake[2]: *** [Packet++/CMakeFiles/Packet++.dir/build.make:538: Packet++/CMakeFiles/Packet++.dir/src/PPPoELayer.cpp.o] Error 1\nmake[1]: *** [CMakeFiles/Makefile2:1125: Packet++/CMakeFiles/Packet++.dir/all] Error 2\nmake: *** [Makefile:166: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

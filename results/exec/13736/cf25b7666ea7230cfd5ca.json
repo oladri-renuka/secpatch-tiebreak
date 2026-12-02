@@ -1,0 +1,12 @@
+{
+ "task_id": "13736",
+ "key": "cf25b7666ea7230cfd5ca",
+ "n_chars": 373,
+ "testcase_seconds": 484.7079508304596,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "omake --add-missing --copy --force-missing\nconfigure.ac:17: installing './compile'\nconfigure.ac:12: installing './missing'\nsrc/Makefile.am: installing './depcomp'\nautoreconf: Leaving directory `.'\n+ ./configure --enable-static --disable-shared\n+ make clean\n++ nproc\n+ make -j8 CPPFLAGS=-DHB_NO_VISIBILITY V=1 all\nar: `u' modifier ignored since `D' is the default (see `U')\nIn file included from hb-subset-cff2.cc:28:\nIn file included from ./hb-ot-cff2-table.hh:31:\n./hb-ot-cff-common.hh:524:15: error: no member named 'fds' in 'CFF::FDArray<OT::IntType<unsigned int, 4> >'\n        this->fds.set_offset (i, offset, offsetSize);\n        ~~~~  ^\nhb-subset-cff2.cc:515:25: note: in instantiation of function template specialization 'CFF::FDArray<OT::IntType<unsigned int, 4> >::serialize<CFF::cff2_font_dict_values_t, CFF::cff_font_dict_op_serializer_t>' requested here\n    if (unlikely (!fda->serialize (&c, plan.offsets.FDArrayInfo.offSize,\n                        ^\nIn file included from hb-subset-cff2.cc:28:\nIn file included from ./hb-ot-cff2-table.hh:31:\n./hb-ot-cff-common.hh:529:11: error: no member named 'fds' in 'CFF::FDArray<OT::IntType<unsigned int, 4> >'\n    this->fds.set_offset (fdCount, offset, offsetSize); // End offset\n    ~~~~  ^\n2 errors generated.\nmake[4]: *** [libharfbuzz_subset_la-hb-subset-cff2.lo] Error 1\nmake[4]: *** Waiting for unfinished jobs....\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

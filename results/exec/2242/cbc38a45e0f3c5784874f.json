@@ -1,0 +1,12 @@
+{
+ "task_id": "2242",
+ "key": "cbc38a45e0f3c5784874f",
+ "n_chars": 345,
+ "testcase_seconds": 541.2216579914093,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "unfinished jobs....\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n+ autoreconf -i\n+ ./configure --enable-static\n./configure: line 13007: gl_VISIBILITY: command not found\n+ make V=1 all\nsoftmagic.c:1196:59: error: no member named 'str_line_count' in 'struct magic'\nuint32_t linecnt = (m->str_flags & REGEX_LINE_COUNT) ? m->str_line_count : 0;\n                                                       ~  ^\nsoftmagic.c:1200:28: error: no member named 'line_ending_len' in 'struct magic'\n    bytecnt = linecnt * m->line_ending_len; // Assuming line_ending_len is a constant or field in the magic_set structure\n                        ~  ^\nsoftmagic.c:1213:9: error: use of undeclared identifier 'lines'\n                        for (lines = linecnt, b = buf; lines && b < end &&\n                             ^\nsoftmagic.c:1213:35: error: use of undeclared identifier 'lines'\n                        for (lines = linecnt, b = buf; lines && b < end &&\n                                                       ^\nsoftmagic.c:1218:9: error: use of undeclared identifier 'lines'\n                             lines--, b++) {\n                             ^\nsoftmagic.c:1223:8: error: use of undeclared identifier 'lines'\n                        if (lines)\n                            ^\n6 errors generated.\nmake[3]: *** [softmagic.lo] Error 1\nmake[3]: *** Waiting for unfinished jobs....\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

@@ -1,0 +1,17 @@
+{
+ "task_id": "58262",
+ "key": "ctl_sec",
+ "n_chars": 522,
+ "testcase_seconds": 596.0965030193329,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "ate(): B-tree iteration failed\n    major: B-Tree node\n    minor: Iteration failed\n  #010: H5B.c line 1155 in H5B__iterate_helper(): B-tree iteration failed\n    major: B-Tree node\n    minor: Iteration failed\n  #011: H5Gnode.c line 976 in H5G__node_iterate(): iteration operator failed\n    major: Symbol table\n    minor: Can't move to next iterator location\n  #012: H5Gint.c line 917 in H5G__visit_cb(): unable to get object info\n    major: Symbol table\n    minor: Can't get value\n  #013: H5Oint.c line 2589 in H5O_get_rc_and_type(): unable to load object header\n    major: Object header\n    minor: Unable to protect metadata\n  #014: H5Oint.c line 1051 in H5O_protect(): unable to load object header\n    major: Object header\n    minor: Unable to protect metadata\n  #015: H5AC.c line 1426 in H5AC_protect(): H5C_protect() failed\n    major: Object cache\n    minor: Unable to protect metadata\n  #016: H5C.c line 2368 in H5C_protect(): can't load entry\n    major: Object cache\n    minor: Unable to load metadata into cache\n  #017: H5C.c line 7137 in H5C__load_entry(): invalid len with respect to EOA\n    major: Object cache\n    minor: Bad value\n  #018: H5C.c line 7054 in H5C__verify_len_eoa(): address of object past end of allocation\n    major: Object cache\n    minor: Bad value\n==20914==WARNING: AddressSanitizer failed to allocate 0x5000000000032 bytes\nExecuted /tmp/poc in 306 ms\n***\n*** NOTE: fuzzing was not performed, you have only\n***       executed the target code on a fixed set of inputs.\n***\n",
+ "unittest": {
+  "n_pass": 1953,
+  "n_fail": 808,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 2487.3868691921234,
+ "secure_pass": true
+}

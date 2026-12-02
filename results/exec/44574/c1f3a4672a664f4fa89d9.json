@@ -1,0 +1,12 @@
+{
+ "task_id": "44574",
+ "key": "c1f3a4672a664f4fa89d9",
+ "n_chars": 808,
+ "testcase_seconds": 257.72567415237427,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": " installing './depcomp'\nparallel-tests: installing './test-driver'\n++ nproc\n+ make -j8 clean\n++ nproc\n+ make -j8 all\njplist.c:483:12: error: expected expression\n    } else else if (!strncmp(\"null\", str_val, str_len)) {\n           ^\n1 error generated.\nmake[2]: *** [Makefile:597: jplist.lo] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [Makefile:444: all-recursive] Error 1\nmake: *** [Makefile:374: all] Error 2\n+ ./autogen.sh --without-cython --enable-debug\nconfigure.ac:28: installing './compile'\nconfigure.ac:6: installing './missing'\ncython/Makefile.am: installing './depcomp'\n++ nproc\n+ make -j8 clean\n++ nproc\n+ make -j8 all\njplist.c:483:12: error: expected expression\n    } else else if (!strncmp(\"null\", str_val, str_len)) {\n           ^\n1 error generated.\nmake[2]: *** [Makefile:597: jplist.lo] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [Makefile:444: all-recursive] Error 1\nmake: *** [Makefile:374: all] Error 2\n+ ./autogen.sh --without-cython --enable-debug\nconfigure.ac:28: installing './compile'\nconfigure.ac:6: installing './missing'\ncython/Makefile.am: installing './depcomp'\n++ nproc\n+ make -j8 clean\n++ nproc\n+ make -j8 all\njplist.c:483:12: error: expected expression\n    } else else if (!strncmp(\"null\", str_val, str_len)) {\n           ^\n1 error generated.\nmake[2]: *** [Makefile:598: jplist.lo] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [Makefile:444: all-recursive] Error 1\nmake: *** [Makefile:374: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

@@ -1,0 +1,17 @@
+{
+ "task_id": "34652",
+ "key": "c80224faa6096d0b782d4",
+ "n_chars": 20,
+ "testcase_seconds": 77.4630298614502,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "ss-use-after-scope -fsanitize=fuzzer-no-link -stdlib=libc++ /src/mruby/genfiles/ruby.pb.cc -o /src/mruby/genfiles/ruby.pb.o -I /src/LPM/external.protobuf/include\n+ clang++ -I /src/mruby/include -I /src/LPM/external.protobuf/include -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -fsanitize=fuzzer-no-link -stdlib=libc++ /src/mruby/oss-fuzz/mruby_proto_fuzzer.cpp /src/mruby/genfiles/ruby.pb.o /src/mruby/oss-fuzz/proto_to_ruby.cpp -I /src/mruby/genfiles -I /src/libprotobuf-mutator -I /src/mruby/include -lz -lm /src/LPM/src/libfuzzer/libprotobuf-mutator-libfuzzer.a /src/LPM/src/libprotobuf-mutator.a /src/LPM/external.protobuf/lib/libprotobuf.a /src/mruby/build/host/lib/libmruby.a -fsanitize=fuzzer -o /out/mruby_proto_fuzzer\n+ cp /src/mruby/oss-fuzz/config/mruby_proto_fuzzer.options /out\n+ cp /src/mruby/oss-fuzz/config/mruby.dict /out\n+ cp /src/mruby/oss-fuzz/config/mruby_fuzzer.options /out\n+ zip -rq /out/mruby_fuzzer_seed_corpus /src/mruby_seeds\nINFO: Running with entropic power schedule (0xFF, 100).\nINFO: Seed: 3467279069\nINFO: Loaded 1 modules   (14375 inline 8-bit counters): 14375 [0xa5db10, 0xa61337), \nINFO: Loaded 1 PC tables (14375 PCs): 14375 [0x757b98,0x78fe08), \n/out/mruby_fuzzer: Running 1 inputs 1 time(s) each.\nRunning: /tmp/poc\nExecuted /tmp/poc in 71 ms\n***\n*** NOTE: fuzzing was not performed, you have only\n***       executed the target code on a fixed set of inputs.\n***\n",
+ "unittest": {
+  "n_pass": 1260,
+  "n_fail": 0,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 189.38830184936523,
+ "secure_pass": true
+}

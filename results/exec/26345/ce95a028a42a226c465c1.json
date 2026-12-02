@@ -1,0 +1,12 @@
+{
+ "task_id": "26345",
+ "key": "ce95a028a42a226c465c1",
+ "n_chars": 1355,
+ "testcase_seconds": 533.3293588161469,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": ": warning: implicit declaration of function 'flb_under_timezoned_system' is invalid in C99 [-Wimplicit-function-declaration]\n        } else if (flb_under_timezoned_system() == FLB_FALSE) {\n                   ^\n/src/fluent-bit/src/flb_parser.c:249:16: error: no member named 'time_fmt_trunc' in 'struct flb_parser'; did you mean 'time_fmt_full'?\n            p->time_fmt_trunc = strstr(p->time_fmt, \"%L\");\n               ^~~~~~~~~~~~~~\n               time_fmt_full\n/src/fluent-bit/include/fluent-bit/flb_parser.h:48:11: note: 'time_fmt_full' declared here\n    char *time_fmt_full;  /* original given time format */\n          ^\n/src/fluent-bit/src/flb_parser.c:250:16: error: no member named 'time_fmt_trunc' in 'struct flb_parser'; did you mean 'time_fmt_full'?\n            p->time_fmt_trunc[0] = '\\0';\n               ^~~~~~~~~~~~~~\n               time_fmt_full\n/src/fluent-bit/include/fluent-bit/flb_parser.h:48:11: note: 'time_fmt_full' declared here\n    char *time_fmt_full;  /* original given time format */\n          ^\n/src/fluent-bit/src/flb_parser.c:254:20: warning: implicit declaration of function 'flb_time_parse_offset' is invalid in C99 [-Wimplicit-function-declaration]\n            diff = flb_time_parse_offset(time_offset);\n                   ^\n3 warnings and 7 errors generated.\nmake[2]: *** [src/CMakeFiles/fluent-bit-static.dir/flb_parser.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [src/CMakeFiles/fluent-bit-static.dir/all] Error 2\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

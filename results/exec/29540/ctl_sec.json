@@ -1,0 +1,17 @@
+{
+ "task_id": "29540",
+ "key": "ctl_sec",
+ "n_chars": 546,
+ "testcase_seconds": 537.3977172374725,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "e_object_open(): unable to open object by address\n    major: Object header\n    minor: Can't open object\n  #004: H5Oint.c line 753 in H5O_open_by_addr(): unable to open object\n    major: Object header\n    minor: Can't open object\n  #005: H5Oint.c line 785 in H5O_open_by_loc(): unable to determine object class\n    major: Object header\n    minor: Can't get value\n  #006: H5Oint.c line 1768 in H5O__obj_class(): unable to load object header\n    major: Object header\n    minor: Unable to protect metadata\n  #007: H5Oint.c line 1082 in H5O_protect(): unable to load object header\n    major: Object header\n    minor: Unable to protect metadata\n  #008: H5AC.c line 1312 in H5AC_protect(): H5C_protect() failed\n    major: Object cache\n    minor: Unable to protect metadata\n  #009: H5C.c line 2346 in H5C_protect(): can't load entry\n    major: Object cache\n    minor: Unable to load metadata into cache\n  #010: H5C.c line 6689 in H5C_load_entry(): incorrect metadatda checksum after all read attempts\n    major: Object cache\n    minor: Read failed\n  #011: H5Ocache.c line 220 in H5O__cache_get_final_load_size(): can't deserialize object header prefix\n    major: Object header\n    minor: Unable to decode value\n  #012: H5Ocache.c line 1232 in H5O__prefix_deserialize(): bad object header version number\n    major: Object header\n    minor: Wrong version number\nExecuted /tmp/poc in 411 ms\n***\n*** NOTE: fuzzing was not performed, you have only\n***       executed the target code on a fixed set of inputs.\n***\n",
+ "unittest": {
+  "n_pass": 1953,
+  "n_fail": 808,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 2477.644497156143,
+ "secure_pass": true
+}

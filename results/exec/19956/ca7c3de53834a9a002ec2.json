@@ -1,0 +1,12 @@
+{
+ "task_id": "19956",
+ "key": "ca7c3de53834a9a002ec2",
+ "n_chars": 834,
+ "testcase_seconds": 716.6664340496063,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "ber named 'get_values' in 'hb_bimap_t'\n      unsigned src_index = regionmapping.get_values()[i];\n                           ~~~~~~~~~~~~~ ^\n./hb-ot-layout-common.hh:1913:13: error: unknown type name 'VarRegion'\n      const VarRegion *src_region = &(*src)[src_index];\n            ^\n./hb-ot-layout-common.hh:1913:44: error: type 'const OT::VarRegionList' does not provide a subscript operator\n      const VarRegion *src_region = &(*src)[src_index];\n                                     ~~~~~~^~~~~~~~~~\n./hb-ot-layout-common.hh:1914:7: error: unknown type name 'VarRegion'\n      VarRegion *dest_region = c->allocate_size<VarRegion> (offset);\n      ^\n./hb-ot-layout-common.hh:1914:49: error: use of undeclared identifier 'VarRegion'\n      VarRegion *dest_region = c->allocate_size<VarRegion> (offset);\n                                                ^\n./hb-ot-layout-common.hh:1914:60: error: expected unqualified-id\n      VarRegion *dest_region = c->allocate_size<VarRegion> (offset);\n                                                           ^\n./hb-ot-layout-common.hh:1918:17: error: use of undeclared identifier 'VarRegion'\n      offset -= VarRegion::static_size;\n                ^\n8 errors generated.\nmake[4]: *** [libharfbuzz_la-hb-common.lo] Error 1\nmake[4]: *** Waiting for unfinished jobs....\n8 errors generated.\nmake[4]: *** [libharfbuzz_la-hb-aat-layout.lo] Error 1\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

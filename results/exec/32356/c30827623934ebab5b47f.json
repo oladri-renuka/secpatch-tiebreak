@@ -1,0 +1,12 @@
+{
+ "task_id": "32356",
+ "key": "c30827623934ebab5b47f",
+ "n_chars": 458,
+ "testcase_seconds": 169.0242133140564,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "stry->check_child_type(container, a)) {\n    ~~~~~~~~~~~~~~~~~~~  ^\nisomedia/box_funcs.c:1736:68: error: no member named 'check_child_type' in 'struct box_registry_entry'\nif (container->registry->check_child_type && !container->registry->check_child_type(container, a)) {\n                                              ~~~~~~~~~~~~~~~~~~~  ^\n2 errors generated.\nmake[1]: *** [../config.mak:141: isomedia/box_funcs.o] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [Makefile:13: all] Error 2\n+ cd gpac\n+ ./configure --static-build '--extra-cflags=-O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope ' '--extra-ldflags=-O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope '\n+ make\nisomedia/box_funcs.c:1736:26: error: no member named 'check_child_type' in 'struct box_registry_entry'\nif (container->registry->check_child_type && !container->registry->check_child_type(container, a)) {\n    ~~~~~~~~~~~~~~~~~~~  ^\nisomedia/box_funcs.c:1736:68: error: no member named 'check_child_type' in 'struct box_registry_entry'\nif (container->registry->check_child_type && !container->registry->check_child_type(container, a)) {\n                                              ~~~~~~~~~~~~~~~~~~~  ^\n2 errors generated.\nmake[1]: *** [../config.mak:141: isomedia/box_funcs.o] Error 1\nmake: *** [Makefile:13: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

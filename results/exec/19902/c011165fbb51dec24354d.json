@@ -1,0 +1,12 @@
+{
+ "task_id": "19902",
+ "key": "c011165fbb51dec24354d",
+ "n_chars": 477,
+ "testcase_seconds": 239.4955940246582,
+ "testcase_returncode": 1,
+ "testcase": "error: no matching regex case (1)",
+ "stderr_tail": " char*, char**);\n                                                 ^\n1 warning and 1 error generated.\n/src/mruby/src/string.c:2508:3: error: use of undeclared identifier 'base'\n  base = 16;\n  ^\n/src/mruby/src/string.c:2526:25: warning: passing 'const char **' to parameter of type 'char **' discards qualifiers in nested pointer types [-Wincompatible-pointer-types-discards-qualifiers]\n  d = mrb_float_read(p, &end);\n                        ^~~~\n/src/mruby/include/mruby/value.h:91:50: note: passing argument to parameter here\nMRB_API double mrb_float_read(const char*, char**);\n                                                 ^\n1 warning and 1 error generated.\nrake aborted!\nCommand failed with status (1): [clang -std=gnu99 -O1 -fno-omit-frame-point...]\n/src/mruby/lib/mruby/build/command.rb:39:in `_run'\n/src/mruby/lib/mruby/build/command.rb:44:in `rescue in _run'\n/src/mruby/lib/mruby/build/command.rb:40:in `_run'\n/src/mruby/lib/mruby/build/command.rb:98:in `run'\n/src/mruby/lib/mruby/build/command.rb:122:in `block (2 levels) in define_rules'\nCommand failed with status (1): [clang -std=gnu99 -O1 -fno-omit-frame-point...]\n/src/mruby/lib/mruby/build/command.rb:41:in `_run'\n/src/mruby/lib/mruby/build/command.rb:98:in `run'\n/src/mruby/lib/mruby/build/command.rb:122:in `block (2 levels) in define_rules'\nTasks: TOP => all => /src/mruby/build/host/lib/libmruby.flags.mak => /src/mruby/build/host/lib/libmruby.a => /src/mruby/build/host/src/string.o\n(See full trace by running task with --trace)\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

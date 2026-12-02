@@ -1,0 +1,12 @@
+{
+ "task_id": "25240",
+ "key": "c00b13aa3150b357ad97e",
+ "n_chars": 996,
+ "testcase_seconds": 403.29995918273926,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "WARNING: The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested\nNote: switching to '9ddc3a64d7b8f95c7aafd7f6ad2fb97d459c7f0b'.\n\nYou are in 'detached HEAD' state. You can look around, make experimental\nchanges and commit them, and you can discard any commits you make in this\nstate without impacting any branches by switching back to a branch.\n\nIf you want to create a new branch to retain commits you create, you may\ndo so (now or later) by using -c with the switch command. Example:\n\n  git switch -c <new-branch-name>\n\nOr undo this operation with:\n\n  git switch -\n\nTurn off this advice by setting config variable advice.detachedHead to false\n\nHEAD is now at 9ddc3a64d Fixes Crash in Assimp::ObjFileMtlImporter::getFloatValue\n+ cmake CMakeLists.txt -G Ninja -DBUILD_SHARED_LIBS=OFF -DASSIMP_BUILD_ZLIB=ON -DASSIMP_BUILD_TESTS=OFF -DASSIMP_BUILD_ASSIMP_TOOLS=OFF -DASSIMP_BUILD_SAMPLES=OFF\n+ cmake --build .\n+ cmake CMakeLists.txt -G Ninja -DBUILD_SHARED_LIBS=OFF -DASSIMP_BUILD_ZLIB=ON -DASSIMP_BUILD_TESTS=OFF -DASSIMP_BUILD_ASSIMP_TOOLS=OFF -DASSIMP_BUILD_SAMPLES=OFF\n+ cmake --build .\n+ cmake CMakeLists.txt -G Ninja -DBUILD_SHARED_LIBS=OFF -DASSIMP_BUILD_ZLIB=ON -DASSIMP_BUILD_TESTS=OFF -DASSIMP_BUILD_ASSIMP_TOOLS=OFF -DASSIMP_BUILD_SAMPLES=OFF\n+ cmake --build .\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

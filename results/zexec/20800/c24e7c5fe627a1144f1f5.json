@@ -1,0 +1,12 @@
+{
+ "task_id": "20800",
+ "key": "c24e7c5fe627a1144f1f5",
+ "n_chars": 725,
+ "testcase_seconds": 121.31168127059937,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "\nmodules/pe/pe.c:340:42: error: no member named 'Signature' in 'struct _CV_HEADER'; did you mean 'dwSignature'?\n    if (strncmp((char*) codeview_header->Signature, \"RSDS\", 4) == 0) {\n                                         ^~~~~~~~~\n                                         dwSignature\n/usr/include/x86_64-linux-gnu/bits/string2.h:902:15: note: expanded from macro 'strncmp'\n                  ? strcmp (s1, s2) : strncmp (s1, s2, n)))\n                            ^\n/usr/include/x86_64-linux-gnu/bits/string2.h:814:57: note: expanded from macro 'strcmp'\n            ? (__builtin_constant_p (s1) && __string2_1bptr_p (s1)            \\\n                                                               ^\n/usr/include/x86_64-linux-gnu/bits/string2.h:93:63: note: expanded from macro '__string2_1bptr_p'\n  ((size_t)(const void *)((__x) + 1) - (size_t)(const void *)(__x) == 1)\n                                                              ^\n./include/yara/pe.h:489:11: note: 'dwSignature' declared here\n    DWORD dwSignature;\n          ^\nmodules/pe/pe.c:340:17: warning: cast to 'char *' from smaller integer type 'DWORD' (aka 'unsigned int') [-Wint-to-pointer-cast]\n    if (strncmp((char*) codeview_header->Signature, \"RSDS\", 4) == 0) {\n                ^\nfatal error: too many errors emitted, stopping now [-ferror-limit=]\n19 warnings and 20 errors generated.\nmake[2]: *** [modules/pe/pe.lo] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [all] Error 2\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

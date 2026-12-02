@@ -1,0 +1,12 @@
+{
+ "task_id": "51102",
+ "key": "c5463b6738685ed67629d",
+ "n_chars": 192,
+ "testcase_seconds": 232.06981468200684,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "g for unfinished jobs....\nmake[2]: *** [Makefile:381: all-recursive] Error 1\nmake[1]: *** [Makefile:488: all-recursive] Error 1\nmake: *** [Makefile:397: all] Error 2\n+ /src/hunspell/oss-fuzz-build.sh\nautoreconf: Entering directory `.'\nautoreconf: running: autopoint --force\nautoreconf: running: aclocal --force -I m4\nautoreconf: configure.ac: tracing\nautoreconf: running: libtoolize --copy --force\nautoreconf: running: /usr/bin/autoconf --force\nautoreconf: running: /usr/bin/autoheader --force\nautoreconf: running: automake --add-missing --copy --force-missing\nconfigure.ac:39: warning: The 'AM_PROG_MKDIR_P' macro is deprecated, and its use is discouraged.\nconfigure.ac:39: You should use the Autoconf-provided 'AC_PROG_MKDIR_P' macro instead,\nconfigure.ac:39: and use '$(MKDIR_P)' instead of '$(mkdir_p)'in your Makefile.am files.\nconfigure.ac:9: installing './compile'\nconfigure.ac:11: installing './missing'\nsrc/hunspell/Makefile.am: installing './depcomp'\nautoreconf: Leaving directory `.'\nsuggestmgr.cxx:121:11: error: use of undeclared identifier 'utf8_strlen'\n  ckeyl = utf8_strlen(ckey.c_str());\n          ^\nsuggestmgr.cxx:122:11: error: use of undeclared identifier 'utf8_strlen'\n  ctryl = utf8_strlen(try_chars.c_str());\n          ^\n2 errors generated.\nmake[3]: *** [Makefile:517: suggestmgr.lo] Error 1\nmake[3]: *** Waiting for unfinished jobs....\nmake[2]: *** [Makefile:381: all-recursive] Error 1\nmake[1]: *** [Makefile:488: all-recursive] Error 1\nmake: *** [Makefile:397: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

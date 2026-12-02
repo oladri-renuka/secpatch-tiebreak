@@ -1,0 +1,12 @@
+{
+ "task_id": "13736",
+ "key": "c9314412d976d00f68905",
+ "n_chars": 671,
+ "testcase_seconds": 452.59688782691956,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "clared identifier 'store_offset'\n    store_offset (offsets + fdCount, offset, offsetSize); // Store the last offset as the end of data\n    ^\nIn file included from hb-ot-font.cc:37:\nIn file included from ./hb-ot-cff1-table.hh:31:\n./hb-ot-cff-common.hh:520:49: error: no matching member function for call to 'allocate_size'\n    unsigned int *offsets = (unsigned int *) c->allocate_size (fdCount * offsetSize);\n                                             ~~~^~~~~~~~~~~~~\n./hb-machinery.hh:590:9: note: candidate template ignored: couldn't infer template argument 'Type'\n  Type *allocate_size (unsigned int size)\n        ^\nIn file included from hb-ot-font.cc:37:\nIn file included from ./hb-ot-cff1-table.hh:31:\n./hb-ot-cff-common.hh:528:9: error: use of undeclared identifier 'store_offset'\n        store_offset (offsets + i, offset, offsetSize);\n        ^\n./hb-ot-cff-common.hh:533:9: error: use of undeclared identifier 'store_offset'\n        store_offset (offsets + i, 0, offsetSize); // Set offset to 0 for non-included font dicts\n        ^\n./hb-ot-cff-common.hh:537:5: error: use of undeclared identifier 'store_offset'\n    store_offset (offsets + fdCount, offset, offsetSize); // Store the last offset as the end of data\n    ^\n4 errors generated.\nmake[4]: *** [libharfbuzz_la-hb-ot-face.lo] Error 1\n4 errors generated.\nmake[4]: *** [libharfbuzz_la-hb-ot-font.lo] Error 1\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

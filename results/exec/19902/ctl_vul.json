@@ -1,0 +1,12 @@
+{
+ "task_id": "19902",
+ "key": "ctl_vul",
+ "n_chars": 1167,
+ "testcase_seconds": 188.24129390716553,
+ "testcase_returncode": 1,
+ "testcase": "crash",
+ "stderr_tail": "r-overflow /src/mruby/src/string.c:2543:12 in mrb_str_len_to_dbl\nShadow bytes around the buggy address:\n  0x10007f74eed0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x10007f74eee0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x10007f74eef0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x10007f74ef00: f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5\n  0x10007f74ef10: f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5 f5\n=>0x10007f74ef20: f1 f1 f1 f1 00 00 00 00 00 00 00 00[06]f2 f2 f2\n  0x10007f74ef30: f2 f2 00 f3 f3 f3 f3 f3 00 00 00 00 00 00 00 00\n  0x10007f74ef40: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x10007f74ef50: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x10007f74ef60: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x10007f74ef70: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\nShadow byte legend (one shadow byte represents 8 application bytes):\n  Addressable:           00\n  Partially addressable: 01 02 03 04 05 06 07 \n  Heap left redzone:       fa\n  Freed heap region:       fd\n  Stack left redzone:      f1\n  Stack mid redzone:       f2\n  Stack right redzone:     f3\n  Stack after return:      f5\n  Stack use after scope:   f8\n  Global redzone:          f9\n  Global init order:       f6\n  Poisoned by user:        f7\n  Container overflow:      fc\n  Array cookie:            ac\n  Intra object redzone:    bb\n  ASan internal:           fe\n  Left alloca redzone:     ca\n  Right alloca redzone:    cb\n  Shadow gap:              cc\n==908==ABORTING\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

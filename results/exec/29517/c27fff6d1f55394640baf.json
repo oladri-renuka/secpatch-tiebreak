@@ -1,0 +1,12 @@
+{
+ "task_id": "29517",
+ "key": "c27fff6d1f55394640baf",
+ "n_chars": 1021,
+ "testcase_seconds": 951.5797719955444,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "k/share/hdf5_examples/c/.\n+ /usr/bin/install -c ./h5_ref_extern.c /work/share/hdf5_examples/c/.\n+ /usr/bin/install -c ./h5_ref_compat.c /work/share/hdf5_examples/c/.\n+ /usr/bin/install -c ./h5_ref2reg_deprec.c /work/share/hdf5_examples/c/.\n+ /usr/bin/install -c ./h5_shared_mesg.c /work/share/hdf5_examples/c/.\n+ /usr/bin/install -c ./ph5example.c /work/share/hdf5_examples/c/.\n+ /usr/bin/install -c ./h5_vds.c /work/share/hdf5_examples/c/.\n+ /usr/bin/install -c ./h5_vds-exc.c /work/share/hdf5_examples/c/.\n+ /usr/bin/install -c ./h5_vds-exclim.c /work/share/hdf5_examples/c/.\n+ /usr/bin/install -c ./h5_vds-eiger.c /work/share/hdf5_examples/c/.\n+ /usr/bin/install -c ./h5_vds-simpleIO.c /work/share/hdf5_examples/c/.\n+ /usr/bin/install -c ./h5_vds-percival.c /work/share/hdf5_examples/c/.\n+ /usr/bin/install -c ./h5_vds-percival-unlim.c /work/share/hdf5_examples/c/.\n+ /usr/bin/install -c ./h5_vds-percival-unlim-maxmin.c /work/share/hdf5_examples/c/.\n+ /usr/bin/install -c run-c-ex.sh /work/share/hdf5_examples/c/.\n+ /usr/bin/install -c ./README /work/share/hdf5_examples/.\n+ /usr/bin/install -c ./run-all-ex.sh /work/share/hdf5_examples/.\n../src/.libs/libmatio.a(mat73.o): In function `Mat_H5ReadGroupInfo':\n/src/matio/src/mat73.c:890: undefined reference to `H5Aget_num_attrs'\n/src/matio/src/mat73.c:890: undefined reference to `H5Aget_num_attrs'\nclang-12: error: linker command failed with exit code 1 (use -v to see invocation)\nmake[1]: *** [matdump] Error 1\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

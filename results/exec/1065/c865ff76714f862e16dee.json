@@ -1,0 +1,12 @@
+{
+ "task_id": "1065",
+ "key": "c865ff76714f862e16dee",
+ "n_chars": 56,
+ "testcase_seconds": 205.43420577049255,
+ "testcase_returncode": 77,
+ "testcase": "crash",
+ "stderr_tail": "ftmagic.c:108:13\n    #3 0x594174 in mget /src/file/src/softmagic.c:1560:8\n    #4 0x58ec22 in match /src/file/src/softmagic.c:295:12\n    #5 0x58d1d3 in file_softmagic /src/file/src/softmagic.c:108:13\n    #6 0x580180 in file_buffer /src/file/src/funcs.c:254:7\n    #7 0x54a767 in magic_buffer /src/file/src/magic.c:547:6\n    #8 0x498bf1 in LLVMFuzzerTestOneInput /src/magic_fuzzer.cc:52:3\n    #9 0x4d77a9 in fuzzer::Fuzzer::ExecuteCallback(unsigned char const*, unsigned long) /src/libfuzzer/FuzzerLoop.cpp:451:13\n    #10 0x4d83e2 in fuzzer::Fuzzer::RunOne(unsigned char const*, unsigned long) /src/libfuzzer/FuzzerLoop.cpp:408:3\n    #11 0x49a69e in fuzzer::RunOneTest(fuzzer::Fuzzer*, char const*, unsigned long) /src/libfuzzer/FuzzerDriver.cpp:268:6\n    #12 0x4a8edd in fuzzer::FuzzerDriver(int*, char***, int (*)(unsigned char const*, unsigned long)) /src/libfuzzer/FuzzerDriver.cpp:620:9\n    #13 0x4997e1 in main /src/libfuzzer/FuzzerMain.cpp:20:10\n    #14 0x7ffffe6de83f in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2083f)\n\nDEDUP_TOKEN: magiccheck--match--file_softmagic\n  Uninitialized value was created by an allocation of 'pmatch' in the stack frame of function 'magiccheck'\n    #0 0x5952c0 in magiccheck /src/file/src/softmagic.c:1706\n\nDEDUP_TOKEN: magiccheck\nSUMMARY: MemorySanitizer: use-of-uninitialized-value /src/file/src/softmagic.c:365:9 in match\nUnique heap origins: 97\nStack depot allocated bytes: 6504\nUnique origin histories: 11\nHistory depot allocated bytes: 264\nExiting\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

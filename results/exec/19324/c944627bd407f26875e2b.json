@@ -1,0 +1,12 @@
+{
+ "task_id": "19324",
+ "key": "c944627bd407f26875e2b",
+ "n_chars": 571,
+ "testcase_seconds": 496.030485868454,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "         ^\nprotocols/memcached.c:92:47: note: expanded from macro 'MEMCACHED_MATCH'\n#define MEMCACHED_MATCH(cr)     (cr ## _LEN > length || memcmp(offset, cr, cr ## _LEN))\n                                              ^\nprotocols/memcached.c:140:14: error: use of undeclared identifier 'length'\n  else if (! MEMCACHED_MATCH(MCDC_DELETE)) *matches += 1;\n             ^\nprotocols/memcached.c:92:47: note: expanded from macro 'MEMCACHED_MATCH'\n#define MEMCACHED_MATCH(cr)     (cr ## _LEN > length || memcmp(offset, cr, cr ## _LEN))\n                                              ^\nprotocols/memcached.c:141:14: error: use of undeclared identifier 'length'\n  else if (! MEMCACHED_MATCH(MCDC_INCR)) *matches += 1;\n             ^\nprotocols/memcached.c:92:47: note: expanded from macro 'MEMCACHED_MATCH'\n#define MEMCACHED_MATCH(cr)     (cr ## _LEN > length || memcmp(offset, cr, cr ## _LEN))\n                                              ^\nprotocols/memcached.c:142:14: error: use of undeclared identifier 'length'\n  else if (! MEMCACHED_MATCH(MCDC_DECR)) *matches += 1;\n             ^\nprotocols/memcached.c:92:47: note: expanded from macro 'MEMCACHED_MATCH'\n#define MEMCACHED_MATCH(cr)     (cr ## _LEN > length || memcmp(offset, cr, cr ## _LEN))\n                                              ^\nfatal error: too many errors emitted, stopping now [-ferror-limit=]\n20 errors generated.\nmake[1]: *** [protocols/memcached.o] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

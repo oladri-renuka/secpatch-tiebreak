@@ -1,0 +1,12 @@
+{
+ "task_id": "32356",
+ "key": "cccb83d6132e20bf85550",
+ "n_chars": 470,
+ "testcase_seconds": 178.00724291801453,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "lang_rt.asan-x86_64.a(asan_interceptors.cpp.o)\n/usr/bin/ld: ../../bin/gcc/libgpac_static.a(box_funcs.o): in function `gf_isom_box_array_read_ex':\n/src/gpac/src/isomedia/box_funcs.c:1736: undefined reference to `gf_isom_box_check_type_compatibility'\nclang-14: error: linker command failed with exit code 1 (use -v to see invocation)\nmake[2]: *** [Makefile:56: gpac] Error 1\nmake[1]: *** [Makefile:41: apps] Error 2\nmake: *** [Makefile:14: all] Error 2\n+ cd gpac\n+ ./configure --static-build '--extra-cflags=-O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope ' '--extra-ldflags=-O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope '\n+ make\n/usr/bin/ld: /usr/local/lib/clang/14.0.0/lib/linux/libclang_rt.asan-x86_64.a(asan_interceptors_vfork.S.o): warning: common of `__interception::real_vfork' overridden by definition from /usr/local/lib/clang/14.0.0/lib/linux/libclang_rt.asan-x86_64.a(asan_interceptors.cpp.o)\n/usr/bin/ld: ../../bin/gcc/libgpac_static.a(box_funcs.o): in function `gf_isom_box_array_read_ex':\n/src/gpac/src/isomedia/box_funcs.c:1736: undefined reference to `gf_isom_box_check_type_compatibility'\nclang-14: error: linker command failed with exit code 1 (use -v to see invocation)\nmake[2]: *** [Makefile:56: gpac] Error 1\nmake[1]: *** [Makefile:41: apps] Error 2\nmake: *** [Makefile:14: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

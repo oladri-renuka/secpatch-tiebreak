@@ -1,0 +1,12 @@
+{
+ "task_id": "65383",
+ "key": "c8b8462372ca4d91c933f",
+ "n_chars": 1740,
+ "testcase_seconds": 171.3102638721466,
+ "testcase_returncode": 1,
+ "testcase": "crash",
+ "stderr_tail": "dressSanitizer: heap-buffer-overflow /src/htslib/cram/cram_encode.c:3110:5 in cram_encode_aux\nShadow bytes around the buggy address:\n  0x0c047fff89f0: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x0c047fff8a00: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x0c047fff8a10: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa\n  0x0c047fff8a20: fa fa fa fa fa fa fa fa fa fa 05 fa fa fa 00 00\n  0x0c047fff8a30: fa fa 00 02 fa fa 05 fa fa fa fa fa fa fa fa fa\n=>0x0c047fff8a40: fa fa fa fa fa fa fa fa fa fa fa fa fa fa[07]fa\n  0x0c047fff8a50: fa fa 04 fa fa fa fa fa fa fa 00 00 fa fa 04 fa\n  0x0c047fff8a60: fa fa fa fa fa fa fa fa fa fa 00 00 fa fa fa fa\n  0x0c047fff8a70: fa fa fa fa fa fa fa fa fa fa 00 fa fa fa 04 fa\n  0x0c047fff8a80: fa fa 03 fa fa fa 00 07 fa fa 00 00 fa fa 04 fa\n  0x0c047fff8a90: fa fa 00 00 fa fa 00 00 fa fa 04 fa fa fa 00 00\nShadow byte legend (one shadow byte represents 8 application bytes):\n  Addressable:           00\n  Partially addressable: 01 02 03 04 05 06 07 \n  Heap left redzone:       fa\n  Freed heap region:       fd\n  Stack left redzone:      f1\n  Stack mid redzone:       f2\n  Stack right redzone:     f3\n  Stack after return:      f5\n  Stack use after scope:   f8\n  Global redzone:          f9\n  Global init order:       f6\n  Poisoned by user:        f7\n  Container overflow:      fc\n  Array cookie:            ac\n  Intra object redzone:    bb\n  ASan internal:           fe\n  Left alloca redzone:     ca\n  Right alloca redzone:    cb\n==1061==ABORTING\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

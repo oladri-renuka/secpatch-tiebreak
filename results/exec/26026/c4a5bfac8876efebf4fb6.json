@@ -1,0 +1,17 @@
+{
+ "task_id": "26026",
+ "key": "c4a5bfac8876efebf4fb6",
+ "n_chars": 259,
+ "testcase_seconds": 400.7634198665619,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "truncation' [-Wunknown-warning-option]\n1 warning generated.\nwarning: unknown warning option '-Wno-format-truncation' [-Wunknown-warning-option]\n1 warning generated.\nwarning: unknown warning option '-Wno-format-truncation' [-Wunknown-warning-option]\n1 warning generated.\nwarning: unknown warning option '-Wno-format-truncation' [-Wunknown-warning-option]\n1 warning generated.\nwarning: unknown warning option '-Wno-format-truncation' [-Wunknown-warning-option]\n1 warning generated.\nwarning: unknown warning option '-Wno-format-truncation' [-Wunknown-warning-option]\nossfuzz/sndfile_fuzzer.cc:40:5: warning: variable 'new_offset' is used uninitialized whenever switch default is taken [-Wsometimes-uninitialized]\n    default:\n    ^~~~~~~\nossfuzz/sndfile_fuzzer.cc:45:7: note: uninitialized use occurs here\n  if (new_offset > vf->length)\n      ^~~~~~~~~~\nossfuzz/sndfile_fuzzer.cc:24:24: note: initialize the variable 'new_offset' to silence this warning\n  sf_count_t new_offset;\n                       ^\n                        = 0\n2 warnings generated.\nINFO: Running with entropic power schedule (0xFF, 100).\nINFO: Seed: 3009851421\nINFO: Loaded 1 modules   (10053 inline 8-bit counters): 10053 [0x930840, 0x932f85), \nINFO: Loaded 1 PC tables (10053 PCs): 10053 [0x699640,0x6c0a90), \n/out/sndfile_fuzzer: Running 1 inputs 1 time(s) each.\nRunning: /tmp/poc\nExecuted /tmp/poc in 13 ms\n***\n*** NOTE: fuzzing was not performed, you have only\n***       executed the target code on a fixed set of inputs.\n***\n",
+ "unittest": {
+  "n_pass": 780,
+  "n_fail": 0,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 492.398175239563,
+ "secure_pass": true
+}

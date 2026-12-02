@@ -1,0 +1,12 @@
+{
+ "task_id": "49386",
+ "key": "cb11ae003507e57d7ad82",
+ "n_chars": 1404,
+ "testcase_seconds": 189.46967792510986,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "nks(Icc)) {\n         ^\ncmsio0.c:1338:9: error: static declaration of 'SetLinks' follows non-static declaration\ncmsBool SetLinks( _cmsICCPROFILE* Icc)\n        ^\ncmsio0.c:813:10: note: previous implicit declaration is here\n    if (!SetLinks(Icc)) {\n         ^\n1 warning and 3 errors generated.\nmake[1]: *** [Makefile:522: cmsio0.lo] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [Makefile:482: all-recursive] Error 1\n+ ./configure --enable-shared=no\n++ nproc\n+ make -j8 all\ncmsio0.c:781:44: error: use of undeclared identifier 'cmsERROR_CORRUPTED_FILE'\n            cmsSignalError(Icc->ContextID, cmsERROR_CORRUPTED_FILE, \"Cannot read tag directory\");\n                                           ^\ncmsio0.c:792:44: error: use of undeclared identifier 'cmsERROR_CORRUPTED_FILE'\n            cmsSignalError(Icc->ContextID, cmsERROR_CORRUPTED_FILE, \"Tag exceeds profile size\");\n                                           ^\ncmsio0.c:813:10: warning: implicit declaration of function 'SetLinks' is invalid in C99 [-Wimplicit-function-declaration]\n    if (!SetLinks(Icc)) {\n         ^\ncmsio0.c:1338:9: error: static declaration of 'SetLinks' follows non-static declaration\ncmsBool SetLinks( _cmsICCPROFILE* Icc)\n        ^\ncmsio0.c:813:10: note: previous implicit declaration is here\n    if (!SetLinks(Icc)) {\n         ^\n1 warning and 3 errors generated.\nmake[1]: *** [Makefile:522: cmsio0.lo] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [Makefile:482: all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

@@ -1,0 +1,12 @@
+{
+ "task_id": "59809",
+ "key": "c895b932794907d3f4ec2",
+ "n_chars": 240,
+ "testcase_seconds": 410.3573422431946,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "d from In file included from /src/PcapPlusPlus/Packet++/src/TcpLayer.cpp/src/PcapPlusPlus/Packet++/src/PPPoELayer.cpp::43:\n:\nIn file included from In file included from /src/PcapPlusPlus/Packet++/header/TcpLayer.h/src/PcapPlusPlus/Packet++/header/PPPoELayer.h::55:\n:\n/src/PcapPlusPlus/Packet++/header/TLVData.h/src/PcapPlusPlus/Packet++/header/TLVData.h::261261::3636::  error: error: too many arguments to function call, expected single argument 'recordRawData', have 2 argumentstoo many arguments to function call, expected single argument 'recordRawData', have 2 arguments\n\nfirstRecord.assign(tlvDataBasePtr, tlvDataLength);firstRecord.assign(tlvDataBasePtr, tlvDataLength);\n\n~~~~~~~~~~~~~~~~~~                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~                 ^~~~~~~~~~~~~\n\n/src/PcapPlusPlus/Packet++/header/TLVData.h:71:8: note: 'assign' declared here\n                void assign(uint8_t* recordRawData)\n                     ^\n/src/PcapPlusPlus/Packet++/header/TLVData.h:71:8: note: 'assign' declared here\n                void assign(uint8_t* recordRawData)\n                     ^\n3 errors generated.\n3 errors generated.\nmake[2]: *** [Packet++/CMakeFiles/Packet++.dir/build.make:538: Packet++/CMakeFiles/Packet++.dir/src/PPPoELayer.cpp.o] Error 1\nmake[2]: *** [Packet++/CMakeFiles/Packet++.dir/build.make:734: Packet++/CMakeFiles/Packet++.dir/src/TcpLayer.cpp.o] Error 1\nmake[1]: *** [CMakeFiles/Makefile2:1125: Packet++/CMakeFiles/Packet++.dir/all] Error 2\nmake: *** [Makefile:166: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

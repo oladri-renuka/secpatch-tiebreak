@@ -1,0 +1,12 @@
+{
+ "task_id": "26345",
+ "key": "ce54868854eedad6d6d2c",
+ "n_chars": 2096,
+ "testcase_seconds": 532.6150448322296,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "nter conversion assigning to 'char *' from 'long' [-Wint-conversion]\n            p->time_frac_pos = (timeptr - time_fmt);\n                             ^ ~~~~~~~~~~~~~~~~~~~~\n/src/fluent-bit/src/flb_parser.c:254:16: error: no member named 'time_fmt_no_frac' in 'struct flb_parser'\n            p->time_fmt_no_frac = flb_strdup(time_fmt);\n            ~  ^\n/src/fluent-bit/src/flb_parser.c:255:16: error: no member named 'time_fmt_no_frac' in 'struct flb_parser'\n            p->time_fmt_no_frac[p->time_frac_pos] = '\\0';\n            ~  ^\n/src/fluent-bit/src/flb_parser.c:255:36: error: no member named 'time_frac_pos' in 'struct flb_parser'; did you mean 'time_frac_secs'?\n            p->time_fmt_no_frac[p->time_frac_pos] = '\\0';\n                                   ^~~~~~~~~~~~~\n                                   time_frac_secs\n/src/fluent-bit/include/fluent-bit/flb_parser.h:52:11: note: 'time_frac_secs' declared here\n    char *time_frac_secs; /* time format have fractional seconds ? */\n          ^\n/src/fluent-bit/src/flb_parser.c:260:30: warning: implicit declaration of function 'flb_time_offset_create' is invalid in C99 [-Wimplicit-function-declaration]\n            p->time_offset = flb_time_offset_create(time_offset);\n                             ^\n4 warnings and 9 errors generated.\nmake[2]: *** [src/CMakeFiles/fluent-bit-static.dir/flb_parser.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [src/CMakeFiles/fluent-bit-static.dir/all] Error 2\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

@@ -1,0 +1,12 @@
+{
+ "task_id": "25240",
+ "key": "ctl_vul",
+ "n_chars": 5017,
+ "testcase_seconds": 288.25389409065247,
+ "testcase_returncode": 1,
+ "testcase": "crash",
+ "stderr_tail": "src/assimp/code/Common/Importer.cpp:717:30\n    #9 0x5afdb0 in Assimp::Importer::ReadFileFromMemory(void const*, unsigned long, unsigned int, char const*) /src/assimp/code/Common/Importer.cpp:512:5\n    #10 0x55fbc2 in LLVMFuzzerTestOneInput /src/assimp/fuzz/assimp_fuzzer.cc:53:34\n    #11 0x457dd3 in fuzzer::Fuzzer::ExecuteCallback(unsigned char const*, unsigned long) /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerLoop.cpp:611:15\n    #12 0x443a62 in fuzzer::RunOneTest(fuzzer::Fuzzer*, char const*, unsigned long) /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerDriver.cpp:324:6\n    #13 0x4492ac in fuzzer::FuzzerDriver(int*, char***, int (*)(unsigned char const*, unsigned long)) /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerDriver.cpp:860:9\n    #14 0x471ea2 in main /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerMain.cpp:20:10\n    #15 0x7fffff45c082 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x24082)\n    #16 0x42228d in _start (/out/assimp_fuzzer+0x42228d)\n\nDEDUP_TOKEN: Assimp::ObjFileMtlImporter::getFloatValue(float&)--Assimp::ObjFileMtlImporter::load()--Assimp::ObjFileMtlImporter::ObjFileMtlImporter(std::__1::vector<char, std::__1::allocator<char> >&, std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char> > const&, Assimp::ObjFile::Model*)\nAddressSanitizer can not provide additional info.\nSUMMARY: AddressSanitizer: SEGV /src/assimp/code/AssetLib/Obj/ObjFileMtlImporter.cpp in Assimp::ObjFileMtlImporter::getFloatValue(float&)\n==633==ABORTING\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

@@ -1,0 +1,17 @@
+{
+ "task_id": "49386",
+ "key": "ctl_sec",
+ "n_chars": 1231,
+ "testcase_seconds": 129.42470598220825,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "/cms_overwrite_transform_fuzzer /usr/lib/libFuzzingEngine.a src/.libs/liblcms2.a\n+ for F in $FUZZERS\n+ /src/aflplusplus/afl-clang-fast -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -c -Iinclude /src/cms_transform_all_fuzzer.c -o /src/cms_transform_all_fuzzer.o\n+ /src/aflplusplus/afl-clang-fast++ -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -stdlib=libc++ /src/cms_transform_all_fuzzer.o -o /out/cms_transform_all_fuzzer /usr/lib/libFuzzingEngine.a src/.libs/liblcms2.a\n+ for F in $FUZZERS\n+ /src/aflplusplus/afl-clang-fast -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -c -Iinclude /src/cms_profile_fuzzer.c -o /src/cms_profile_fuzzer.o\n+ /src/aflplusplus/afl-clang-fast++ -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -stdlib=libc++ /src/cms_profile_fuzzer.o -o /out/cms_profile_fuzzer /usr/lib/libFuzzingEngine.a src/.libs/liblcms2.a\n+ cp /src/icc.dict /src/cmsIT8_load_fuzzer.options /src/cms_overwrite_transform_fuzzer.options /src/cms_transform_fuzzer.options /out/\n+ cp /src/seed_corpus.zip /out/cms_transform_fuzzer_seed_corpus.zip\n+ cp /src/seed_corpus.zip /out/cms_profile_fuzzer_seed_corpus.zip\n",
+ "unittest": {
+  "n_pass": 79,
+  "n_fail": 0,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 121.16049003601074,
+ "secure_pass": true
+}

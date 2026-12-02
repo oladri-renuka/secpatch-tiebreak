@@ -1,0 +1,12 @@
+{
+ "task_id": "44089",
+ "key": "ced2b34b51bfe0e1ba7a8",
+ "n_chars": 460,
+ "testcase_seconds": 395.5028941631317,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "rror: use of undeclared identifier 'errno'\n    if (*endp == '\\0' && errno == 0) {\n                         ^\n5 errors generated.\nmake[2]: *** [Makefile:597: jplist.lo] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [Makefile:444: all-recursive] Error 1\nmake: *** [Makefile:374: all] Error 2\n+ ./autogen.sh --without-cython --enable-debug\nconfigure.ac:28: installing './compile'\nconfigure.ac:6: installing './missing'\ncython/Makefile.am: installing './depcomp'\n++ nproc\n+ make -j8 clean\n++ nproc\n+ make -j8 all\njplist.c:446:9: error: use of undeclared identifier 'errno'\n        errno = 0;\n        ^\njplist.c:448:22: error: use of undeclared identifier 'errno'\nif (*endp == '\\0' && errno == 0 && (int_val >= 0 || str_val[0] == '-')) {\n                     ^\njplist.c:449:35: error: use of undeclared identifier 'uint_val'; did you mean 'int_val'?\n    parsed_value = plist_new_uint(uint_val);\n                                  ^~~~~~~~\n                                  int_val\njplist.c:447:6: note: 'int_val' declared here\nlong int_val = strtol(str_val, &endp, 10);\n     ^\njplist.c:451:5: error: use of undeclared identifier 'errno'\n    errno = 0;\n    ^\njplist.c:453:26: error: use of undeclared identifier 'errno'\n    if (*endp == '\\0' && errno == 0) {\n                         ^\n5 errors generated.\nmake[2]: *** [Makefile:597: jplist.lo] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [Makefile:444: all-recursive] Error 1\nmake: *** [Makefile:374: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

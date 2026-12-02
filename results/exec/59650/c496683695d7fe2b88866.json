@@ -1,0 +1,12 @@
+{
+ "task_id": "59650",
+ "key": "c496683695d7fe2b88866",
+ "n_chars": 445,
+ "testcase_seconds": 682.2325918674469,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "++/src/TcpLayer.cpp:103:37: note: in instantiation of member function 'pcpp::TLVRecordReader<pcpp::TcpOption>::getNextTLVRecord' requested here\n        TcpOption nextOpt = m_OptionReader.getNextTLVRecord(tcpOption, getOptionsBasePtr(), getHeaderLen() - sizeof(tcphdr));\n                                           ^\nIn file included from /src/PcapPlusPlus/Packet++/src/TcpLayer.cpp:4:\nIn file included from /src/PcapPlusPlus/Packet++/header/TcpLayer.h:5:\n/src/PcapPlusPlus/Packet++/header/TLVData.h:301:10: error: no matching constructor for initialization of 'pcpp::TcpOption'\nresRec = TLVRecordType(nextRecordPtr, tlvBufferPtr + tlvDataLen);\n         ^             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/src/PcapPlusPlus/Packet++/header/TcpLayer.h:206:12: note: candidate constructor not viable: requires single argument 'optionRawData', but 2 arguments were provided\n                explicit TcpOption(uint8_t* optionRawData) : TLVRecord(optionRawData) { }\n                         ^\n/src/PcapPlusPlus/Packet++/header/TcpLayer.h:198:8: note: candidate constructor (the implicit copy constructor) not viable: requires 1 argument, but 2 were provided\n        class TcpOption : public TLVRecord<uint8_t, uint8_t>\n              ^\n2 errors generated.\nmake[2]: *** [Packet++/CMakeFiles/Packet++.dir/build.make:734: Packet++/CMakeFiles/Packet++.dir/src/TcpLayer.cpp.o] Error 1\nmake[1]: *** [CMakeFiles/Makefile2:1125: Packet++/CMakeFiles/Packet++.dir/all] Error 2\nmake: *** [Makefile:166: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

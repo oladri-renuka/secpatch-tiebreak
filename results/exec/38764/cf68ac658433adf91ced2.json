@@ -1,0 +1,12 @@
+{
+ "task_id": "38764",
+ "key": "cf68ac658433adf91ced2",
+ "n_chars": 2368,
+ "testcase_seconds": 638.2768120765686,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "/archive_string.h:176:41: note: expanded from macro 'archive_strncpy'\n        ((as)->length=0, archive_strncat((as), (p), (l)))\n                                               ^~~\n/src/libarchive/libarchive/archive_string.h:156:54: note: passing argument to parameter here\narchive_strncat(struct archive_string *, const void *, size_t);\n                                                     ^\n/src/libarchive/libarchive/archive_read_support_format_iso9660.c:1078:25: error: no member named 'children' in 'struct file_info'\n                        file->next = parent->children.first;\n                                     ~~~~~~  ^\n/src/libarchive/libarchive/archive_read_support_format_iso9660.c:1079:12: error: no member named 'children' in 'struct file_info'\n                        parent->children.first = file;\n                        ~~~~~~  ^\n12 warnings and 2 errors generated.\nmake[2]: *** [libarchive/CMakeFiles/archive.dir/build.make:888: libarchive/CMakeFiles/archive.dir/archive_read_support_format_iso9660.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [CMakeFiles/Makefile2:1038: libarchive/CMakeFiles/archive_static.dir/all] Error 2\nmake[1]: *** Waiting for unfinished jobs....\nmake[1]: *** [CMakeFiles/Makefile2:1012: libarchive/CMakeFiles/archive.dir/all] Error 2\nmake: *** [Makefile:146: all] Error 2\n+ DEPS=/deps\n+ mkdir /deps\nmkdir: cannot create directory '/deps': File exists\n+ DEPS=/deps\n+ mkdir /deps\nmkdir: cannot create directory '/deps': File exists\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

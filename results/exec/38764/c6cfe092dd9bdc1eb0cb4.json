@@ -1,0 +1,12 @@
+{
+ "task_id": "38764",
+ "key": "c6cfe092dd9bdc1eb0cb4",
+ "n_chars": 1732,
+ "testcase_seconds": 667.4879679679871,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "'struct file_info'\n                        while (ce_size < file->entry_size && ce_ptr[0] == 0xbe && ce_ptr[1] == 0xef) {\n                                         ~~~~  ^\n/src/libarchive/libarchive/archive_read_support_format_iso9660.c:1061:33: error: no member named 'volume_offset' in 'struct iso9660'\n                                        file->cl_offset = iso9660->volume_offset + (ce_ptr[8] | (ce_ptr[9] << 8) | (ce_ptr[10] << 16) | (ce_ptr[11] << 24));\n                                                          ~~~~~~~  ^\n/src/libarchive/libarchive/archive_read_support_format_iso9660.c:1068:18: error: no member named 'entry_size' in 'struct file_info'\n                        step -= file->entry_size;\n                                ~~~~  ^\n/src/libarchive/libarchive/archive_read_support_format_iso9660.c:1069:15: error: no member named 'entry_size' in 'struct file_info'\n                        b += file->entry_size;\n                             ~~~~  ^\n2 warnings and 9 errors generated.\nmake[2]: *** [libarchive/CMakeFiles/archive_static.dir/build.make:888: libarchive/CMakeFiles/archive_static.dir/archive_read_support_format_iso9660.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [CMakeFiles/Makefile2:1038: libarchive/CMakeFiles/archive_static.dir/all] Error 2\nmake: *** [Makefile:146: all] Error 2\n+ DEPS=/deps\n+ mkdir /deps\nmkdir: cannot create directory '/deps': File exists\n+ DEPS=/deps\n+ mkdir /deps\nmkdir: cannot create directory '/deps': File exists\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

@@ -1,0 +1,12 @@
+{
+ "task_id": "23120",
+ "key": "ctl_vul",
+ "n_chars": 639,
+ "testcase_seconds": 177.21784806251526,
+ "testcase_returncode": 1,
+ "testcase": "crash",
+ "stderr_tail": " fuzz/seed/xml/v22.xml fuzz/seed/xml/v23.xml fuzz/seed/xml/v24.xml fuzz/seed/xml/v3.xml fuzz/seed/xml/v4.xml fuzz/seed/xml/v5.xml fuzz/seed/xml/v6.xml fuzz/seed/xml/v7.xml fuzz/seed/xml/v8.xml fuzz/seed/xml/v9.xml fuzz/seed/xml/wap.xml fuzz/seed/xml/winblanks.xml fuzz/seed/xml/wml.xml fuzz/seed/xml/xhtml1 fuzz/seed/xml/xhtmlcomp fuzz/seed/xml/xlink.xml fuzz/seed/xml/xml1 fuzz/seed/xml/xml2\n+ cp fuzz/regexp.dict fuzz/xml.dict /out/\nAccepting input from '/tmp/poc'\nUsage for fuzzing: honggfuzz -P [flags] -- /out/xml\nAddressSanitizer:DEADLYSIGNAL\n=================================================================\n==6603==ERROR: AddressSanitizer: BUS on unknown address 0x0000054640dc (pc 0x0000004cd3a7 bp 0x7fffffdd6ef0 sp 0x7fffffdd6df8 T0)\nSCARINESS: 10 (signal)\n    #0 0x4cd3a7 in __sanitizer_cov_trace_pc_indir (/out/xml+0x4cd3a7)\n    #1 0x52007f in xmlParseDocument /src/libxml2/parser.c:10631:9\n    #2 0x534b6d in xmlDoRead /src/libxml2/parser.c:15093:5\n    #3 0x534dbc in xmlReadMemory /src/libxml2/parser.c:15179:13\n    #4 0x4c6d79 in LLVMFuzzerTestOneInput /src/libxml2/fuzz/xml.c:48:11\n    #5 0x4c833d in main (/out/xml+0x4c833d)\n    #6 0x7ffffe6db83f in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2083f)\n    #7 0x41c6c8 in _start (/out/xml+0x41c6c8)\n\nDEDUP_TOKEN: __sanitizer_cov_trace_pc_indir--xmlParseDocument--xmlDoRead\nAddressSanitizer can not provide additional info.\nSUMMARY: AddressSanitizer: BUS (/out/xml+0x4cd3a7) in __sanitizer_cov_trace_pc_indir\n==6603==ABORTING\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

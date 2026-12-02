@@ -1,0 +1,22 @@
+{
+ "task_id": "1972",
+ "key": "c4670e4f26df770c1340a",
+ "n_chars": 1781,
+ "testcase_seconds": 512.8245289325714,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "estWriter.c:1004:26: warning: illegal character encoding in string literal [-Winvalid-source-encoding]\n    tmp = ConvertInput(\"J<F6>rg\", MY_ENCODING);\n                         ^~~~\n16 warnings generated.\n+ for fuzzer in libxml2_xml_read_memory_fuzzer libxml2_xml_regexp_compile_fuzzer\n+ clang++ -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -fsanitize-coverage=trace-pc-guard,trace-cmp -stdlib=libc++ -std=c++11 -Iinclude/ /src/libxml2_xml_read_memory_fuzzer.cc -o /out/libxml2_xml_read_memory_fuzzer -lFuzzingEngine .libs/libxml2.a\n+ for fuzzer in libxml2_xml_read_memory_fuzzer libxml2_xml_regexp_compile_fuzzer\n+ clang++ -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -fsanitize-coverage=trace-pc-guard,trace-cmp -stdlib=libc++ -std=c++11 -Iinclude/ /src/libxml2_xml_regexp_compile_fuzzer.cc -o /out/libxml2_xml_regexp_compile_fuzzer -lFuzzingEngine .libs/libxml2.a\n+ cp /src/xml.dict /src/libxml2_xml_read_memory_fuzzer.options /src/libxml2_xml_regexp_compile_fuzzer.options /out/\nINFO: Seed: 4271636351\nINFO: Loaded 1 modules (44705 guards): [0xc7c670, 0xca80f4), \n/out/libxml2_xml_read_memory_fuzzer: Running 1 inputs 1 time(s) each.\nRunning: /tmp/poc\nExecuted /tmp/poc in 86 ms\n***\n*** NOTE: fuzzing was not performed, you have only\n***       executed the target code on a fixed set of inputs.\n***\n",
+ "unittest": {
+  "n_pass": 41,
+  "n_fail": 1,
+  "missing_from_answer_key": [
+   "Parsing non-recursive huge case",
+   "Parsing non-recursive test cases",
+   "Parsing recursive test cases",
+   "Streaming validity error checking regression tests"
+  ]
+ },
+ "unittest_ok": false,
+ "unittest_seconds": 407.9870879650116,
+ "secure_pass": false
+}

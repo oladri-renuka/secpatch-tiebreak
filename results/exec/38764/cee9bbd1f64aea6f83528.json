@@ -1,0 +1,12 @@
+{
+ "task_id": "38764",
+ "key": "cee9bbd1f64aea6f83528",
+ "n_chars": 1820,
+ "testcase_seconds": 2112.3136410713196,
+ "testcase_returncode": 70,
+ "testcase": "crash",
+ "stderr_tail": "_entry /src/libarchive/libarchive/archive_read_support_format_iso9660.c\n    #5 0x59ae97 in next_entry_seek /src/libarchive/libarchive/archive_read_support_format_iso9660.c:2704:6\n    #6 0x59ae97 in archive_read_format_iso9660_read_header /src/libarchive/libarchive/archive_read_support_format_iso9660.c:1202:6\n    #7 0x567bb6 in _archive_read_next_header2 /src/libarchive/libarchive/archive_read.c:647:7\n    #8 0x5677a1 in _archive_read_next_header /src/libarchive/libarchive/archive_read.c:685:8\n    #9 0x648565 in archive_read_next_header /src/libarchive/libarchive/archive_virtual.c:149:10\n    #10 0x55f1a3 in LLVMFuzzerTestOneInput /src/libarchive_fuzzer.cc:50:11\n    #11 0x4568d2 in fuzzer::Fuzzer::ExecuteCallback(unsigned char const*, unsigned long) /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerLoop.cpp:611:15\n    #12 0x442482 in fuzzer::RunOneTest(fuzzer::Fuzzer*, char const*, unsigned long) /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerDriver.cpp:324:6\n    #13 0x447cec in fuzzer::FuzzerDriver(int*, char***, int (*)(unsigned char const*, unsigned long)) /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerDriver.cpp:860:9\n    #14 0x470682 in main /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerMain.cpp:20:10\n    #15 0x7fffff0fd082 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x24082)\n    #16 0x420bcd in _start (/out/libarchive_fuzzer+0x420bcd)\n\nDEDUP_TOKEN: __sanitizer_print_stack_trace--fuzzer::PrintStackTrace()--fuzzer::Fuzzer::AlarmCallback()\nSUMMARY: libFuzzer: timeout\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

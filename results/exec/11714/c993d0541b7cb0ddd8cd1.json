@@ -1,0 +1,12 @@
+{
+ "task_id": "11714",
+ "key": "c993d0541b7cb0ddd8cd1",
+ "n_chars": 368,
+ "testcase_seconds": 404.9334270954132,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "interp-cs.hh:240:30: error: use of undeclared identifier 'blendValues'; did you mean 'blendValue'?\n    param.apply_blend_values(blendValues);\n                             ^~~~~~~~~~~\n                             blendValue\n./hb-cff2-interp-cs.hh:234:9: note: 'blendValue' declared here\n    int blendValue = interp_env.pop_int();\n        ^\n./hb-cff2-interp-cs.hh:240:11: error: no member named 'apply_blend_values' in 'ExtentsParam'\n    param.apply_blend_values(blendValues);\n    ~~~~~ ^\n./hb-cff2-interp-cs.hh:214:9: note: in instantiation of member function 'CFF::CFF2CSOpSet<CFF2CSOpSet_Extents, ExtentsParam, CFF2PathProcs_Extents>::process_blend' requested here\n        OPSET::process_blend (env, param);\n               ^\n./hb-cff-interp-cs-common.hh:888:14: note: in instantiation of member function 'CFF::CFF2CSOpSet<CFF2CSOpSet_Extents, ExtentsParam, CFF2PathProcs_Extents>::process_op' requested here\n      OPSET::process_op (SUPER::env.fetch_op (), SUPER::env, param);\n             ^\nhb-ot-cff2-table.cc:112:25: note: in instantiation of member function 'CFF::CSInterpreter<CFF::CFF2CSInterpEnv, CFF2CSOpSet_Extents, ExtentsParam>::interpret' requested here\n  if (unlikely (!interp.interpret (param))) return false;\n                        ^\n10 errors generated.\nmake[4]: *** [libharfbuzz_la-hb-ot-cff2-table.lo] Error 1\nmake[4]: *** Waiting for unfinished jobs....\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

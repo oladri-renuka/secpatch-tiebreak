@@ -1,0 +1,12 @@
+{
+ "task_id": "20800",
+ "key": "c5865a77ad48badabb953",
+ "n_chars": 991,
+ "testcase_seconds": 130.2339963912964,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "dwSignature' declared here\n    DWORD dwSignature;\n          ^\nmodules/pe/pe.c:353:44: error: use of undeclared identifier 'CV_SIGNATURE_PDB'\n    else if (codeview_header->Signature == CV_SIGNATURE_PDB)\n                                           ^\nmodules/pe/pe.c:355:7: error: unknown type name 'PCV_PDB_HEADER'; did you mean 'PCV_HEADER'?\n      PCV_PDB_HEADER pdb_header = (PCV_PDB_HEADER) codeview_header;\n      ^~~~~~~~~~~~~~\n      PCV_HEADER\n./include/yara/pe.h:491:15: note: 'PCV_HEADER' declared here\n} CV_HEADER, *PCV_HEADER;\n              ^\nmodules/pe/pe.c:355:36: error: use of undeclared identifier 'PCV_PDB_HEADER'\n      PCV_PDB_HEADER pdb_header = (PCV_PDB_HEADER) codeview_header;\n                                   ^\nmodules/pe/pe.c:356:49: error: no member named 'PdbFileName' in 'struct _CV_HEADER'\n      pdb_path_len = strlen((char*) pdb_header->PdbFileName);\n                                    ~~~~~~~~~~  ^\nmodules/pe/pe.c:358:68: error: use of undeclared identifier 'CV_PDB_HEADER'\n          pdb_path_len <= pe->data_size - (pcv_hdr_offset + sizeof(CV_PDB_HEADER)))\n                                                                   ^\nmodules/pe/pe.c:360:40: error: no member named 'PdbFileName' in 'struct _CV_HEADER'\n        pdb_path = (char*) pdb_header->PdbFileName;\n                           ~~~~~~~~~~  ^\n16 errors generated.\nmake[2]: *** [modules/pe/pe.lo] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [all] Error 2\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

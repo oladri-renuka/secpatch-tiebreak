@@ -1,0 +1,12 @@
+{
+ "task_id": "19466",
+ "key": "cbac2510d55ecdafe7173",
+ "n_chars": 802,
+ "testcase_seconds": 506.5934338569641,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "reconf: configure.ac: tracing\nautoreconf: running: libtoolize --copy --force\nautoreconf: running: /usr/bin/autoconf --force\nautoreconf: running: /usr/bin/autoheader --force\nautoreconf: running: automake --add-missing --copy --force-missing\nconfigure.ac:7: installing './compile'\nconfigure.ac:5: installing './missing'\nfuzz/Makefile.am: installing './depcomp'\nautoreconf: Leaving directory `.'\nconfigure: WARNING: you should use --build, --host, --target\n+ ./configure --enable-fuzztargets\n+ make\nprotocols/tls.c:413:6: warning: implicit declaration of function 'ndpi_is_valid_hostname_or_ip' is invalid in C99 [-Wimplicit-function-declaration]\n  if(ndpi_is_valid_hostname_or_ip(buffer)) {\n     ^\nprotocols/tls.c:418:5: warning: implicit declaration of function 'ndpi_match_subprotocol_by_server_name' is invalid in C99 [-Wimplicit-function-declaration]\n    ndpi_match_subprotocol_by_server_name(ndpi_struct, flow, buffer);\n    ^\nprotocols/tls.c:272:8: warning: unused variable 'certificate_count' [-Wunused-variable]\n        u_int certificate_count = 0;\n              ^\n3 warnings generated.\n../src/lib/libndpi.a(tls.o): In function `getTLScertificate':\n/src/ndpi/src/lib/protocols/tls.c:413: undefined reference to `ndpi_is_valid_hostname_or_ip'\n/src/ndpi/src/lib/protocols/tls.c:418: undefined reference to `ndpi_match_subprotocol_by_server_name'\nclang-10: error: linker command failed with exit code 1 (use -v to see invocation)\nmake[1]: *** [ndpiReader] Error 1\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

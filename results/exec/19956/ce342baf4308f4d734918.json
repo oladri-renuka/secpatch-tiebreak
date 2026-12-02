@@ -1,0 +1,12 @@
+{
+ "task_id": "19956",
+ "key": "ce342baf4308f4d734918",
+ "n_chars": 708,
+ "testcase_seconds": 714.0010747909546,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "                     ~~~~~~~~~~~~~ ^\n./hb-ot-layout-common.hh:1915:9: error: unknown type name 'VarRegion'\n  const VarRegion &region = src->regions[iter.second];\n        ^\n./hb-ot-layout-common.hh:1915:34: error: no member named 'regions' in 'OT::VarRegionList'\n  const VarRegion &region = src->regions[iter.second];\n                            ~~~  ^\n./hb-ot-layout-common.hh:1916:3: error: use of undeclared identifier 'VarRegion'; did you mean 'region'?\n  VarRegion *dest_region = &dest->regions[iter.first * src->axisCount];\n  ^~~~~~~~~\n  region\n./hb-ot-layout-common.hh:1915:20: note: 'region' declared here\n  const VarRegion &region = src->regions[iter.second];\n                   ^\n./hb-ot-layout-common.hh:1916:14: error: use of undeclared identifier 'dest_region'\n  VarRegion *dest_region = &dest->regions[iter.first * src->axisCount];\n             ^\n./hb-ot-layout-common.hh:1916:35: error: no member named 'regions' in 'OT::VarRegionList'\n  VarRegion *dest_region = &dest->regions[iter.first * src->axisCount];\n                            ~~~~  ^\n./hb-ot-layout-common.hh:1919:5: error: use of undeclared identifier 'dest_region'\n    dest_region[i] = region.axes[i];\n    ^\n9 errors generated.\nmake[4]: *** [libharfbuzz_la-hb-common.lo] Error 1\nmake[4]: *** Waiting for unfinished jobs....\n9 errors generated.\nmake[4]: *** [libharfbuzz_la-hb-aat-layout.lo] Error 1\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

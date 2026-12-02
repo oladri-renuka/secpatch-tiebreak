@@ -1,0 +1,12 @@
+{
+ "task_id": "26026",
+ "key": "c1078c46c18fd2c32879c",
+ "n_chars": 245,
+ "testcase_seconds": 784.2681739330292,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "n-warning-option]\n1 warning generated.\nwarning: unknown warning option '-Wno-format-truncation' [-Wunknown-warning-option]\n1 warning generated.\nwarning: unknown warning option '-Wno-format-truncation' [-Wunknown-warning-option]\n1 warning generated.\nwarning: unknown warning option '-Wno-format-truncation' [-Wunknown-warning-option]\n1 warning generated.\nwarning: unknown warning option '-Wno-format-truncation' [-Wunknown-warning-option]\n1 warning generated.\nwarning: unknown warning option '-Wno-format-truncation' [-Wunknown-warning-option]\n1 warning generated.\nwarning: unknown warning option '-Wno-format-truncation' [-Wunknown-warning-option]\n1 warning generated.\nwarning: unknown warning option '-Wno-format-truncation' [-Wunknown-warning-option]\n1 warning generated.\nwarning: unknown warning option '-Wno-format-truncation' [-Wunknown-warning-option]\n1 warning generated.\nwarning: unknown warning option '-Wno-format-truncation' [-Wunknown-warning-option]\n1 warning generated.\nwarning: unknown warning option '-Wno-format-truncation' [-Wunknown-warning-option]\n1 warning generated.\nwarning: unknown warning option '-Wno-format-truncation' [-Wunknown-warning-option]\nsrc/wavlike.c:833:18: error: use of undeclared identifier 'psf'\n        if (chunksize > psf->filelength - psf_fseek (audio_file_private, 0, SEEK_CUR))\n                        ^\n1 warning and 1 error generated.\nmake[2]: *** [src/src_libsndfile_la-wavlike.lo] Error 1\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

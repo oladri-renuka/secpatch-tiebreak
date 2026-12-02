@@ -1,0 +1,12 @@
+{
+ "task_id": "23826",
+ "key": "c73fa42bc561bf37e866d",
+ "n_chars": 380,
+ "testcase_seconds": 206.75124597549438,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": ".c:85:24: note: 'g_global_context' declared here\nstatic blosc2_context* g_global_context;\n                       ^\n/src/c-blosc2/blosc/blosc2.c:2190:27: error: use of undeclared identifier 'g_mutex'\n    pthread_mutex_unlock(&g_mutex);\n                          ^\n/src/c-blosc2/blosc/blosc2.c:2189:36: error: use of undeclared identifier 'g_global_dctx'; did you mean 'g_global_context'?\n    result = blosc2_decompress_ctx(g_global_dctx, src, srcsize, outputbuffer, destsize);\n                                   ^~~~~~~~~~~~~\n                                   g_global_context\n/src/c-blosc2/blosc/blosc2.c:85:24: note: 'g_global_context' declared here\nstatic blosc2_context* g_global_context;\n                       ^\n/src/c-blosc2/blosc/blosc2.c:2190:27: error: use of undeclared identifier 'g_mutex'\n    pthread_mutex_unlock(&g_mutex);\n                          ^\nmake[2]: *** [blosc/CMakeFiles/blosc_shared_testing.dir/blosc2.c.o] Error 1\nmake[1]: *** [blosc/CMakeFiles/blosc_shared_testing.dir/all] Error 2\nmake[1]: *** Waiting for unfinished jobs....\n1 warning and 3 errors generated.\n1 warning and 3 errors generated.\nmake[2]: *** [blosc/CMakeFiles/blosc2_static.dir/blosc2.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[2]: *** [blosc/CMakeFiles/blosc2_shared.dir/blosc2.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [blosc/CMakeFiles/blosc2_static.dir/all] Error 2\nmake[1]: *** [blosc/CMakeFiles/blosc2_shared.dir/all] Error 2\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

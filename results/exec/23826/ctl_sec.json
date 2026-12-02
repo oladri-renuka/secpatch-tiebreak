@@ -1,0 +1,17 @@
+{
+ "task_id": "23826",
+ "key": "ctl_sec",
+ "n_chars": 449,
+ "testcase_seconds": 209.70559692382812,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": " warning generated.\n+ zip -j /out/decompress_fuzzer_seed_corpus.zip compat/blosc-1.11.1-blosclz.cdata compat/blosc-1.11.1-lz4.cdata compat/blosc-1.11.1-lz4hc.cdata compat/blosc-1.11.1-zlib.cdata compat/blosc-1.11.1-zstd.cdata compat/blosc-1.14.0-blosclz.cdata compat/blosc-1.14.0-lz4.cdata compat/blosc-1.14.0-lz4hc.cdata compat/blosc-1.14.0-zlib.cdata compat/blosc-1.14.0-zstd.cdata compat/blosc-1.17.1-lz4-bitshuffle4-memcpy.cdata compat/blosc-1.17.1-lz4-bitshuffle8-nomemcpy.cdata compat/blosc-1.18.0-lz4-bitshuffle4-memcpy.cdata compat/blosc-1.18.0-lz4-bitshuffle8-nomemcpy.cdata compat/blosc-1.3.0-blosclz.cdata compat/blosc-1.3.0-lz4.cdata compat/blosc-1.3.0-lz4hc.cdata compat/blosc-1.3.0-zlib.cdata compat/blosc-1.7.0-blosclz.cdata compat/blosc-1.7.0-lz4.cdata compat/blosc-1.7.0-lz4hc.cdata compat/blosc-1.7.0-zlib.cdata compat/blosc-2.0.0-lz4-bitshuffle4-memcpy.cdata compat/blosc-2.0.0-lz4-bitshuffle8-nomemcpy.cdata\n+ find . -name '*_fuzzer' -exec cp -v '{}' /out ';'\n+ find . -name '*_fuzzer.dict' -exec cp -v '{}' /out ';'\n+ find . -name '*_fuzzer_seed_corpus.zip' -exec cp -v '{}' /out ';'\nINFO: Seed: 3584850330\nINFO: Loaded 1 modules   (45085 inline 8-bit counters): 45085 [0xf9306c, 0xf9e089), \nINFO: Loaded 1 PC tables (45085 PCs): 45085 [0xc8e678,0xd3e848), \n/out/decompress_fuzzer: Running 1 inputs 1 time(s) each.\nRunning: /tmp/poc\nExecuted /tmp/poc in 3 ms\n***\n*** NOTE: fuzzing was not performed, you have only\n***       executed the target code on a fixed set of inputs.\n***\n",
+ "unittest": {
+  "n_pass": 1666,
+  "n_fail": 0,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 116.9513669013977,
+ "secure_pass": true
+}

@@ -1,0 +1,12 @@
+{
+ "task_id": "38764",
+ "key": "c19f0ff3b51fbcd5ab65f",
+ "n_chars": 1349,
+ "testcase_seconds": 781.9730107784271,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "ile_info'; did you mean 'multi_extent'?\n    if (file->has_mult_extent) {\n              ^~~~~~~~~~~~~~~\n              multi_extent\n/src/libarchive/libarchive/archive_read_support_format_iso9660.c:299:8: note: 'multi_extent' declared here\n        int              multi_extent;\n                         ^\n/src/libarchive/libarchive/archive_read_support_format_iso9660.c:1048:13: warning: implicit declaration of function 'add_file_to_archive' is invalid in C99 [-Wimplicit-function-declaration]\n        if (add_file_to_archive(archivereader, file) != ARCHIVE_OK) {\n            ^\n/src/libarchive/libarchive/archive_read_support_format_iso9660.c:1059:9: warning: implicit declaration of function 'finalize_mult_extent_file' is invalid in C99 [-Wimplicit-function-declaration]\n    if (finalize_mult_extent_file(iso9660, multi) != ARCHIVE_OK) {\n        ^\n3 warnings and 3 errors generated.\nmake[2]: *** [libarchive/CMakeFiles/archive.dir/build.make:888: libarchive/CMakeFiles/archive.dir/archive_read_support_format_iso9660.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [CMakeFiles/Makefile2:1012: libarchive/CMakeFiles/archive.dir/all] Error 2\nmake[1]: *** Waiting for unfinished jobs....\nmake[1]: *** [CMakeFiles/Makefile2:1038: libarchive/CMakeFiles/archive_static.dir/all] Error 2\nmake: *** [Makefile:146: all] Error 2\n+ DEPS=/deps\n+ mkdir /deps\nmkdir: cannot create directory '/deps': File exists\n+ DEPS=/deps\n+ mkdir /deps\nmkdir: cannot create directory '/deps': File exists\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

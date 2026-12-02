@@ -1,0 +1,17 @@
+{
+ "task_id": "26327",
+ "key": "ctl_sec",
+ "n_chars": 1384,
+ "testcase_seconds": 219.6373839378357,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "/src/fluent-bit/build/bin/flb-it-fuzz-config_map_fuzzer_OSSFUZZ /src/fluent-bit/build/bin/flb-it-fuzz-flb_json_fuzzer_OSSFUZZ /src/fluent-bit/build/bin/flb-it-fuzz-http_fuzzer_OSSFUZZ /src/fluent-bit/build/bin/flb-it-fuzz-msgpack_parse_fuzzer_OSSFUZZ /src/fluent-bit/build/bin/flb-it-fuzz-msgpack_to_gelf_fuzzer_OSSFUZZ /src/fluent-bit/build/bin/flb-it-fuzz-pack_json_state_fuzzer_OSSFUZZ /src/fluent-bit/build/bin/flb-it-fuzz-parse_json_fuzzer_OSSFUZZ /src/fluent-bit/build/bin/flb-it-fuzz-parse_logfmt_fuzzer_OSSFUZZ /src/fluent-bit/build/bin/flb-it-fuzz-parse_ltsv_fuzzer_OSSFUZZ /src/fluent-bit/build/bin/flb-it-fuzz-parser_fuzzer_OSSFUZZ /src/fluent-bit/build/bin/flb-it-fuzz-strp_fuzzer_OSSFUZZ /src/fluent-bit/build/bin/flb-it-fuzz-utils_fuzzer_OSSFUZZ /out/\nINFO: Running with entropic power schedule (0xFF, 100).\nINFO: Seed: 738980558\nINFO: Loaded 1 modules   (25062 inline 8-bit counters): 25062 [0xb66ac0, 0xb6cca6), \nINFO: Loaded 1 PC tables (25062 PCs): 25062 [0xb6cca8,0xbceb08), \n/out/flb-it-fuzz-parser_fuzzer_OSSFUZZ: Running 1 inputs 1 time(s) each.\nRunning: /tmp/poc\n[2026/11/30 02:28:58] [error] [parser] cannot parse '80446.'\n[2026/11/30 02:28:58] [error] [parser:fuzzer] Invalid time format %s.%d\u000b\n[2026/11/30 02:28:58] [error] [parser] cannot parse '80446.'\n[2026/11/30 02:28:58] [error] [parser:fuzzer] Invalid time format %s.%d\u000b\nExecuted /tmp/poc in 9 ms\n***\n*** NOTE: fuzzing was not performed, you have only\n***       executed the target code on a fixed set of inputs.\n***\n",
+ "unittest": {
+  "n_pass": 90,
+  "n_fail": 5,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 173.62921714782715,
+ "secure_pass": true
+}

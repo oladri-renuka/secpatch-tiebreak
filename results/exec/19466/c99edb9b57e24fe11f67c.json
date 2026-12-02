@@ -1,0 +1,12 @@
+{
+ "task_id": "19466",
+ "key": "c99edb9b57e24fe11f67c",
+ "n_chars": 553,
+ "testcase_seconds": 467.81456184387207,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "cd libpcap-1.9.1\n+ ./configure --disable-shared\n++ nproc\n+ make -j8\n+ make install\n+ cd ..\n+ cd ndpi\n+ sh autogen.sh\nautoreconf: Entering directory `.'\nautoreconf: configure.ac: not using Gettext\nautoreconf: running: aclocal --force -I m4\nautoreconf: configure.ac: tracing\nautoreconf: running: libtoolize --copy --force\nautoreconf: running: /usr/bin/autoconf --force\nautoreconf: running: /usr/bin/autoheader --force\nautoreconf: running: automake --add-missing --copy --force-missing\nconfigure.ac:7: installing './compile'\nconfigure.ac:5: installing './missing'\nfuzz/Makefile.am: installing './depcomp'\nautoreconf: Leaving directory `.'\nconfigure: WARNING: you should use --build, --host, --target\n+ ./configure --enable-fuzztargets\n+ make\nprotocols/tls.c:414:6: warning: implicit declaration of function 'isValidServerName' is invalid in C99 [-Wimplicit-function-declaration]\n  if(isValidServerName(server_name)) {\n     ^\nprotocols/tls.c:416:11: error: no member named 'detected_protocol' in 'struct ndpi_flow_struct'\n    flow->detected_protocol = matchServerNameToProtocol(server_name);\n    ~~~~  ^\nprotocols/tls.c:416:31: warning: implicit declaration of function 'matchServerNameToProtocol' is invalid in C99 [-Wimplicit-function-declaration]\n    flow->detected_protocol = matchServerNameToProtocol(server_name);\n                              ^\n2 warnings and 1 error generated.\nmake[1]: *** [protocols/tls.o] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

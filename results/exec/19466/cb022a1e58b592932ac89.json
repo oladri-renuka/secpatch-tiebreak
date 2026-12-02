@@ -1,0 +1,12 @@
+{
+ "task_id": "19466",
+ "key": "cb022a1e58b592932ac89",
+ "n_chars": 1001,
+ "testcase_seconds": 480.07202315330505,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "rgets\n+ make\nprotocols/tls.c:421:6: warning: implicit declaration of function 'isValidHostNameOrIP' is invalid in C99 [-Wimplicit-function-declaration]\n  if(isValidHostNameOrIP(buffer)) {\n     ^\nprotocols/tls.c:423:5: warning: implicit declaration of function 'matchProtocolByServerName' is invalid in C99 [-Wimplicit-function-declaration]\n    matchProtocolByServerName(ndpi_struct, flow, buffer);\n    ^\nprotocols/tls.c:426:14: error: no member named 'detected_protocol_id' in 'struct ndpi_flow_struct'\n    if(flow->detected_protocol_id != NDPI_PROTOCOL_UNKNOWN) {\n       ~~~~  ^\nprotocols/tls.c:427:41: error: no member named 'detected_protocol_id' in 'struct ndpi_flow_struct'; did you mean 'detected_protocol_stack'?\n      flow->guessed_protocol_id = flow->detected_protocol_id;\n                                        ^~~~~~~~~~~~~~~~~~~~\n                                        detected_protocol_stack\n../include/ndpi_typedefs.h:1137:13: note: 'detected_protocol_stack' declared here\n  u_int16_t detected_protocol_stack[NDPI_PROTOCOL_SIZE];\n            ^\nprotocols/tls.c:427:33: warning: incompatible pointer to integer conversion assigning to 'u_int16_t' (aka 'unsigned short') from 'u_int16_t [2]' [-Wint-conversion]\n      flow->guessed_protocol_id = flow->detected_protocol_id;\n                                ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~\n3 warnings and 2 errors generated.\nmake[1]: *** [protocols/tls.o] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

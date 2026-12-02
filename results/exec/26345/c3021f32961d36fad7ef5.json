@@ -1,0 +1,12 @@
+{
+ "task_id": "26345",
+ "key": "c3021f32961d36fad7ef5",
+ "n_chars": 1948,
+ "testcase_seconds": 495.76004695892334,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "fmt, \"%y\") != NULL;\n        ~  ^\n/src/fluent-bit/src/flb_parser.c:226:16: error: no member named 'has_year' in 'struct flb_parser'\n            p->has_year = FLB_TRUE;\n            ~  ^\n/src/fluent-bit/src/flb_parser.c:229:17: error: no member named 'has_year' in 'struct flb_parser'\n        if (!p->has_year) {\n             ~  ^\n/src/fluent-bit/src/flb_parser.c:243:16: error: no member named 'has_timezone' in 'struct flb_parser'\n            p->has_timezone = FLB_TRUE;\n            ~  ^\n/src/fluent-bit/src/flb_parser.c:259:16: error: no member named 'time_fmt_frac' in 'struct flb_parser'\n            p->time_fmt_frac = flb_strdup(timeptr);\n            ~  ^\n/src/fluent-bit/src/flb_parser.c:264:20: warning: implicit declaration of function 'flb_utils_time_offset_calc' is invalid in C99 [-Wimplicit-function-declaration]\n            diff = flb_utils_time_offset_calc(time_offset);\n                   ^\n/src/fluent-bit/src/flb_parser.c:272:24: error: no member named 'time_fmt_frac' in 'struct flb_parser'\n                if (p->time_fmt_frac) {\n                    ~  ^\n/src/fluent-bit/src/flb_parser.c:273:33: error: no member named 'time_fmt_frac' in 'struct flb_parser'\n                    flb_free(p->time_fmt_frac);\n                             ~  ^\n2 warnings and 7 errors generated.\nmake[2]: *** [src/CMakeFiles/fluent-bit-static.dir/flb_parser.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [src/CMakeFiles/fluent-bit-static.dir/all] Error 2\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

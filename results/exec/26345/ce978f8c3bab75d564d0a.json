@@ -1,0 +1,12 @@
+{
+ "task_id": "26345",
+ "key": "ce978f8c3bab75d564d0a",
+ "n_chars": 1161,
+ "testcase_seconds": 491.0619111061096,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "FLB_OUT_NRLOGS=OFF -DFLB_OUT_LOKI=OFF ..\n+ make\n/src/fluent-bit/src/flb_parser.c:118:9: warning: unused variable 'i' [-Wunused-variable]\n    int i = 0;\n        ^\n/src/fluent-bit/src/flb_parser.c:224:8: error: no member named 'has_year' in 'struct flb_parser'\n    p->has_year = FLB_TRUE;\n    ~  ^\n/src/fluent-bit/src/flb_parser.c:226:8: error: no member named 'is_epoch' in 'struct flb_parser'\n    p->is_epoch = FLB_TRUE;\n    ~  ^\n/src/fluent-bit/src/flb_parser.c:227:8: error: no member named 'has_year' in 'struct flb_parser'\n    p->has_year = FLB_TRUE;\n    ~  ^\n/src/fluent-bit/src/flb_parser.c:242:8: error: no member named 'has_timezone' in 'struct flb_parser'\n    p->has_timezone = FLB_TRUE;\n    ~  ^\n/src/fluent-bit/src/flb_parser.c:243:12: error: use of undeclared identifier 'FLB_PARSER_TIMEZONE_SUPPORT'\n} else if (FLB_PARSER_TIMEZONE_SUPPORT == FLB_FALSE) {\n           ^\n/src/fluent-bit/src/flb_parser.c:251:8: error: no member named 'time_fmt_frac' in 'struct flb_parser'\n    p->time_fmt_frac = flb_strdup(timeptr + 2);\n    ~  ^\n/src/fluent-bit/src/flb_parser.c:256:12: warning: implicit declaration of function 'flb_time_offset_calc' is invalid in C99 [-Wimplicit-function-declaration]\n    diff = flb_time_offset_calc(time_offset);\n           ^\n2 warnings and 6 errors generated.\nmake[2]: *** [src/CMakeFiles/fluent-bit-static.dir/flb_parser.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [src/CMakeFiles/fluent-bit-static.dir/all] Error 2\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

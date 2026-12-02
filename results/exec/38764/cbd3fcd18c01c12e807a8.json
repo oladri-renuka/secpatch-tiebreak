@@ -1,0 +1,12 @@
+{
+ "task_id": "38764",
+ "key": "cbd3fcd18c01c12e807a8",
+ "n_chars": 1730,
+ "testcase_seconds": 694.0331387519836,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "archive_read_support_format_iso9660.c:431:20: note: 're_add_entry' declared here\nstatic inline void re_add_entry(struct iso9660 *, struct file_info *);\n                   ^\n/src/libarchive/libarchive/archive_read_support_format_iso9660.c:1055:6: warning: implicit declaration of function 'free_file_info' is invalid in C99 [-Wimplicit-function-declaration]\n                                        free_file_info(file);\n                                        ^\n/src/libarchive/libarchive/archive_read_support_format_iso9660.c:1058:5: warning: implicit declaration of function 'free_file_info' is invalid in C99 [-Wimplicit-function-declaration]\n                                free_file_info(file);\n                                ^\n/src/libarchive/libarchive/archive_read_support_format_iso9660.c:1052:7: warning: expression result unused [-Wunused-value]\n                                                add_entry(iso9660, file);\n                                                ^~~~~~~~~\n3 warnings and 2 errors generated.\nmake[2]: *** [libarchive/CMakeFiles/archive.dir/build.make:888: libarchive/CMakeFiles/archive.dir/archive_read_support_format_iso9660.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [CMakeFiles/Makefile2:1012: libarchive/CMakeFiles/archive.dir/all] Error 2\nmake: *** [Makefile:146: all] Error 2\n+ DEPS=/deps\n+ mkdir /deps\nmkdir: cannot create directory '/deps': File exists\n+ DEPS=/deps\n+ mkdir /deps\nmkdir: cannot create directory '/deps': File exists\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

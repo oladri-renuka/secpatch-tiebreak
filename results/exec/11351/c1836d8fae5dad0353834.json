@@ -1,0 +1,12 @@
+{
+ "task_id": "11351",
+ "key": "c1836d8fae5dad0353834",
+ "n_chars": 573,
+ "testcase_seconds": 847.3274908065796,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": " is the default (see `U')\nhb-subset-plan.cc:123:14: error: no member named 'get_composite_glyphs' in 'OT::glyf::accelerator_t'\n    if (glyf.get_composite_glyphs (gid, glyphs))\n        ~~~~ ^\nhb-subset-plan.cc:125:44: error: no member named 'length' in 'hb_vector_t<unsigned int, 8>'\n      for (unsigned int i = 0; i < glyphs->length; i++)\n                                   ~~~~~~  ^\nhb-subset-plan.cc:127:45: error: reference to non-static member function must be called; did you mean to call it with no arguments?\n        full_glyphs_to_retain->add (glyphs->arrayZ[i]);\n                                    ~~~~~~~~^~~~~~\n                                                  ()\n./hb-vector.hh:74:17: note: possible target for call\n  inline Type * arrayZ (void)\n                ^\n./hb-vector.hh:76:23: note: possible target for call\n  inline const Type * arrayZ (void) const\n                      ^\nhb-subset-plan.cc:136:56: error: no member named 'length' in 'hb_vector_t<unsigned int, 8>'\n  full_glyphs_to_retain->next (glyphs->arrayZ, glyphs->length, &count);\n                                               ~~~~~~  ^\nhb-subset-plan.cc:137:11: error: no member named 'length' in 'hb_vector_t<unsigned int, 8>'\n  glyphs->length = count;\n  ~~~~~~  ^\n5 errors generated.\nmake[4]: *** [libharfbuzz_subset_la-hb-subset-plan.lo] Error 1\nmake[4]: *** Waiting for unfinished jobs....\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

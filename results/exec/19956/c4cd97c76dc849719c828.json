@@ -1,0 +1,12 @@
+{
+ "task_id": "19956",
+ "key": "c4cd97c76dc849719c828",
+ "n_chars": 1008,
+ "testcase_seconds": 710.0497071743011,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "^\n./hb-ot-layout-common.hh:1922:5: error: use of undeclared identifier 'dest_axis_array'\n    dest_axis_array[j].axisIndex = axis_index;\n    ^\n./hb-ot-layout-common.hh:1923:5: error: use of undeclared identifier 'dest_axis_array'\n    dest_axis_array[j].minValue = src_axis_array[j].minValue;\n    ^\n./hb-ot-layout-common.hh:1923:35: error: use of undeclared identifier 'src_axis_array'\n    dest_axis_array[j].minValue = src_axis_array[j].minValue;\n                                  ^\n./hb-ot-layout-common.hh:1924:5: error: use of undeclared identifier 'dest_axis_array'\n    dest_axis_array[j].defaultValue = src_axis_array[j].defaultValue;\n    ^\n./hb-ot-layout-common.hh:1924:39: error: use of undeclared identifier 'src_axis_array'\n    dest_axis_array[j].defaultValue = src_axis_array[j].defaultValue;\n                                      ^\n./hb-ot-layout-common.hh:1925:5: error: use of undeclared identifier 'dest_axis_array'\n    dest_axis_array[j].maxValue = src_axis_array[j].maxValue;\n    ^\n./hb-ot-layout-common.hh:1925:35: error: use of undeclared identifier 'src_axis_array'\n    dest_axis_array[j].maxValue = src_axis_array[j].maxValue;\n                                  ^\n14 errors generated.\nmake[4]: *** [libharfbuzz_la-hb-common.lo] Error 1\nmake[4]: *** Waiting for unfinished jobs....\n14 errors generated.\nmake[4]: *** [libharfbuzz_la-hb-aat-layout.lo] Error 1\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

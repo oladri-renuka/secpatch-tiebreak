@@ -1,0 +1,12 @@
+{
+ "task_id": "59602",
+ "key": "c890066ba93913a87d3a9",
+ "n_chars": 1139,
+ "testcase_seconds": 108.83113598823547,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "OP_const_type                0xa4 /* DWARF5 */\n                                        ^\n1 error generated.\nmake[2]: *** [src/lib/libdwarf/CMakeFiles/dwarf-static.dir/build.make:538: src/lib/libdwarf/CMakeFiles/dwarf-static.dir/dwarf_locationop_read.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [CMakeFiles/Makefile2:117: src/lib/libdwarf/CMakeFiles/dwarf-static.dir/all] Error 2\nmake: *** [Makefile:146: all] Error 2\n+ export BINARY_SAMPLES_DIR=/src/libdwarf-binary-samples\n+ BINARY_SAMPLES_DIR=/src/libdwarf-binary-samples\n+ export BINARY_SAMPLES_V1=/src/libdwarf-binary-samples/binary-samples\n+ BINARY_SAMPLES_V1=/src/libdwarf-binary-samples/binary-samples\n+ export BINARY_SAMPLES_V2=/src/libdwarf-binary-samples/binary-samples-v2\n+ BINARY_SAMPLES_V2=/src/libdwarf-binary-samples/binary-samples-v2\n+ export FUZZER_DIR=/src/libdwarf/fuzz\n+ FUZZER_DIR=/src/libdwarf/fuzz\n+ mkdir /src/corp\nmkdir: cannot create directory '/src/corp': File exists\n+ export BINARY_SAMPLES_DIR=/src/libdwarf-binary-samples\n+ BINARY_SAMPLES_DIR=/src/libdwarf-binary-samples\n+ export BINARY_SAMPLES_V1=/src/libdwarf-binary-samples/binary-samples\n+ BINARY_SAMPLES_V1=/src/libdwarf-binary-samples/binary-samples\n+ export BINARY_SAMPLES_V2=/src/libdwarf-binary-samples/binary-samples-v2\n+ BINARY_SAMPLES_V2=/src/libdwarf-binary-samples/binary-samples-v2\n+ export FUZZER_DIR=/src/libdwarf/fuzz\n+ FUZZER_DIR=/src/libdwarf/fuzz\n+ mkdir /src/corp\nmkdir: cannot create directory '/src/corp': File exists\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

@@ -1,0 +1,12 @@
+{
+ "task_id": "23826",
+ "key": "c37755a4723bae5edf868",
+ "n_chars": 370,
+ "testcase_seconds": 200.8592231273651,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "fier 'g_mutex'\n    blosc_mutex_lock(&g_mutex);\n                      ^\n warnings and 3 errors generated.\n/src/c-blosc2/blosc/blosc2.c:2189:36: error: use of undeclared identifier 'g_dctx'; did you mean 'dctx'?\n    result = blosc2_decompress_ctx(g_dctx, src, srcsize, outputbuffer, destsize);\n                                   ^~~~~~\n                                   dctx\n/src/c-blosc2/blosc/blosc2.c:2162:19: note: 'dctx' declared here\n  blosc2_context *dctx;\n                  ^\n/src/c-blosc2/blosc/blosc2.c:2190:5: warning: implicit declaration of function 'blosc_mutex_unlock' is invalid in C99 [-Wimplicit-function-declaration]\n    blosc_mutex_unlock(&g_mutex);\n    ^\n/src/c-blosc2/blosc/blosc2.c:2190:25: error: use of undeclared identifier 'g_mutex'\n    blosc_mutex_unlock(&g_mutex);\n                        ^\n4 warnings and 3 errors generated.\nmake[2]: *** [blosc/CMakeFiles/blosc_shared_testing.dir/blosc2.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[2]: *** [blosc/CMakeFiles/blosc2_shared.dir/blosc2.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\n4 warnings and 3 errors generated.\nmake[2]: *** [blosc/CMakeFiles/blosc2_static.dir/blosc2.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [blosc/CMakeFiles/blosc_shared_testing.dir/all] Error 2\nmake[1]: *** Waiting for unfinished jobs....\nmake[1]: *** [blosc/CMakeFiles/blosc2_shared.dir/all] Error 2\nmake[1]: *** [blosc/CMakeFiles/blosc2_static.dir/all] Error 2\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

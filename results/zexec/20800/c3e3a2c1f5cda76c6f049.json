@@ -1,0 +1,12 @@
+{
+ "task_id": "20800",
+ "key": "c3e3a2c1f5cda76c6f049",
+ "n_chars": 470,
+ "testcase_seconds": 124.96842241287231,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "                                ^\nmodules/pe/pe.c:342:5: error: use of undeclared identifier 'PDB_HEADER_RSDS'\n    PDB_HEADER_RSDS* rsds_header = (PDB_HEADER_RSDS*) codeview_header;\n    ^\nmodules/pe/pe.c:342:22: error: use of undeclared identifier 'rsds_header'\n    PDB_HEADER_RSDS* rsds_header = (PDB_HEADER_RSDS*) codeview_header;\n                     ^\nmodules/pe/pe.c:342:53: error: expected expression\n    PDB_HEADER_RSDS* rsds_header = (PDB_HEADER_RSDS*) codeview_header;\n                                                    ^\nmodules/pe/pe.c:342:37: error: use of undeclared identifier 'PDB_HEADER_RSDS'\n    PDB_HEADER_RSDS* rsds_header = (PDB_HEADER_RSDS*) codeview_header;\n                                    ^\nmodules/pe/pe.c:343:31: error: use of undeclared identifier 'rsds_header'\n    pdb_path_len = yr_le32toh(rsds_header->PdbFileNameSize);\n                              ^\nmodules/pe/pe.c:345:51: error: use of undeclared identifier 'rsds_header'\n    if (pdb_path_len > 0 && struct_fits_in_pe(pe, rsds_header->PdbFileName, pdb_path_len))\n                                                  ^\nmodules/pe/pe.c:345:51: error: use of undeclared identifier 'rsds_header'\nmodules/pe/pe.c:347:28: error: use of undeclared identifier 'rsds_header'\n        pdb_path = (char*) rsds_header->PdbFileName;\n                           ^\n12 errors generated.\nmake[2]: *** [modules/pe/pe.lo] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [all] Error 2\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

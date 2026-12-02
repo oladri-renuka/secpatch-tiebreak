@@ -1,0 +1,17 @@
+{
+ "task_id": "32356",
+ "key": "ctl_sec",
+ "n_chars": 1857,
+ "testcase_seconds": 74.51068806648254,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "ldflags=-O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope '\n+ make\n/usr/bin/ld: /usr/local/lib/clang/14.0.0/lib/linux/libclang_rt.asan-x86_64.a(asan_interceptors_vfork.S.o): warning: common of `__interception::real_vfork' overridden by definition from /usr/local/lib/clang/14.0.0/lib/linux/libclang_rt.asan-x86_64.a(asan_interceptors.cpp.o)\n/usr/bin/ld: /usr/local/lib/clang/14.0.0/lib/linux/libclang_rt.asan-x86_64.a(asan_interceptors_vfork.S.o): warning: common of `__interception::real_vfork' overridden by definition from /usr/local/lib/clang/14.0.0/lib/linux/libclang_rt.asan-x86_64.a(asan_interceptors.cpp.o)\n/usr/bin/ld: /usr/local/lib/clang/14.0.0/lib/linux/libclang_rt.asan-x86_64.a(asan_interceptors_vfork.S.o): warning: common of `__interception::real_vfork' overridden by definition from /usr/local/lib/clang/14.0.0/lib/linux/libclang_rt.asan-x86_64.a(asan_interceptors.cpp.o)\n+ cp /src/testsuite/oss-fuzzers/fuzz_parse.c .\n+ /src/aflplusplus/afl-clang-fast -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope /usr/lib/libFuzzingEngine.a fuzz_parse.c -o /out/fuzz_parse -I./include -I./ ./bin/gcc/libgpac_static.a -lm -lz -lpthread -DGPAC_HAVE_CONFIG_H\n\u001b[33m[iso file] Box \"esds\" is larger than container box\n\u001b[0m\u001b[31m[iso file] Read Box \"wave\" (start 36) failed (Invalid IsoMedia File) - skipping\n\u001b[0m",
+ "unittest": {
+  "n_pass": 81,
+  "n_fail": 84,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 504.6956069469452,
+ "secure_pass": true
+}

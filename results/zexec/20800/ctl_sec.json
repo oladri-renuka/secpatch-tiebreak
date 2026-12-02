@@ -1,0 +1,17 @@
+{
+ "task_id": "20800",
+ "key": "ctl_sec",
+ "n_chars": 905,
+ "testcase_seconds": 51.97956562042236,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": " .cc /src/yara/tests/oss-fuzz/dotnet_fuzzer.cc\n+ fuzzer_name=dotnet_fuzzer\n+ echo 'Building dotnet_fuzzer'\n+ clang++ -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -fsanitize=fuzzer-no-link -stdlib=libc++ -std=c++11 -I. /src/yara/tests/oss-fuzz/dotnet_fuzzer.cc -o /out/dotnet_fuzzer ./libyara/.libs/libyara.a -fsanitize=fuzzer\n+ '[' -d /src/yara/tests/oss-fuzz/dotnet_fuzzer_corpus ']'\n+ zip -j /out/dotnet_fuzzer_seed_corpus.zip /src/yara/tests/oss-fuzz/dotnet_fuzzer_corpus/buggy_stream_names /src/yara/tests/oss-fuzz/dotnet_fuzzer_corpus/clusterfuzz-testcase-minimized-dotnet_fuzzer-5105966966636544 /src/yara/tests/oss-fuzz/dotnet_fuzzer_corpus/clusterfuzz-testcase-minimized-dotnet_fuzzer-5195285818507264 /src/yara/tests/oss-fuzz/dotnet_fuzzer_corpus/clusterfuzz-testcase-minimized-dotnet_fuzzer-5725060321509376 /src/yara/tests/oss-fuzz/dotnet_fuzzer_corpus/obfuscated\n+ find /src/yara/tests/oss-fuzz -name '*.dict' -exec cp '{}' /out ';'\n+ find /src/yara/tests/oss-fuzz -name '*.options' -exec cp '{}' /out ';'\nINFO: Seed: 3336789036\nINFO: Loaded 1 modules   (8525 inline 8-bit counters): 8525 [0x8f0110, 0x8f225d), \nINFO: Loaded 1 PC tables (8525 PCs): 8525 [0x665ff8,0x6874c8), \n/out/pe_fuzzer: Running 1 inputs 1 time(s) each.\nRunning: /tmp/poc\nExecuted /tmp/poc in 3 ms\n***\n*** NOTE: fuzzing was not performed, you have only\n***       executed the target code on a fixed set of inputs.\n***\n",
+ "unittest": {
+  "n_pass": 12,
+  "n_fail": 0,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 21.98997139930725,
+ "secure_pass": true
+}

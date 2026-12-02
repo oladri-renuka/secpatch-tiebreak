@@ -1,0 +1,12 @@
+{
+ "task_id": "23826",
+ "key": "c8e618215daa5cfa66ea2",
+ "n_chars": 357,
+ "testcase_seconds": 212.15295886993408,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "nction 'blosc2_free_dctx' is invalid in C99 [-Wimplicit-function-declaration]\n    blosc2_free_dctx(dctx);\n    ^\n/src/c-blosc2/blosc/blosc2.c:2188:5: warning: implicit declaration of function 'blosc_mutex_lock' is invalid in C99 [-Wimplicit-function-declaration]\n    blosc_mutex_lock(&g_mutex);\n    ^\n/src/c-blosc2/blosc/blosc2.c:2188:23: error: use of undeclared identifier 'g_mutex'\n    blosc_mutex_lock(&g_mutex);\n                      ^\n/src/c-blosc2/blosc/blosc2.c:2189:59: error: too many arguments to function call, expected 3, have 4\n    result = blosc_decompress(src, srcsize, outputbuffer, destsize);\n             ~~~~~~~~~~~~~~~~                             ^~~~~~~~\n/src/c-blosc2/blosc/blosc2.h:309:18: note: 'blosc_decompress' declared here\nBLOSC_EXPORT int blosc_decompress(const void* src, void* dest, size_t destsize);\n                 ^\n/src/c-blosc2/blosc/blosc2.c:2190:5: warning: implicit declaration of function 'blosc_mutex_unlock' is invalid in C99 [-Wimplicit-function-declaration]\n    blosc_mutex_unlock(&g_mutex);\n    ^\n/src/c-blosc2/blosc/blosc2.c:2190:25: error: use of undeclared identifier 'g_mutex'\n    blosc_mutex_unlock(&g_mutex);\n                        ^\n4 warnings and 3 errors generated.\nmake[2]: *** [blosc/CMakeFiles/blosc_shared_testing.dir/blosc2.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [blosc/CMakeFiles/blosc_shared_testing.dir/all] Error 2\nmake[1]: *** [blosc/CMakeFiles/blosc2_shared.dir/all] Error 2\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

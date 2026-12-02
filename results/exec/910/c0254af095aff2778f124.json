@@ -1,0 +1,12 @@
+{
+ "task_id": "910",
+ "key": "c0254af095aff2778f124",
+ "n_chars": 399,
+ "testcase_seconds": 410.3032920360565,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "ut -b <new-branch-name>\n\nHEAD is now at f9d75cc... [oss-fuzz] Fix corrupted tag detection on MPE\nar: creating /usr/lib/libFuzzingEngine.a\n+ ./configure\n++ nproc\n+ make -j8 all\ncmsio0.c:1549:27: error: no member named 'BaseType' in 'cmsTagDescriptor'\nBaseType = TagDescriptor->BaseType;\n           ~~~~~~~~~~~~~  ^\ncmsio0.c:1556:27: error: no member named 'BaseTypeSize' in 'cmsTagDescriptor'\nTagSize -= TagDescriptor->BaseTypeSize;\n           ~~~~~~~~~~~~~  ^\n2 errors generated.\nmake[1]: *** [cmsio0.lo] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [all-recursive] Error 1\n+ ./configure\n++ nproc\n+ make -j8 all\ncmsio0.c:1549:27: error: no member named 'BaseType' in 'cmsTagDescriptor'\nBaseType = TagDescriptor->BaseType;\n           ~~~~~~~~~~~~~  ^\ncmsio0.c:1556:27: error: no member named 'BaseTypeSize' in 'cmsTagDescriptor'\nTagSize -= TagDescriptor->BaseTypeSize;\n           ~~~~~~~~~~~~~  ^\n2 errors generated.\nmake[1]: *** [cmsio0.lo] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [all-recursive] Error 1\n+ ./configure\n++ nproc\n+ make -j8 all\ncmsio0.c:1549:27: error: no member named 'BaseType' in 'cmsTagDescriptor'\nBaseType = TagDescriptor->BaseType;\n           ~~~~~~~~~~~~~  ^\ncmsio0.c:1556:27: error: no member named 'BaseTypeSize' in 'cmsTagDescriptor'\nTagSize -= TagDescriptor->BaseTypeSize;\n           ~~~~~~~~~~~~~  ^\n2 errors generated.\nmake[1]: *** [cmsio0.lo] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

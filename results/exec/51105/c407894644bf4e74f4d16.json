@@ -1,0 +1,12 @@
+{
+ "task_id": "51105",
+ "key": "c407894644bf4e74f4d16",
+ "n_chars": 3067,
+ "testcase_seconds": 217.7700457572937,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "               ^\naffixmgr.cxx:3955:30: note: to match this '('\n            std::string chunk(phonetable.back().pattern2, slash_pos + 1);\n                             ^\naffixmgr.cxx:3956:23: error: cannot use dot operator on a type\n            phonetable.back().pattern2.resize(slash_pos);\n                      ^\naffixmgr.cxx:3957:23: error: cannot use dot operator on a type\n            phonetable.back().cond2 = pHMgr->decode_flag(chunk);\n                      ^\naffixmgr.cxx:3969:17: error: cannot use dot operator on a type\n  if (phonetable.size() != static_cast<size_t>(numphone)) {\n                ^\naffixmgr.cxx:3975:13: error: cannot use dot operator on a type\n  phonetable.push_back(patentry()); // add empty string\n            ^\naffixmgr.cxx:3976:13: error: cannot use dot operator on a type\n  phonetable.back().pattern = \"\";\n            ^\naffixmgr.cxx:3977:13: error: cannot use dot operator on a type\n  phonetable.back().cond = 0;\n            ^\naffixmgr.cxx:3978:13: error: cannot use dot operator on a type\n  phonetable.back().pattern2 = \"\";\n            ^\naffixmgr.cxx:3979:13: error: cannot use dot operator on a type\n  phonetable.back().cond2 = 0;\n            ^\nfatal error: too many errors emitted, stopping now [-ferror-limit=]\n20 errors generated.\nmake[3]: *** [Makefile:517: affixmgr.lo] Error 1\nmake[3]: *** Waiting for unfinished jobs....\nmake[2]: *** [Makefile:381: all-recursive] Error 1\nmake[1]: *** [Makefile:488: all-recursive] Error 1\nmake: *** [Makefile:397: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

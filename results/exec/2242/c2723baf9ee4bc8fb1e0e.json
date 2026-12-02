@@ -1,0 +1,12 @@
+{
+ "task_id": "2242",
+ "key": "c2723baf9ee4bc8fb1e0e",
+ "n_chars": 214,
+ "testcase_seconds": 664.0266289710999,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "                                ^\nsoftmagic.c:1215:12: error: use of undeclared identifier 'b'\n                                last = b;\n                                       ^\nsoftmagic.c:1216:9: error: use of undeclared identifier 'b'\n                                if (b < end - 1 && b[0] == '\\r' && b[1] == '\\n')\n                                    ^\nsoftmagic.c:1216:24: error: use of undeclared identifier 'b'\n                                if (b < end - 1 && b[0] == '\\r' && b[1] == '\\n')\n                                                   ^\nsoftmagic.c:1216:40: error: use of undeclared identifier 'b'\n                                if (b < end - 1 && b[0] == '\\r' && b[1] == '\\n')\n                                                                   ^\nsoftmagic.c:1217:6: error: use of undeclared identifier 'b'\n                                        b++;\n                                        ^\nsoftmagic.c:1219:8: error: use of undeclared identifier 'lines'\n                        if (lines)\n                            ^\nsoftmagic.c:1201:32: warning: comparison of integers of different signs: 'int' and 'unsigned long' [-Wsign-compare]\n                        if (bytecnt == 0 || bytecnt > nbytes - offset)\n                                            ~~~~~~~ ^ ~~~~~~~~~~~~~~~\n1 warning and 17 errors generated.\nmake[3]: *** [softmagic.lo] Error 1\nmake[3]: *** Waiting for unfinished jobs....\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

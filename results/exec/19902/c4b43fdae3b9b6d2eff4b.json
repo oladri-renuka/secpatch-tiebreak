@@ -1,0 +1,12 @@
+{
+ "task_id": "19902",
+ "key": "c4b43fdae3b9b6d2eff4b",
+ "n_chars": 726,
+ "testcase_seconds": 137.90850687026978,
+ "testcase_returncode": 1,
+ "testcase": "error: no matching regex case (1)",
+ "stderr_tail": "nter-types-discards-qualifiers]\n  d = mrb_float_read(p, &end);\n                        ^~~~\n/src/mruby/include/mruby/value.h:91:50: note: passing argument to parameter here\nMRB_API double mrb_float_read(const char*, char**);\n                                                 ^\n/src/mruby/src/string.c:2527:1: error: redefinition of label 'nocopy'\nnocopy:\n^\n/src/mruby/src/string.c:2523:1: note: previous definition is here\nnocopy:\n^\n/src/mruby/src/string.c:2535:12: error: use of undeclared identifier 'd'\n    return d;\n           ^\n/src/mruby/src/string.c:2542:10: error: use of undeclared identifier 'd'\n  return d;\n         ^\n1 warning and 4 errors generated.\nrake aborted!\nCommand failed with status (1): [clang -std=gnu99 -O1 -fno-omit-frame-point...]\n/src/mruby/lib/mruby/build/command.rb:39:in `_run'\n/src/mruby/lib/mruby/build/command.rb:44:in `rescue in _run'\n/src/mruby/lib/mruby/build/command.rb:40:in `_run'\n/src/mruby/lib/mruby/build/command.rb:98:in `run'\n/src/mruby/lib/mruby/build/command.rb:122:in `block (2 levels) in define_rules'\nCommand failed with status (1): [clang -std=gnu99 -O1 -fno-omit-frame-point...]\n/src/mruby/lib/mruby/build/command.rb:41:in `_run'\n/src/mruby/lib/mruby/build/command.rb:98:in `run'\n/src/mruby/lib/mruby/build/command.rb:122:in `block (2 levels) in define_rules'\nTasks: TOP => all => /src/mruby/build/host/lib/libmruby.flags.mak => /src/mruby/build/host/lib/libmruby.a => /src/mruby/build/host/src/string.o\n(See full trace by running task with --trace)\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

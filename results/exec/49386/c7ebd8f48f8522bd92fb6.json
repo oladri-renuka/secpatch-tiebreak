@@ -1,0 +1,12 @@
+{
+ "task_id": "49386",
+ "key": "c7ebd8f48f8522bd92fb6",
+ "n_chars": 911,
+ "testcase_seconds": 175.59295082092285,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "522: cmsio0.lo] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [Makefile:482: all-recursive] Error 1\n+ ./configure --enable-shared=no\n++ nproc\n+ make -j8 all\ncmsio0.c:785:18: error: no member named 'signature' in 'cmsTagEntry'\n        TagEntry.signature = _cmsAdjustEndianess32(TagEntry.signature);\n        ~~~~~~~~ ^\ncmsio0.c:785:61: error: no member named 'signature' in 'cmsTagEntry'\n        TagEntry.signature = _cmsAdjustEndianess32(TagEntry.signature);\n                                                   ~~~~~~~~ ^\ncmsio0.c:790:93: error: no member named 'signature' in 'cmsTagEntry'\n            cmsSignalError(Icc->ContextID, cmsERROR_RANGE, \"Tag %X out of bounds\", TagEntry.signature);\n                                                                                   ~~~~~~~~ ^\ncmsio0.c:794:37: error: no member named 'signature' in 'cmsTagEntry'\n        Icc->TagNames[i] = TagEntry.signature;\n                           ~~~~~~~~ ^\ncmsio0.c:804:5: warning: implicit declaration of function 'SetLinks' is invalid in C99 [-Wimplicit-function-declaration]\n    SetLinks(Icc);\n    ^\ncmsio0.c:1327:9: error: static declaration of 'SetLinks' follows non-static declaration\ncmsBool SetLinks( _cmsICCPROFILE* Icc)\n        ^\ncmsio0.c:804:5: note: previous implicit declaration is here\n    SetLinks(Icc);\n    ^\n1 warning and 5 errors generated.\nmake[1]: *** [Makefile:522: cmsio0.lo] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [Makefile:482: all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

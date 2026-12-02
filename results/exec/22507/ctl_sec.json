@@ -1,0 +1,12 @@
+{
+ "task_id": "22507",
+ "key": "ctl_sec",
+ "n_chars": 1196,
+ "testcase_seconds": 270.49074387550354,
+ "testcase_returncode": 1,
+ "testcase": "crash",
+ "stderr_tail": "M/src/libprotobuf-mutator.a LPM/external.protobuf/lib/libprotobuf.a mruby/build/host/lib/libmruby.a /usr/lib/libFuzzingEngine.a -o /out/mruby_proto_fuzzer\n+ cp /src/mruby/oss-fuzz/config/mruby_proto_fuzzer.options /out\n+ cp /src/mruby/oss-fuzz/config/mruby.dict /out\n+ cp /src/mruby/oss-fuzz/config/mruby_fuzzer.options /out\n+ zip -rq /out/mruby_fuzzer_seed_corpus /src/mruby_seeds\nAccepting input from '/tmp/poc'\nUsage for fuzzing: honggfuzz -P [flags] -- /out/mruby_fuzzer\nAddressSanitizer:DEADLYSIGNAL\n=================================================================\n==1004==ERROR: AddressSanitizer: BUS on unknown address 0x0000054f80cc (pc 0x0000004cd0e7 bp 0x7fffffdd7000 sp 0x7fffffdd6fd8 T0)\nSCARINESS: 10 (signal)\n    #0 0x4cd0e7 in __sanitizer_cov_trace_pc_indir (/out/mruby_fuzzer+0x4cd0e7)\n    #1 0x4d177e in mrb_open_core /src/mruby/src/state.c:30:22\n    #2 0x4d1981 in mrb_open_allocf /src/mruby/src/state.c:71:20\n    #3 0x4d1959 in mrb_open /src/mruby/src/state.c:63:20\n    #4 0x4c7a38 in LLVMFuzzerTestOneInput /src/mruby/oss-fuzz/mruby_fuzzer.c:13:22\n    #5 0x4c809d in main (/out/mruby_fuzzer+0x4c809d)\n    #6 0x7ffffe6db83f in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2083f)\n    #7 0x41cec8 in _start (/out/mruby_fuzzer+0x41cec8)\n\nDEDUP_TOKEN: __sanitizer_cov_trace_pc_indir--mrb_open_core--mrb_open_allocf\nAddressSanitizer can not provide additional info.\nSUMMARY: AddressSanitizer: BUS (/out/mruby_fuzzer+0x4cd0e7) in __sanitizer_cov_trace_pc_indir\n==1004==ABORTING\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

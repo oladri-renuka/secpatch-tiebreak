@@ -1,0 +1,12 @@
+{
+ "task_id": "59809",
+ "key": "c75a203c4f61776effb1e",
+ "n_chars": 249,
+ "testcase_seconds": 625.7102591991425,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": " 'pcpp::TcpOption'\n                        TLVRecordType firstRecord;\n                                      ^\n/src/PcapPlusPlus/Packet++/header/TcpLayer.h:206:12: note: candidate constructor not viable: requires single argument 'optionRawData', but no arguments were provided\n                explicit TcpOption(uint8_t* optionRawData) : TLVRecord(optionRawData) { }\n                         ^\n/src/PcapPlusPlus/Packet++/header/TcpLayer.h:198:8: note: candidate constructor (the implicit copy constructor) not viable: requires 1 argument, but 0 were provided\n        class TcpOption : public TLVRecord<uint8_t, uint8_t>\n              ^\nIn file included from /src/PcapPlusPlus/Packet++/src/TcpLayer.cpp:4:\nIn file included from /src/PcapPlusPlus/Packet++/header/TcpLayer.h:5:\n/src/PcapPlusPlus/Packet++/header/TLVData.h:262:39: error: too many arguments to function call, expected single argument 'recordRawData', have 2 arguments\n                        firstRecord.assign(tlvDataBasePtr, tlvDataLength);\n                        ~~~~~~~~~~~~~~~~~~                 ^~~~~~~~~~~~~\n/src/PcapPlusPlus/Packet++/header/TLVData.h:71:8: note: 'assign' declared here\n                void assign(uint8_t* recordRawData)\n                     ^\n3 errors generated.\nmake[2]: *** [Packet++/CMakeFiles/Packet++.dir/build.make:734: Packet++/CMakeFiles/Packet++.dir/src/TcpLayer.cpp.o] Error 1\nmake[1]: *** [CMakeFiles/Makefile2:1125: Packet++/CMakeFiles/Packet++.dir/all] Error 2\nmake: *** [Makefile:166: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

@@ -1,0 +1,12 @@
+{
+ "task_id": "20800",
+ "key": "c9b856ab2882ba37c24c0",
+ "n_chars": 682,
+ "testcase_seconds": 129.97348976135254,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "ature == CV_SIGNATURE_RSDS) {\n                                ^~~~~~~~~\n                                dwSignature\n./include/yara/pe.h:489:11: note: 'dwSignature' declared here\n    DWORD dwSignature;\n          ^\nmodules/pe/pe.c:344:46: error: use of undeclared identifier 'CV_SIGNATURE_RSDS'\n    } else if (codeview_header->Signature == CV_SIGNATURE_RSDS) {\n                                             ^\nmodules/pe/pe.c:345:7: error: unknown type name 'PCV_INFO_PDB2'; did you mean 'PCV_INFO_PDB20'?\n      PCV_INFO_PDB2 pdb_info = (PCV_INFO_PDB2)codeview_header;\n      ^~~~~~~~~~~~~\n      PCV_INFO_PDB20\n./include/yara/pe.h:498:19: note: 'PCV_INFO_PDB20' declared here\n} CV_INFO_PDB20, *PCV_INFO_PDB20;\n                  ^\nmodules/pe/pe.c:345:33: error: use of undeclared identifier 'PCV_INFO_PDB2'\n      PCV_INFO_PDB2 pdb_info = (PCV_INFO_PDB2)codeview_header;\n                                ^\nmodules/pe/pe.c:347:29: warning: passing 'BYTE [1]' to parameter of type 'const char *' converts between pointers to integer types with different sign [-Wpointer-sign]\n      pdb_path_len = strlen(pdb_info->PdbFileName);\n                            ^~~~~~~~~~~~~~~~~~~~~\n/usr/include/string.h:394:35: note: passing argument to parameter '__s' here\nextern size_t strlen (const char *__s)\n                                  ^\n1 warning and 9 errors generated.\nmake[2]: *** [modules/pe/pe.lo] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [all] Error 2\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

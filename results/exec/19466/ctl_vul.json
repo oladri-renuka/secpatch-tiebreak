@@ -1,0 +1,12 @@
+{
+ "task_id": "19466",
+ "key": "ctl_vul",
+ "n_chars": 1774,
+ "testcase_seconds": 291.8524851799011,
+ "testcase_returncode": 1,
+ "testcase": "crash",
+ "stderr_tail": "ect/compiler-rt/lib/asan/asan_interceptors.cpp:482:5 in strncpy\nShadow bytes around the buggy address:\n  0x0c227fff7fd0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x0c227fff7fe0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x0c227fff7ff0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x0c227fff8000: fa fa fa fa fa fa fa fa 00 00 00 00 00 00 00 00\n  0x0c227fff8010: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n=>0x0c227fff8020: 00 00 00 00 00 00 00[fa]fa fa fa fa fa fa fa fa\n  0x0c227fff8030: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x0c227fff8040: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x0c227fff8050: fa fa fa fa fa fa fa fa 00 00 00 00 00 00 00 00\n  0x0c227fff8060: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00\n  0x0c227fff8070: 00 00 00 00 00 00 00 00 fa fa fa fa fa fa fa fa\nShadow byte legend (one shadow byte represents 8 application bytes):\n  Addressable:           00\n  Partially addressable: 01 02 03 04 05 06 07 \n  Heap left redzone:       fa\n  Freed heap region:       fd\n  Stack left redzone:      f1\n  Stack mid redzone:       f2\n  Stack right redzone:     f3\n  Stack after return:      f5\n  Stack use after scope:   f8\n  Global redzone:          f9\n  Global init order:       f6\n  Poisoned by user:        f7\n  Container overflow:      fc\n  Array cookie:            ac\n  Intra object redzone:    bb\n  ASan internal:           fe\n  Left alloca redzone:     ca\n  Right alloca redzone:    cb\n  Shadow gap:              cc\n==8234==ABORTING\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

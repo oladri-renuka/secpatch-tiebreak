@@ -1,0 +1,12 @@
+{
+ "task_id": "26327",
+ "key": "c831b9a80b5e8549b5620",
+ "n_chars": 417,
+ "testcase_seconds": 318.7462418079376,
+ "testcase_returncode": 1,
+ "testcase": "crash",
+ "stderr_tail": "  (/lib/x86_64-linux-gnu/libc.so.6+0xbff96)\n    #1 0x4e0438 in strptime /src/llvm-project/compiler-rt/lib/asan/../sanitizer_common/sanitizer_common_interceptors.inc:1456:15\n    #2 0x581587 in flb_parser_time_lookup /src/fluent-bit/src/flb_parser.c:729:9\n    #3 0x58eb44 in logfmt_parser /src/fluent-bit/src/flb_parser_logfmt.c:157:27\n    #4 0x58e0b4 in flb_parser_logfmt_do /src/fluent-bit/src/flb_parser_logfmt.c:292:17\n    #5 0x581379 in flb_parser_do /src/fluent-bit/src/flb_parser.c:616:16\n    #6 0x5708b1 in LLVMFuzzerTestOneInput /src/fluent-bit/tests/internal/fuzzers/parser_fuzzer.c:134:9\n    #7 0x4787f1 in fuzzer::Fuzzer::ExecuteCallback(unsigned char const*, unsigned long) /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerLoop.cpp:599:15\n    #8 0x4624f2 in fuzzer::RunOneTest(fuzzer::Fuzzer*, char const*, unsigned long) /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerDriver.cpp:323:6\n    #9 0x468825 in fuzzer::FuzzerDriver(int*, char***, int (*)(unsigned char const*, unsigned long)) /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerDriver.cpp:854:9\n    #10 0x492732 in main /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerMain.cpp:20:10\n    #11 0x7ffffe35a83f in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2083f)\n    #12 0x43d528 in _start (/out/flb-it-fuzz-parser_fuzzer_OSSFUZZ+0x43d528)\n\nDEDUP_TOKEN: strptime--flb_parser_time_lookup\nAddressSanitizer can not provide additional info.\nSUMMARY: AddressSanitizer: SEGV (/lib/x86_64-linux-gnu/libc.so.6+0xbff96) \n==10045==ABORTING\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

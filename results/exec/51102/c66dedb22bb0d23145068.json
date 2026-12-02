@@ -1,0 +1,12 @@
+{
+ "task_id": "51102",
+ "key": "c66dedb22bb0d23145068",
+ "n_chars": 183,
+ "testcase_seconds": 212.2266070842743,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "instead of '$(mkdir_p)'in your Makefile.am files.\nconfigure.ac:9: installing './compile'\nconfigure.ac:11: installing './missing'\nsrc/hunspell/Makefile.am: installing './depcomp'\nautoreconf: Leaving directory `.'\nsuggestmgr.cxx:121:11: error: use of undeclared identifier 'u8_strlen'\n  ckeyl = u8_strlen(ckey);\n          ^\nsuggestmgr.cxx:122:11: error: use of undeclared identifier 'u8_strlen'\n  ctryl = u8_strlen(try_chars);\n          ^\nsuggestmgr.cxx:123:10: error: use of undeclared identifier 'u8_strdup'; did you mean 'strdup'?\n  ctry = u8_strdup(try_chars);\n         ^~~~~~~~~\n         strdup\n/usr/include/string.h:167:14: note: 'strdup' declared here\nextern char *strdup (const char *__s)\n             ^\nsuggestmgr.cxx:123:20: error: no viable conversion from 'const std::string' (aka 'const basic_string<char, char_traits<char>, allocator<char>>') to 'const char *'\n  ctry = u8_strdup(try_chars);\n                   ^~~~~~~~~\n/usr/local/bin/../include/c++/v1/string:852:5: note: candidate function\n    operator __self_view() const _NOEXCEPT { return __self_view(data(), size()); }\n    ^\n/usr/include/string.h:167:34: note: passing argument to parameter '__s' here\nextern char *strdup (const char *__s)\n                                 ^\n4 errors generated.\nmake[3]: *** [Makefile:518: suggestmgr.lo] Error 1\nmake[3]: *** Waiting for unfinished jobs....\nmake[2]: *** [Makefile:381: all-recursive] Error 1\nmake[1]: *** [Makefile:488: all-recursive] Error 1\nmake: *** [Makefile:397: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

@@ -1,0 +1,12 @@
+{
+ "task_id": "20644",
+ "key": "cc5b78a8c1ab9c9dde446",
+ "n_chars": 382,
+ "testcase_seconds": 142.96911072731018,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "^\n2 errors generated.\nmake[1]: *** [reader_util.o] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [all-recursive] Error 1\n+ tar -xvzf libpcap-1.9.1.tar.gz\n+ cd libpcap-1.9.1\n+ ./configure --disable-shared\n++ nproc\n+ make -j8\n+ make install\n+ cd ..\n+ cd ndpi\n+ sh autogen.sh\nautoreconf: Entering directory `.'\nautoreconf: configure.ac: not using Gettext\nautoreconf: running: aclocal --force -I m4\nautoreconf: configure.ac: tracing\nautoreconf: running: libtoolize --copy --force\nautoreconf: running: /usr/bin/autoconf --force\nautoreconf: running: /usr/bin/autoheader --force\nautoreconf: running: automake --add-missing --copy --force-missing\nconfigure.ac:16: installing './compile'\nconfigure.ac:5: installing './missing'\nfuzz/Makefile.am: installing './depcomp'\nautoreconf: Leaving directory `.'\nconfigure: WARNING: you should use --build, --host, --target\n+ ./configure --enable-fuzztargets\n+ make\nreader_util.c:1615:21: error: no member named 'vlan_packet_count' in 'struct ndpi_stats'; did you mean 'raw_packet_count'?\n    workflow->stats.vlan_packet_count++;\n                    ^~~~~~~~~~~~~~~~~\n                    raw_packet_count\n./reader_util.h:229:13: note: 'raw_packet_count' declared here\n  u_int64_t raw_packet_count;\n            ^\nreader_util.c:1624:14: error: use of undeclared label 'iph_check'\n        goto iph_check;\n             ^\n2 errors generated.\nmake[1]: *** [reader_util.o] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

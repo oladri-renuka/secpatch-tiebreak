@@ -1,0 +1,12 @@
+{
+ "task_id": "59809",
+ "key": "c7417eb9223a00149e412",
+ "n_chars": 129,
+ "testcase_seconds": 520.8119461536407,
+ "testcase_returncode": 1,
+ "testcase": "crash",
+ "stderr_tail": "rc/PcapPlusPlus/Packet++/src/SipLayer.cpp:368:20\n    #5 0x56a37e in pcpp::UdpLayer::parseNextLayer() /src/PcapPlusPlus/Packet++/src/UdpLayer.cpp:112:22\n    #6 0x52c869 in pcpp::Packet::setRawPacket(pcpp::RawPacket*, bool, unsigned long, pcpp::OsiModelLayer) /src/PcapPlusPlus/Packet++/src/Packet.cpp:81:13\n    #7 0x4d1b08 in LLVMFuzzerTestOneInput /src/PcapPlusPlus/Tests/Fuzzers/FuzzTarget.cpp:68:16\n    #8 0x437733 in fuzzer::Fuzzer::ExecuteCallback(unsigned char const*, unsigned long) /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerLoop.cpp:611:15\n    #9 0x422e92 in fuzzer::RunOneTest(fuzzer::Fuzzer*, char const*, unsigned long) /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerDriver.cpp:324:6\n    #10 0x42873c in fuzzer::FuzzerDriver(int*, char***, int (*)(unsigned char const*, unsigned long)) /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerDriver.cpp:860:9\n    #11 0x451c72 in main /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerMain.cpp:20:10\n    #12 0x7fffff45c082 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x24082) (BuildId: 87b331c034a6458c64ce09c03939e947212e18ce)\n    #13 0x41905d in _start (/out/FuzzTarget+0x41905d)\n\nDEDUP_TOKEN: pcpp::cross_platform_memmem(char const*, unsigned long, char const*, unsigned long)--pcpp::SipRequestFirstLine::parseVersion()\nUndefinedBehaviorSanitizer can not provide additional info.\nSUMMARY: UndefinedBehaviorSanitizer: SEGV (/lib/x86_64-linux-gnu/libc.so.6+0x184880) (BuildId: 87b331c034a6458c64ce09c03939e947212e18ce) \n==4884==ABORTING\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

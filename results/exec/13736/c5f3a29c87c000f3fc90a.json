@@ -1,0 +1,12 @@
+{
+ "task_id": "13736",
+ "key": "c5f3a29c87c000f3fc90a",
+ "n_chars": 440,
+ "testcase_seconds": 458.62595295906067,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "te: candidate constructor not viable: no known conversion from 'unsigned int' to 'const hb_vector_t<unsigned int>' for 1st argument\n  HB_NO_COPY_ASSIGN_TEMPLATE (hb_vector_t, Type);\n                              ^\n./hb.hh:473:3: note: expanded from macro 'HB_NO_COPY_ASSIGN_TEMPLATE'\n  TypeName(const TypeName<T>&); \\\n  ^\n./hb-vector.hh:42:3: note: candidate constructor not viable: requires 0 arguments, but 1 was provided\n  hb_vector_t ()  { init (); }\n  ^\nIn file included from hb-ot-font.cc:37:\nIn file included from ./hb-ot-cff1-table.hh:31:\n./hb-ot-cff-common.hh:520:27: error: no matching constructor for initialization of 'hb_vector_t<unsigned int>'\nhb_vector_t<unsigned int> dictSizes (fdCount);\n                          ^          ~~~~~~~\n./hb-vector.hh:41:31: note: candidate constructor not viable: no known conversion from 'unsigned int' to 'const hb_vector_t<unsigned int>' for 1st argument\n  HB_NO_COPY_ASSIGN_TEMPLATE (hb_vector_t, Type);\n                              ^\n./hb.hh:473:3: note: expanded from macro 'HB_NO_COPY_ASSIGN_TEMPLATE'\n  TypeName(const TypeName<T>&); \\\n  ^\n./hb-vector.hh:42:3: note: candidate constructor not viable: requires 0 arguments, but 1 was provided\n  hb_vector_t ()  { init (); }\n  ^\n1 error generated.\nmake[4]: *** [libharfbuzz_la-hb-ot-face.lo] Error 1\n1 error generated.\nmake[4]: *** [libharfbuzz_la-hb-ot-font.lo] Error 1\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

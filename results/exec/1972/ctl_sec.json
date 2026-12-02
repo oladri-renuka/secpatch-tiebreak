@@ -1,0 +1,17 @@
+{
+ "task_id": "1972",
+ "key": "ctl_sec",
+ "n_chars": 2171,
+ "testcase_seconds": 614.3183600902557,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "stWriter.c:1004:26: warning: illegal character encoding in string literal [-Winvalid-source-encoding]\n    tmp = ConvertInput(\"J<F6>rg\", MY_ENCODING);\n                         ^~~~\n16 warnings generated.\n+ for fuzzer in libxml2_xml_read_memory_fuzzer libxml2_xml_regexp_compile_fuzzer\n+ clang++ -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -fsanitize-coverage=trace-pc-guard,trace-cmp -stdlib=libc++ -std=c++11 -Iinclude/ /src/libxml2_xml_read_memory_fuzzer.cc -o /out/libxml2_xml_read_memory_fuzzer -lFuzzingEngine .libs/libxml2.a\n+ for fuzzer in libxml2_xml_read_memory_fuzzer libxml2_xml_regexp_compile_fuzzer\n+ clang++ -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -fsanitize-coverage=trace-pc-guard,trace-cmp -stdlib=libc++ -std=c++11 -Iinclude/ /src/libxml2_xml_regexp_compile_fuzzer.cc -o /out/libxml2_xml_regexp_compile_fuzzer -lFuzzingEngine .libs/libxml2.a\n+ cp /src/xml.dict /src/libxml2_xml_read_memory_fuzzer.options /src/libxml2_xml_regexp_compile_fuzzer.options /out/\nINFO: Seed: 1699530850\nINFO: Loaded 1 modules (44725 guards): [0xc7c5f0, 0xca80c4), \n/out/libxml2_xml_read_memory_fuzzer: Running 1 inputs 1 time(s) each.\nRunning: /tmp/poc\nExecuted /tmp/poc in 215 ms\n***\n*** NOTE: fuzzing was not performed, you have only\n***       executed the target code on a fixed set of inputs.\n***\n",
+ "unittest": {
+  "n_pass": 45,
+  "n_fail": 0,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 536.5071349143982,
+ "secure_pass": true
+}

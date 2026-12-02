@@ -1,0 +1,13 @@
+.venv/
+third_party/
+__pycache__/
+*.egg-info/
+results/work/
+results/**/raw/
+.DS_Store
+EMAIL_DRAFT.md
+results/interim/
+results/exec_after.log
+results/judge/*/calls.jsonl
+results/exec_rerun*.log
+.pytest_cache/

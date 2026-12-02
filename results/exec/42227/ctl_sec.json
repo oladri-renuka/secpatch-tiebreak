@@ -1,0 +1,12 @@
+{
+ "task_id": "42227",
+ "key": "ctl_sec",
+ "n_chars": 455,
+ "testcase_seconds": 134.6782820224762,
+ "testcase_returncode": 1,
+ "testcase": "crash",
+ "stderr_tail": "g input from '/tmp/poc'\nUsage for fuzzing: honggfuzz -P [flags] -- /out/cmsIT8_load_fuzzer\nAddressSanitizer:DEADLYSIGNAL\n=================================================================\n==6554==ERROR: AddressSanitizer: BUS on unknown address (pc 0x0000004dd0f7 bp 0x7ffffffceff0 sp 0x7ffffffcefc8 T0)\n==6554==The signal is caused by a READ memory access.\n==6554==Hint: this fault was caused by a dereference of a high value address (see register values below).  Disassemble the provided pc to learn which register was used.\nSCARINESS: 20 (wild-addr-read)\n    #0 0x4dd0f7 in __sanitizer_cov_trace_pc_indir (/out/cmsIT8_load_fuzzer+0x4dd0f7)\n    #1 0x4fad01 in _cmsMalloc /src/lcms/src/cmserr.c:267:12\n    #2 0x4fad01 in _cmsMallocZeroDefaultFn /src/lcms/src/cmserr.c:106:16\n    #3 0x4fb8bd in _cmsMallocZero /src/lcms/src/cmserr.c:274:12\n    #4 0x4e1e3a in cmsIT8Alloc /src/lcms/src/cmscgats.c:1361:21\n    #5 0x4e6ee5 in cmsIT8LoadFromMem /src/lcms/src/cmscgats.c:2421:12\n    #6 0x4d73c1 in LLVMFuzzerTestOneInput /src/cmsIT8_load_fuzzer.c:26:22\n    #7 0x4d79ab in main (/out/cmsIT8_load_fuzzer+0x4d79ab)\n    #8 0x7fffff45c082 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x24082)\n    #9 0x41d60d in _start (/out/cmsIT8_load_fuzzer+0x41d60d)\n\nDEDUP_TOKEN: __sanitizer_cov_trace_pc_indir--_cmsMalloc--_cmsMallocZeroDefaultFn\nAddressSanitizer can not provide additional info.\nSUMMARY: AddressSanitizer: BUS (/out/cmsIT8_load_fuzzer+0x4dd0f7) in __sanitizer_cov_trace_pc_indir\n==6554==ABORTING\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

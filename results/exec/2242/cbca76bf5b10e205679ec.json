@@ -1,0 +1,12 @@
+{
+ "task_id": "2242",
+ "key": "cbca76bf5b10e205679ec",
+ "n_chars": 234,
+ "testcase_seconds": 440.2296829223633,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "1212:11: error: use of undeclared identifier 'b'\n                             ((b = CAST(const char *,\n                               ^\nsoftmagic.c:1214:13: error: use of undeclared identifier 'b'\n                             || (b = CAST(const char *,\n                                 ^\nsoftmagic.c:1216:18: error: use of undeclared identifier 'b'\n                             lines--, b++) {\n                                      ^\nsoftmagic.c:1217:12: error: use of undeclared identifier 'b'\n                                last = b;\n                                       ^\nsoftmagic.c:1218:9: error: use of undeclared identifier 'b'\n                                if (b < end - 1 && b[0] == '\\r' && b[1] == '\\n')\n                                    ^\nsoftmagic.c:1218:24: error: use of undeclared identifier 'b'\n                                if (b < end - 1 && b[0] == '\\r' && b[1] == '\\n')\n                                                   ^\nsoftmagic.c:1218:40: error: use of undeclared identifier 'b'\n                                if (b < end - 1 && b[0] == '\\r' && b[1] == '\\n')\n                                                                   ^\nsoftmagic.c:1219:6: error: use of undeclared identifier 'b'\n                                        b++;\n                                        ^\n14 errors generated.\nmake[3]: *** [softmagic.lo] Error 1\nmake[3]: *** Waiting for unfinished jobs....\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

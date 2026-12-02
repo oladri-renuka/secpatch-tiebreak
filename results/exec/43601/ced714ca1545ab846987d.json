@@ -1,0 +1,12 @@
+{
+ "task_id": "43601",
+ "key": "ced714ca1545ab846987d",
+ "n_chars": 217,
+ "testcase_seconds": 129.76253199577332,
+ "testcase_returncode": 1,
+ "testcase": "crash",
+ "stderr_tail": "CMatrixRGB2XYZ /src/lcms/src/cmsio1.c:139:30\n    #2 0x50a1f6 in BuildRGBOutputMatrixShaper /src/lcms/src/cmsio1.c:463:10\n    #3 0x50a1f6 in _cmsReadOutputLUT /src/lcms/src/cmsio1.c:659:12\n    #4 0x4f1cf7 in DefaultICCintents /src/lcms/src/cmscnvrt.c:605:23\n    #5 0x4f2394 in _cmsLinkProfiles /src/lcms/src/cmscnvrt.c:1137:12\n    #6 0x4ce49e in cmsCreateExtendedTransform /src/lcms/src/cmsxform.c:1094:11\n    #7 0x4cf56e in cmsCreateMultiprofileTransformTHR /src/lcms/src/cmsxform.c:1210:12\n    #8 0x4cf741 in cmsCreateTransformTHR /src/lcms/src/cmsxform.c:1251:12\n    #9 0x4cf741 in cmsCreateTransform /src/lcms/src/cmsxform.c:1261:12\n    #10 0x4b3605 in LLVMFuzzerTestOneInput /src/cms_overwrite_transform_fuzzer.c:30:15\n    #11 0x43d7a3 in fuzzer::Fuzzer::ExecuteCallback(unsigned char const*, unsigned long) cxa_noexception.cpp\n    #12 0x4293f2 in fuzzer::RunOneTest(fuzzer::Fuzzer*, char const*, unsigned long) /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerDriver.cpp:324:6\n    #13 0x42ec3c in fuzzer::FuzzerDriver(int*, char***, int (*)(unsigned char const*, unsigned long)) cxa_noexception.cpp\n    #14 0x457a02 in main /src/llvm-project/compiler-rt/lib/fuzzer/FuzzerMain.cpp:20:10\n    #15 0x7fffff45c082 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x24082)\n    #16 0x407b6d in _start (/out/cms_overwrite_transform_fuzzer+0x407b6d)\n\nDEDUP_TOKEN: cmsReadTag--ReadICCMatrixRGB2XYZ--BuildRGBOutputMatrixShaper\nSUMMARY: UndefinedBehaviorSanitizer: undefined-behavior cmsio0.c:1605:9 in \n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

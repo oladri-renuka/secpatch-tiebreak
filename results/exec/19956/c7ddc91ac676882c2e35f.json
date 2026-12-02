@@ -1,0 +1,12 @@
+{
+ "task_id": "19956",
+ "key": "c7ddc91ac676882c2e35f",
+ "n_chars": 1047,
+ "testcase_seconds": 716.894593000412,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "= c->allocate_size<VarRegion> (offset, VarRegion::static_size + region.axisValues.length * sizeof (VarAxisValue));\n                                                                                                                               ^\n./hb-ot-layout-common.hh:1917:21: error: use of undeclared identifier 'regionDest'\n      if (unlikely (regionDest == nullptr)) return_trace (false);\n                    ^\n./hb-ot-layout-common.hh:1919:7: error: use of undeclared identifier 'regionDest'\n      regionDest->axisCount = region.axisValues.length;\n      ^\n./hb-ot-layout-common.hh:1922:14: error: use of undeclared identifier 'regionDest'\n        new (regionDest->axisValues + i) VarAxisValue (region.axisValues[i]);\n             ^\n./hb-ot-layout-common.hh:1925:17: error: use of undeclared identifier 'VarRegion'\n      offset += VarRegion::static_size + region.axisValues.length * sizeof (VarAxisValue);\n                ^\n./hb-ot-layout-common.hh:1925:77: error: use of undeclared identifier 'VarAxisValue'\n      offset += VarRegion::static_size + region.axisValues.length * sizeof (VarAxisValue);\n                                                                            ^\n16 errors generated.\nmake[4]: *** [libharfbuzz_la-hb-common.lo] Error 1\nmake[4]: *** Waiting for unfinished jobs....\n16 errors generated.\nmake[4]: *** [libharfbuzz_la-hb-aat-layout.lo] Error 1\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

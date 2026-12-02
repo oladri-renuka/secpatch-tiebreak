@@ -1,0 +1,12 @@
+{
+ "task_id": "59650",
+ "key": "cdec8dd8e9ee0603b9152",
+ "n_chars": 374,
+ "testcase_seconds": 763.9479768276215,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "rated.\nmake[2]: *** [Packet++/CMakeFiles/Packet++.dir/build.make:538: Packet++/CMakeFiles/Packet++.dir/src/PPPoELayer.cpp.o] Error 1\nIn file included from /src/PcapPlusPlus/Packet++/src/TcpLayer.cpp:4:\nIn file included from /src/PcapPlusPlus/Packet++/header/TcpLayer.h:5:\n/src/PcapPlusPlus/Packet++/header/TLVData.h:301:19: error: cannot initialize a parameter of type 'uint8_t *' (aka 'unsigned char *') with an lvalue of type 'const uint8_t *' (aka 'const unsigned char *')\n    resRec.assign(nextRecordPtr);\n                  ^~~~~~~~~~~~~\n/src/PcapPlusPlus/Packet++/src/TcpLayer.cpp:103:37: note: in instantiation of member function 'pcpp::TLVRecordReader<pcpp::TcpOption>::getNextTLVRecord' requested here\n        TcpOption nextOpt = m_OptionReader.getNextTLVRecord(tcpOption, getOptionsBasePtr(), getHeaderLen() - sizeof(tcphdr));\n                                           ^\n/src/PcapPlusPlus/Packet++/header/TLVData.h:71:24: note: passing argument to parameter 'recordRawData' here\n                void assign(uint8_t* recordRawData)\n                                     ^\n/src/PcapPlusPlus/Packet++/header/TLVData.h:302:17: error: no member named 'isValid' in 'pcpp::TcpOption'\n    if (!resRec.isValid())\n         ~~~~~~ ^\n2 errors generated.\nmake[2]: *** [Packet++/CMakeFiles/Packet++.dir/build.make:734: Packet++/CMakeFiles/Packet++.dir/src/TcpLayer.cpp.o] Error 1\nmake[1]: *** [CMakeFiles/Makefile2:1125: Packet++/CMakeFiles/Packet++.dir/all] Error 2\nmake: *** [Makefile:166: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

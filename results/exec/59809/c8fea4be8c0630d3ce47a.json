@@ -1,0 +1,12 @@
+{
+ "task_id": "59809",
+ "key": "c8fea4be8c0630d3ce47a",
+ "n_chars": 236,
+ "testcase_seconds": 855.5675101280212,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "y constructor) not viable: requires 1 argument, but 0 were provided\nclass NdpOption : public TLVRecord<uint8_t, uint8_t>\n      ^\nIn file included from /src/PcapPlusPlus/Packet++/src/NdpLayer.cpp:3:\nIn file included from /src/PcapPlusPlus/Packet++/header/NdpLayer.h:8:\n/src/PcapPlusPlus/Packet++/header/TLVData.h:260:15: error: no matching constructor for initialization of 'pcpp::NdpOption'\nTLVRecordType firstRecord;\n              ^\n/src/PcapPlusPlus/Packet++/header/NdpLayer.h:46:11: note: candidate constructor not viable: requires single argument 'optionRawData', but no arguments were provided\n        explicit NdpOption(uint8_t *optionRawData) : TLVRecord(optionRawData) {}\n                 ^\n/src/PcapPlusPlus/Packet++/header/NdpLayer.h:39:7: note: candidate constructor (the implicit copy constructor) not viable: requires 1 argument, but 0 were provided\nclass NdpOption : public TLVRecord<uint8_t, uint8_t>\n      ^\nIn file included from /src/PcapPlusPlus/Packet++/src/NdpLayer.cpp:3:\nIn file included from /src/PcapPlusPlus/Packet++/header/NdpLayer.h:8:\n/src/PcapPlusPlus/Packet++/header/TLVData.h:261:13: error: no member named 'parse' in 'pcpp::NdpOption'\nfirstRecord.parse(tlvDataBasePtr, tlvDataLength);\n~~~~~~~~~~~ ^\n3 errors generated.\nmake[2]: *** [Packet++/CMakeFiles/Packet++.dir/build.make:426: Packet++/CMakeFiles/Packet++.dir/src/NdpLayer.cpp.o] Error 1\nmake[1]: *** [CMakeFiles/Makefile2:1125: Packet++/CMakeFiles/Packet++.dir/all] Error 2\nmake: *** [Makefile:166: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

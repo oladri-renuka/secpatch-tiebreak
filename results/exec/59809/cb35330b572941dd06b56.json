@@ -1,0 +1,12 @@
+{
+ "task_id": "59809",
+ "key": "cb35330b572941dd06b56",
+ "n_chars": 387,
+ "testcase_seconds": 623.4719958305359,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "^\n/src/PcapPlusPlus/Packet++/header/DhcpV6Layer.h:202:12: note: candidate constructor not viable: requires single argument 'optionRawData', but no arguments were provided\n                explicit DhcpV6Option(uint8_t* optionRawData) : TLVRecord(optionRawData) { }\n                         ^\n/src/PcapPlusPlus/Packet++/header/DhcpV6Layer.h:195:8: note: candidate constructor (the implicit copy constructor) not viable: requires 1 argument, but 0 were provided\n        class DhcpV6Option : public TLVRecord<uint16_t, uint16_t>\n              ^\nIn file included from /src/PcapPlusPlus/Packet++/src/DhcpV6Layer.cpp:3:\nIn file included from /src/PcapPlusPlus/Packet++/header/DhcpV6Layer.h:5:\n/src/PcapPlusPlus/Packet++/header/TLVData.h:266:26: error: too many arguments to function call, expected single argument 'recordRawData', have 3 arguments\nfirstRecord.assign(type, currentPtr, length);\n~~~~~~~~~~~~~~~~~~       ^~~~~~~~~~~~~~~~~~\n/src/PcapPlusPlus/Packet++/header/TLVData.h:71:8: note: 'assign' declared here\n                void assign(uint8_t* recordRawData)\n                     ^\n4 errors generated.\nmake[2]: *** [Packet++/CMakeFiles/Packet++.dir/build.make:132: Packet++/CMakeFiles/Packet++.dir/src/DhcpV6Layer.cpp.o] Error 1\n1 error generated.\nmake[2]: *** [Packet++/CMakeFiles/Packet++.dir/build.make:622: Packet++/CMakeFiles/Packet++.dir/src/SllLayer.cpp.o] Error 1\nmake[1]: *** [CMakeFiles/Makefile2:1125: Packet++/CMakeFiles/Packet++.dir/all] Error 2\nmake: *** [Makefile:166: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

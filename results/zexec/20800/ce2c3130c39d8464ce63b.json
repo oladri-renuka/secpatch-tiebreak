@@ -1,0 +1,12 @@
+{
+ "task_id": "20800",
+ "key": "ce2c3130c39d8464ce63b",
+ "n_chars": 625,
+ "testcase_seconds": 123.40947914123535,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "iew_header;\n      ^~~~~~~~~~~~\n      PCV_HEADER\n./include/yara/pe.h:491:15: note: 'PCV_HEADER' declared here\n} CV_HEADER, *PCV_HEADER;\n              ^\nmodules/pe/pe.c:342:35: error: use of undeclared identifier 'PRSDS_HEADER'\n      PRSDS_HEADER rsds_header = (PRSDS_HEADER) codeview_header;\n                                  ^\nmodules/pe/pe.c:343:39: error: no member named 'PdbFileName' in 'struct _CV_HEADER'\n      pdb_path = (char*) rsds_header->PdbFileName;\n                         ~~~~~~~~~~~  ^\nmodules/pe/pe.c:346:38: error: no member named 'Signature' in 'struct _CV_HEADER'\n    else if (memcmp(codeview_header->Signature, \"NB10\", 4) == 0)\n                    ~~~~~~~~~~~~~~~  ^\nmodules/pe/pe.c:348:7: error: unknown type name 'PNB10_HEADER'; did you mean 'PCV_HEADER'?\n      PNB10_HEADER nb10_header = (PNB10_HEADER) codeview_header;\n      ^~~~~~~~~~~~\n      PCV_HEADER\n./include/yara/pe.h:491:15: note: 'PCV_HEADER' declared here\n} CV_HEADER, *PCV_HEADER;\n              ^\nmodules/pe/pe.c:348:35: error: use of undeclared identifier 'PNB10_HEADER'\n      PNB10_HEADER nb10_header = (PNB10_HEADER) codeview_header;\n                                  ^\nmodules/pe/pe.c:349:39: error: no member named 'PdbFileName' in 'struct _CV_HEADER'\n      pdb_path = (char*) nb10_header->PdbFileName;\n                         ~~~~~~~~~~~  ^\n8 errors generated.\nmake[2]: *** [modules/pe/pe.lo] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [all] Error 2\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

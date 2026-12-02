@@ -1,0 +1,12 @@
+{
+ "task_id": "43601",
+ "key": "c5bb6667be0e95e80deb4",
+ "n_chars": 152,
+ "testcase_seconds": 289.23190903663635,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": " undo this operation with:\n\n  git switch -\n\nTurn off this advice by setting config variable advice.detachedHead to false\n\nHEAD is now at 1c3ccf4 Fix for a fix\n+ ./configure\n./configure: line 12185: LIB_PLUGINS: command not found\n++ nproc\n+ make -j8 all\ncmsio0.c:1523:36: error: use of undeclared identifier 'cmsERROR_TAG_NOT_FOUND'\n    cmsSignalError(Icc->ContextID, cmsERROR_TAG_NOT_FOUND, \"Tag not found.\");\n                                   ^\n1 error generated.\nmake[1]: *** [Makefile:522: cmsio0.lo] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [Makefile:479: all-recursive] Error 1\n+ ./configure\n./configure: line 12185: LIB_PLUGINS: command not found\n++ nproc\n+ make -j8 all\ncmsio0.c:1523:36: error: use of undeclared identifier 'cmsERROR_TAG_NOT_FOUND'\n    cmsSignalError(Icc->ContextID, cmsERROR_TAG_NOT_FOUND, \"Tag not found.\");\n                                   ^\n1 error generated.\nmake[1]: *** [Makefile:522: cmsio0.lo] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [Makefile:479: all-recursive] Error 1\n+ ./configure\n./configure: line 12185: LIB_PLUGINS: command not found\n++ nproc\n+ make -j8 all\ncmsio0.c:1523:36: error: use of undeclared identifier 'cmsERROR_TAG_NOT_FOUND'\n    cmsSignalError(Icc->ContextID, cmsERROR_TAG_NOT_FOUND, \"Tag not found.\");\n                                   ^\n1 error generated.\nmake[1]: *** [Makefile:522: cmsio0.lo] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [Makefile:479: all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

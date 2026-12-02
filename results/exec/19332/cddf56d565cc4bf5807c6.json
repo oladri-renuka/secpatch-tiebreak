@@ -1,0 +1,12 @@
+{
+ "task_id": "19332",
+ "key": "cddf56d565cc4bf5807c6",
+ "n_chars": 1560,
+ "testcase_seconds": 465.67929792404175,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "bs....\nmake: *** [all-recursive] Error 1\n+ tar -xvzf libpcap-1.9.1.tar.gz\n+ cd libpcap-1.9.1\n+ ./configure --disable-shared\n++ nproc\n+ make -j8\n+ make install\n+ cd ..\n+ cd ndpi\n+ sh autogen.sh\nautoreconf: Entering directory `.'\nautoreconf: configure.ac: not using Gettext\nautoreconf: running: aclocal --force -I m4\nautoreconf: configure.ac: tracing\nautoreconf: running: libtoolize --copy --force\nautoreconf: running: /usr/bin/autoconf --force\nautoreconf: running: /usr/bin/autoheader --force\nautoreconf: running: automake --add-missing --copy --force-missing\nconfigure.ac:7: installing './compile'\nconfigure.ac:5: installing './missing'\nfuzz/Makefile.am: installing './depcomp'\nautoreconf: Leaving directory `.'\nconfigure: WARNING: you should use --build, --host, --target\n+ ./configure --enable-fuzztargets\n+ make\nprotocols/stun.c:318:11: error: redefinition of 'offset' with a different type: 'u_int16_t' (aka 'unsigned short') vs 'u_int' (aka 'unsigned int')\nu_int16_t offset = 20; // Start after the STUN header\n          ^\nprotocols/stun.c:306:13: note: previous definition is here\n      u_int offset = 20;\n            ^\nprotocols/stun.c:332:11: warning: implicit declaration of function 'strnstr' is invalid in C99 [-Wimplicit-function-declaration]\n      if (strnstr((const char*)&payload[offset + 4], \"whatsapp\", attr_length)) {\n          ^\n1 warning and 1 error generated.\nmake[1]: *** [protocols/stun.o] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

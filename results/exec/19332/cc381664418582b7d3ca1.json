@@ -1,0 +1,12 @@
+{
+ "task_id": "19332",
+ "key": "cc381664418582b7d3ca1",
+ "n_chars": 1553,
+ "testcase_seconds": 472.11402702331543,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "omake --add-missing --copy --force-missing\nconfigure.ac:7: installing './compile'\nconfigure.ac:5: installing './missing'\nfuzz/Makefile.am: installing './depcomp'\nautoreconf: Leaving directory `.'\nconfigure: WARNING: you should use --build, --host, --target\n+ ./configure --enable-fuzztargets\n+ make\nprotocols/stun.c:326:26: error: use of undeclared identifier 'STUN_ATTR_USERNAME'\n        if (attr_type == STUN_ATTR_USERNAME) {\n                         ^\nprotocols/stun.c:329:33: error: use of undeclared identifier 'STUN_ATTR_MAPPED_ADDRESS'\n        } else if (attr_type == STUN_ATTR_MAPPED_ADDRESS) {\n                                ^\nprotocols/stun.c:331:33: error: use of undeclared identifier 'STUN_ATTR_SOFTWARE'\n        } else if (attr_type == STUN_ATTR_SOFTWARE) {\n                                ^\nprotocols/stun.c:334:33: error: use of undeclared identifier 'STUN_ATTR_FINGERPRINT'\n        } else if (attr_type == STUN_ATTR_FINGERPRINT) {\n                                ^\nprotocols/stun.c:336:33: error: use of undeclared identifier 'STUN_ATTR_MESSAGE_INTEGRITY'\n        } else if (attr_type == STUN_ATTR_MESSAGE_INTEGRITY) {\n                                ^\nprotocols/stun.c:338:33: error: use of undeclared identifier 'STUN_ATTR_UNKNOWN_ATTRIBUTES'\n        } else if (attr_type == STUN_ATTR_UNKNOWN_ATTRIBUTES) {\n                                ^\n6 errors generated.\nmake[1]: *** [protocols/stun.o] Error 1\nmake[1]: *** Waiting for unfinished jobs....\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

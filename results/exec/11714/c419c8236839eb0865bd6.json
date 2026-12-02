@@ -1,0 +1,12 @@
+{
+ "task_id": "11714",
+ "key": "c419c8236839eb0865bd6",
+ "n_chars": 247,
+ "testcase_seconds": 403.3142890930176,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "subset/data/Makefile.am:4: ... 'EXTRA_DIST' previously defined here\nautoreconf: Leaving directory `.'\n+ ./configure --enable-static --disable-shared\n+ make clean\n++ nproc\n+ make -j8 CPPFLAGS=-DHB_NO_VISIBILITY V=1 all\nar: `u' modifier ignored since `D' is the default (see `U')\nIn file included from hb-ot-cff2-table.cc:28:\n./hb-cff2-interp-cs.hh:236:15: error: no member named 'blendValues' in 'ExtentsParam'\n        param.blendValues[i] = interp_env.argStack.pop_int ();\n        ~~~~~ ^\n./hb-cff2-interp-cs.hh:214:9: note: in instantiation of member function 'CFF::CFF2CSOpSet<CFF2CSOpSet_Extents, ExtentsParam, CFF2PathProcs_Extents>::process_blend' requested here\n        OPSET::process_blend (env, param);\n               ^\n./hb-cff-interp-cs-common.hh:888:14: note: in instantiation of member function 'CFF::CFF2CSOpSet<CFF2CSOpSet_Extents, ExtentsParam, CFF2PathProcs_Extents>::process_op' requested here\n      OPSET::process_op (SUPER::env.fetch_op (), SUPER::env, param);\n             ^\nhb-ot-cff2-table.cc:112:25: note: in instantiation of member function 'CFF::CSInterpreter<CFF::CFF2CSInterpEnv, CFF2CSOpSet_Extents, ExtentsParam>::interpret' requested here\n  if (unlikely (!interp.interpret (param))) return false;\n                        ^\n1 error generated.\nmake[4]: *** [libharfbuzz_la-hb-ot-cff2-table.lo] Error 1\nmake[4]: *** Waiting for unfinished jobs....\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

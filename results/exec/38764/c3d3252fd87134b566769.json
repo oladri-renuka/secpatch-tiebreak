@@ -1,0 +1,12 @@
+{
+ "task_id": "38764",
+ "key": "c3d3252fd87134b566769",
+ "n_chars": 5199,
+ "testcase_seconds": 701.7489767074585,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "                                           ^ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/src/libarchive/libarchive/archive_read_support_format_iso9660.c:1179:22: warning: implicit declaration of function 'isodir_time' is invalid in C99 [-Wimplicit-function-declaration]\n                                                        file->ctime = isodir_time(dp + 4);\n                                                                      ^\n/src/libarchive/libarchive/archive_read_support_format_iso9660.c:1153:10: error: duplicate case value '78'\n                                case 'N':\n                                     ^\n/src/libarchive/libarchive/archive_read_support_format_iso9660.c:1118:10: note: previous case defined here\n                                case 'N':\n                                     ^\nmake[1]: *** [CMakeFiles/Makefile2:1012: libarchive/CMakeFiles/archive.dir/all] Error 2\nmake[1]: *** Waiting for unfinished jobs....\n11 warnings and 6 errors generated.\nmake[2]: *** [libarchive/CMakeFiles/archive_static.dir/build.make:888: libarchive/CMakeFiles/archive_static.dir/archive_read_support_format_iso9660.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [CMakeFiles/Makefile2:1038: libarchive/CMakeFiles/archive_static.dir/all] Error 2\nmake: *** [Makefile:146: all] Error 2\n+ DEPS=/deps\n+ mkdir /deps\nmkdir: cannot create directory '/deps': File exists\n+ DEPS=/deps\n+ mkdir /deps\nmkdir: cannot create directory '/deps': File exists\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

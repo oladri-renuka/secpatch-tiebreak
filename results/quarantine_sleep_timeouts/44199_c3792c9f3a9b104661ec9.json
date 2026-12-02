@@ -1,0 +1,12 @@
+{
+ "task_id": "44199",
+ "key": "c3792c9f3a9b104661ec9",
+ "n_chars": 102,
+ "testcase_seconds": 7605.747817993164,
+ "testcase_returncode": -1,
+ "testcase": "error: no matching regex case (-1)",
+ "stderr_tail": "Timeout\nWARNING: The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested\nNote: switching to '924ba961d68f6833f617fd3ad03c40f63f287142'.\n\nYou are in 'detached HEAD' state. You can look around, make experimental\nchanges and commit them, and you can discard any commits you make in this\nstate without impacting any branches by switching back to a branch.\n\nIf you want to create a new branch to retain commits you create, you may\ndo so (now or later) by using -c with the switch command. Example:\n\n  git switch -c <new-branch-name>\n\nOr undo this operation with:\n\n  git switch -\n\nTurn off this advice by setting config variable advice.detachedHead to false\n\nHEAD is now at 924ba96 jplist: Fix OOB read by making sure the JSMN token index is in valid range\n+ ./autogen.sh --without-cython --enable-debug\nconfigure.ac:28: installing './compile'\nconfigure.ac:41: installing './config.guess'\nconfigure.ac:41: installing './config.sub'\nconfigure.ac:6: installing './install-sh'\nconfigure.ac:6: installing './missing'\ncython/Makefile.am: installing './depcomp'\nparallel-tests: installing './test-driver'\n++ nproc\n+ make -j8 clean\n++ nproc\n+ make -j8 all\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

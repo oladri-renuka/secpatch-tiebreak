@@ -1,0 +1,12 @@
+{
+ "task_id": "19466",
+ "key": "c60d2edb7feb284f204f7",
+ "n_chars": 668,
+ "testcase_seconds": 536.4975008964539,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "oreconf: running: /usr/bin/autoconf --force\nautoreconf: running: /usr/bin/autoheader --force\nautoreconf: running: automake --add-missing --copy --force-missing\nconfigure.ac:7: installing './compile'\nconfigure.ac:5: installing './missing'\nfuzz/Makefile.am: installing './depcomp'\nautoreconf: Leaving directory `.'\nconfigure: WARNING: you should use --build, --host, --target\n+ ./configure --enable-fuzztargets\n+ make\nprotocols/tls.c:404:9: warning: implicit declaration of function 'extractServerName' is invalid in C99 [-Wimplicit-function-declaration]\n            if(extractServerName(packet, buffer, buffer_len) && isValidServerName(buffer)) {\n               ^\nprotocols/tls.c:404:58: warning: implicit declaration of function 'isValidServerName' is invalid in C99 [-Wimplicit-function-declaration]\n            if(extractServerName(packet, buffer, buffer_len) && isValidServerName(buffer)) {\n                                                                ^\nprotocols/tls.c:272:8: warning: unused variable 'certificate_count' [-Wunused-variable]\n        u_int certificate_count = 0;\n              ^\n3 warnings generated.\n../src/lib/libndpi.a(tls.o): In function `getTLScertificate':\n/src/ndpi/src/lib/protocols/tls.c:404: undefined reference to `extractServerName'\n/src/ndpi/src/lib/protocols/tls.c:404: undefined reference to `isValidServerName'\nclang-10: error: linker command failed with exit code 1 (use -v to see invocation)\nmake[1]: *** [ndpiReader] Error 1\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

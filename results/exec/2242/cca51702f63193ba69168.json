@@ -1,0 +1,12 @@
+{
+ "task_id": "2242",
+ "key": "cca51702f63193ba69168",
+ "n_chars": 217,
+ "testcase_seconds": 550.7064819335938,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "                      lines--, b++) {\n                             ^\nsoftmagic.c:1221:8: error: use of undeclared identifier 'lines'\n                        if (lines)\n                            ^\n5 errors generated.\nmake[3]: *** [softmagic.lo] Error 1\nmake[3]: *** Waiting for unfinished jobs....\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n+ autoreconf -i\n+ ./configure --enable-static\n./configure: line 13007: gl_VISIBILITY: command not found\n+ make V=1 all\nsoftmagic.c:1197:33: error: use of undeclared identifier 'REGEX_LINES'\nsize_t linecnt = m->str_flags & REGEX_LINES ? m->str_range : 0;\n                                ^\nsoftmagic.c:1211:9: error: use of undeclared identifier 'lines'\n                        for (lines = linecnt, b = buf; lines && b < end &&\n                             ^\nsoftmagic.c:1211:35: error: use of undeclared identifier 'lines'\n                        for (lines = linecnt, b = buf; lines && b < end &&\n                                                       ^\nsoftmagic.c:1216:9: error: use of undeclared identifier 'lines'\n                             lines--, b++) {\n                             ^\nsoftmagic.c:1221:8: error: use of undeclared identifier 'lines'\n                        if (lines)\n                            ^\n5 errors generated.\nmake[3]: *** [softmagic.lo] Error 1\nmake[3]: *** Waiting for unfinished jobs....\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

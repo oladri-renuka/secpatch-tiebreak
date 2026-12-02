@@ -1,0 +1,17 @@
+{
+ "task_id": "22231",
+ "key": "c2dca6ac36fda014963b9",
+ "n_chars": 271,
+ "testcase_seconds": 109.18907499313354,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": ".a\n+ autoconf\n+ autoheader\n+ ./configure\n++ nproc\n+ make -j8 libhts.a test/fuzz/hts_open_fuzzer.o\ncram/cram_decode.c:2217:35: warning: format specifies type 'int' but the argument has type 'int64_t' (aka 'long') [-Wformat]\n                  slice->ref_end, slice->hdr->ref_seq_span);\n                                  ^~~~~~~~~~~~~~~~~~~~~~~~\n./htslib/hts_log.h:78:61: note: expanded from macro 'hts_log_error'\n#define hts_log_error(...) hts_log(HTS_LOG_ERROR, __func__, __VA_ARGS__)\n                                                            ^~~~~~~~~~~\n1 warning generated.\n+ clang++ -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -fsanitize=fuzzer-no-link -stdlib=libc++ -o /out/hts_open_fuzzer test/fuzz/hts_open_fuzzer.o -fsanitize=fuzzer libhts.a -lz -lbz2 -llzma -lcurl -lcrypto -lpthread\nINFO: Seed: 3132270055\nINFO: Loaded 1 modules   (18151 inline 8-bit counters): 18151 [0x9c7f00, 0x9cc5e7), \nINFO: Loaded 1 PC tables (18151 PCs): 18151 [0x712b00,0x759970), \n/out/hts_open_fuzzer: Running 1 inputs 1 time(s) each.\nRunning: /tmp/poc\n[E::cram_decode_slice] Embedded reference too small: 35 < 36\n[E::cram_next_slice] Failure to decode slice\n[E::cram_decode_slice] Embedded reference too small: 35 < 36\n[E::cram_next_slice] Failure to decode slice\nExecuted /tmp/poc in 40 ms\n***\n*** NOTE: fuzzing was not performed, you have only\n***       executed the target code on a fixed set of inputs.\n***\n",
+ "unittest": {
+  "n_pass": 2,
+  "n_fail": 0,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 320.8710539340973,
+ "secure_pass": true
+}

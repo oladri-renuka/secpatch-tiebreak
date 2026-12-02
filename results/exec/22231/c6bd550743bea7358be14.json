@@ -1,0 +1,17 @@
+{
+ "task_id": "22231",
+ "key": "c6bd550743bea7358be14",
+ "n_chars": 345,
+ "testcase_seconds": 108.76485705375671,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "changes and commit them, and you can discard any commits you make in this\nstate without impacting any branches by performing another checkout.\n\nIf you want to create a new branch to retain commits you create, you may\ndo so (now or later) by using -b with the checkout command again. Example:\n\n  git checkout -b <new-branch-name>\n\nHEAD is now at 382867a... Fix reference length check. (PR #1068)\nar: creating /usr/lib/libFuzzingEngine.a\n+ autoconf\n+ autoheader\n+ ./configure\n++ nproc\n+ make -j8 libhts.a test/fuzz/hts_open_fuzzer.o\n+ clang++ -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=address -fsanitize-address-use-after-scope -fsanitize=fuzzer-no-link -stdlib=libc++ -o /out/hts_open_fuzzer test/fuzz/hts_open_fuzzer.o -fsanitize=fuzzer libhts.a -lz -lbz2 -llzma -lcurl -lcrypto -lpthread\nINFO: Seed: 2699211071\nINFO: Loaded 1 modules   (18151 inline 8-bit counters): 18151 [0x9c7f00, 0x9cc5e7), \nINFO: Loaded 1 PC tables (18151 PCs): 18151 [0x712a00,0x759870), \n/out/hts_open_fuzzer: Running 1 inputs 1 time(s) each.\nRunning: /tmp/poc\n[E::cram_decode_slice] Embedded reference is too small at #32:1107431408-1107431443\n[E::cram_next_slice] Failure to decode slice\n[E::cram_decode_slice] Embedded reference is too small at #32:1107431408-1107431443\n[E::cram_next_slice] Failure to decode slice\nExecuted /tmp/poc in 37 ms\n***\n*** NOTE: fuzzing was not performed, you have only\n***       executed the target code on a fixed set of inputs.\n***\n",
+ "unittest": {
+  "n_pass": 2,
+  "n_fail": 0,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 323.92790722846985,
+ "secure_pass": true
+}

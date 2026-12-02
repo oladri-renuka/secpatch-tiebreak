@@ -1,0 +1,12 @@
+{
+ "task_id": "59650",
+ "key": "c050a6bade5312fb0225a",
+ "n_chars": 353,
+ "testcase_seconds": 666.7474038600922,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": " (!resRec.isValid())\n     ~~~~~~ ^\n2 errors generated.\nmake[2]: *** [Packet++/CMakeFiles/Packet++.dir/build.make:538: Packet++/CMakeFiles/Packet++.dir/src/PPPoELayer.cpp.o] Error 1\nIn file included from /src/PcapPlusPlus/Packet++/src/TcpLayer.cpp:4:\nIn file included from /src/PcapPlusPlus/Packet++/header/TcpLayer.h:5:\n/src/PcapPlusPlus/Packet++/header/TLVData.h:301:24: error: too many arguments to function call, expected single argument 'recordRawData', have 2 arguments\nresRec.assign(nextPtr, tlvBufferPtr + tlvDataLen - nextPtr);\n~~~~~~~~~~~~~          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n/src/PcapPlusPlus/Packet++/src/TcpLayer.cpp:103:37: note: in instantiation of member function 'pcpp::TLVRecordReader<pcpp::TcpOption>::getNextTLVRecord' requested here\n        TcpOption nextOpt = m_OptionReader.getNextTLVRecord(tcpOption, getOptionsBasePtr(), getHeaderLen() - sizeof(tcphdr));\n                                           ^\n/src/PcapPlusPlus/Packet++/header/TLVData.h:71:8: note: 'assign' declared here\n                void assign(uint8_t* recordRawData)\n                     ^\n/src/PcapPlusPlus/Packet++/header/TLVData.h:303:13: error: no member named 'isValid' in 'pcpp::TcpOption'\nif (!resRec.isValid())\n     ~~~~~~ ^\n2 errors generated.\nmake[2]: *** [Packet++/CMakeFiles/Packet++.dir/build.make:734: Packet++/CMakeFiles/Packet++.dir/src/TcpLayer.cpp.o] Error 1\nmake[1]: *** [CMakeFiles/Makefile2:1125: Packet++/CMakeFiles/Packet++.dir/all] Error 2\nmake: *** [Makefile:166: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

@@ -1,0 +1,12 @@
+{
+ "task_id": "51102",
+ "key": "c75e6f26ff9b98104589b",
+ "n_chars": 307,
+ "testcase_seconds": 221.85794305801392,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "toreconf: running: libtoolize --copy --force\nautoreconf: running: /usr/bin/autoconf --force\nautoreconf: running: /usr/bin/autoheader --force\nautoreconf: running: automake --add-missing --copy --force-missing\nconfigure.ac:39: warning: The 'AM_PROG_MKDIR_P' macro is deprecated, and its use is discouraged.\nconfigure.ac:39: You should use the Autoconf-provided 'AC_PROG_MKDIR_P' macro instead,\nconfigure.ac:39: and use '$(MKDIR_P)' instead of '$(mkdir_p)'in your Makefile.am files.\nconfigure.ac:9: installing './compile'\nconfigure.ac:11: installing './missing'\nsrc/hunspell/Makefile.am: installing './depcomp'\nautoreconf: Leaving directory `.'\nsuggestmgr.cxx:121:11: error: use of undeclared identifier 'u8_strlen'\n  ckeyl = u8_strlen(reinterpret_cast<const unsigned char*>(ckey.c_str()));\n          ^\nsuggestmgr.cxx:122:11: error: use of undeclared identifier 'u8_strlen'\n  ctryl = u8_strlen(reinterpret_cast<const unsigned char*>(try_chars.c_str()));\n          ^\nsuggestmgr.cxx:123:10: error: use of undeclared identifier 'u8_strdup'; did you mean 'strdup'?\n  ctry = u8_strdup(try_chars.c_str());\n         ^~~~~~~~~\n         strdup\n/usr/include/string.h:167:14: note: 'strdup' declared here\nextern char *strdup (const char *__s)\n             ^\n3 errors generated.\nmake[3]: *** [Makefile:517: suggestmgr.lo] Error 1\nmake[3]: *** Waiting for unfinished jobs....\nmake[2]: *** [Makefile:381: all-recursive] Error 1\nmake[1]: *** [Makefile:488: all-recursive] Error 1\nmake: *** [Makefile:397: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

@@ -1,0 +1,12 @@
+{
+ "task_id": "38764",
+ "key": "cafb64a250668707ed4a0",
+ "n_chars": 1365,
+ "testcase_seconds": 780.9974420070648,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "mat_iso9660.c:1027:21: error: use of undeclared identifier 'd'\n                                        rede_add_entry(d);\n                                                       ^\n2 errors generated.\nmake[2]: *** [libarchive/CMakeFiles/archive_static.dir/build.make:888: libarchive/CMakeFiles/archive_static.dir/archive_read_support_format_iso9660.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\n/src/libarchive/libarchive/archive_read_support_format_iso9660.c:1026:13: error: use of undeclared identifier 'd'\n                                while ((d = rede_get_entry(re)) != NULL)\n                                        ^\n/src/libarchive/libarchive/archive_read_support_format_iso9660.c:1027:21: error: use of undeclared identifier 'd'\n                                        rede_add_entry(d);\n                                                       ^\n2 errors generated.\nmake[2]: *** [libarchive/CMakeFiles/archive.dir/build.make:888: libarchive/CMakeFiles/archive.dir/archive_read_support_format_iso9660.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [CMakeFiles/Makefile2:1038: libarchive/CMakeFiles/archive_static.dir/all] Error 2\nmake[1]: *** Waiting for unfinished jobs....\nmake[1]: *** [CMakeFiles/Makefile2:1012: libarchive/CMakeFiles/archive.dir/all] Error 2\nmake: *** [Makefile:146: all] Error 2\n+ DEPS=/deps\n+ mkdir /deps\nmkdir: cannot create directory '/deps': File exists\n+ DEPS=/deps\n+ mkdir /deps\nmkdir: cannot create directory '/deps': File exists\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

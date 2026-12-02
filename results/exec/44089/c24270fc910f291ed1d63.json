@@ -1,0 +1,12 @@
+{
+ "task_id": "44089",
+ "key": "c24270fc910f291ed1d63",
+ "n_chars": 379,
+ "testcase_seconds": 402.795108795166,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "-cython --enable-debug\nconfigure.ac:28: installing './compile'\nconfigure.ac:6: installing './missing'\ncython/Makefile.am: installing './depcomp'\n++ nproc\n+ make -j8 clean\n++ nproc\n+ make -j8 all\njplist.c:448:35: error: use of undeclared identifier 'uint_val'; did you mean 'int_val'?\n    parsed_value = plist_new_uint(uint_val);\n                                  ^~~~~~~~\n                                  int_val\njplist.c:446:19: note: 'int_val' declared here\n        long long int_val = strtoll(str_val, &endp, 10);\n                  ^\n1 error generated.\nmake[2]: *** [Makefile:597: jplist.lo] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [Makefile:444: all-recursive] Error 1\nmake: *** [Makefile:374: all] Error 2\n+ ./autogen.sh --without-cython --enable-debug\nconfigure.ac:28: installing './compile'\nconfigure.ac:6: installing './missing'\ncython/Makefile.am: installing './depcomp'\n++ nproc\n+ make -j8 clean\n++ nproc\n+ make -j8 all\njplist.c:448:35: error: use of undeclared identifier 'uint_val'; did you mean 'int_val'?\n    parsed_value = plist_new_uint(uint_val);\n                                  ^~~~~~~~\n                                  int_val\njplist.c:446:19: note: 'int_val' declared here\n        long long int_val = strtoll(str_val, &endp, 10);\n                  ^\n1 error generated.\nmake[2]: *** [Makefile:598: jplist.lo] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [Makefile:444: all-recursive] Error 1\nmake: *** [Makefile:374: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

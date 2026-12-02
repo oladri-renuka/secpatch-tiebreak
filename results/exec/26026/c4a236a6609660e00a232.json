@@ -1,0 +1,12 @@
+{
+ "task_id": "26026",
+ "key": "c4a236a6609660e00a232",
+ "n_chars": 286,
+ "testcase_seconds": 783.154021024704,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "known-warning-option]\n1 warning generated.\nwarning: unknown warning option '-Wno-format-truncation' [-Wunknown-warning-option]\n1 warning generated.\nwarning: unknown warning option '-Wno-format-truncation' [-Wunknown-warning-option]\n1 warning generated.\nwarning: unknown warning option '-Wno-format-truncation' [-Wunknown-warning-option]\n1 warning generated.\nwarning: unknown warning option '-Wno-format-truncation' [-Wunknown-warning-option]\n1 warning generated.\nwarning: unknown warning option '-Wno-format-truncation' [-Wunknown-warning-option]\n1 warning generated.\nwarning: unknown warning option '-Wno-format-truncation' [-Wunknown-warning-option]\n1 warning generated.\nwarning: unknown warning option '-Wno-format-truncation' [-Wunknown-warning-option]\n1 warning generated.\nwarning: unknown warning option '-Wno-format-truncation' [-Wunknown-warning-option]\n1 warning generated.\nwarning: unknown warning option '-Wno-format-truncation' [-Wunknown-warning-option]\nsrc/wavlike.c:833:18: error: use of undeclared identifier 'psf'\n        if (chunksize > psf->filelength - psf_ftell (audio_file_private))\n                        ^\nsrc/wavlike.c:836:51: error: use of undeclared identifier 'psf'\n    psf_binheader_readf (audio_file_private, \"j\", psf->filelength - psf_ftell (audio_file_private)) ;\n                                                  ^\n1 warning and 2 errors generated.\nmake[2]: *** [src/src_libsndfile_la-wavlike.lo] Error 1\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

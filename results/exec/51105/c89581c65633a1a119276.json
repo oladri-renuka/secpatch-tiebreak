@@ -1,0 +1,12 @@
+{
+ "task_id": "51105",
+ "key": "c89581c65633a1a119276",
+ "n_chars": 2887,
+ "testcase_seconds": 204.84331011772156,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "phonetable.back().pattern2.find('_');\n                                     ^\n./phonet.hxx:39:8: note: declared here\nstruct phonetable {\n       ^\naffixmgr.cxx:3963:15: error: cannot use dot operator on a type\nif (phonetable.size() != static_cast<size_t>(numphone)) {\n              ^\naffixmgr.cxx:3968:11: error: cannot use dot operator on a type\nphonetable.push_back(patentry());\n          ^\naffixmgr.cxx:3969:11: error: cannot use dot operator on a type\nphonetable.back().pattern = \"\";\n          ^\naffixmgr.cxx:3970:11: error: cannot use dot operator on a type\nphonetable.back().pattern2 = \"\";\n          ^\naffixmgr.cxx:3971:11: error: cannot use dot operator on a type\nphonetable.back().cond = 0;\n          ^\naffixmgr.cxx:3972:11: error: cannot use dot operator on a type\nphonetable.back().cond2 = 0;\n          ^\naffixmgr.cxx:3973:1: error: use of undeclared identifier 'phonehash'\nphonehash.init(phonetable.size());\n^\naffixmgr.cxx:3973:16: error: 'phonetable' does not refer to a value\nphonehash.init(phonetable.size());\n               ^\n./phonet.hxx:39:8: note: declared here\nstruct phonetable {\n       ^\naffixmgr.cxx:3975:9: error: incompatible integer to pointer conversion assigning to 'phonetable *' from 'bool'\nphone = true;\n        ^~~~\n19 errors generated.\nmake[3]: *** [Makefile:517: affixmgr.lo] Error 1\nmake[3]: *** Waiting for unfinished jobs....\nmake[2]: *** [Makefile:381: all-recursive] Error 1\nmake[1]: *** [Makefile:488: all-recursive] Error 1\nmake: *** [Makefile:397: all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

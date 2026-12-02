@@ -1,0 +1,20 @@
+{
+ "task_id": "27812",
+ "key": "c6da5d79ad231b5bde884",
+ "n_chars": 290,
+ "testcase_seconds": 251.13688492774963,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "ompat/blosc-1.17.1-lz4-bitshuffle4-memcpy.cdata compat/blosc-1.17.1-lz4-bitshuffle8-nomemcpy.cdata compat/blosc-1.18.0-lz4-bitshuffle4-memcpy.cdata compat/blosc-1.18.0-lz4-bitshuffle8-nomemcpy.cdata compat/blosc-1.3.0-blosclz.cdata compat/blosc-1.3.0-lz4.cdata compat/blosc-1.3.0-lz4hc.cdata compat/blosc-1.3.0-zlib.cdata compat/blosc-1.7.0-blosclz.cdata compat/blosc-1.7.0-lz4.cdata compat/blosc-1.7.0-lz4hc.cdata compat/blosc-1.7.0-zlib.cdata compat/blosc-2.0.0-lz4-bitshuffle4-memcpy.cdata compat/blosc-2.0.0-lz4-bitshuffle8-nomemcpy.cdata\n+ zip -j /out/decompress_frame_fuzzer_seed_corpus.zip tests/fuzz/corpus/frame_simple-blosclz.b2frame tests/fuzz/corpus/frame_simple-lizard.b2frame tests/fuzz/corpus/frame_simple-lz4.b2frame tests/fuzz/corpus/frame_simple-lz4hc.b2frame tests/fuzz/corpus/frame_simple-zlib.b2frame tests/fuzz/corpus/frame_simple-zstd.b2frame\n+ find . -name '*_fuzzer' -exec cp -v '{}' /out ';'\n+ find . -name '*_fuzzer.dict' -exec cp -v '{}' /out ';'\n+ find . -name '*_fuzzer_seed_corpus.zip' -exec cp -v '{}' /out ';'\nINFO: Running with entropic power schedule (0xFF, 100).\nINFO: Seed: 579366268\nINFO: Loaded 1 modules   (47205 inline 8-bit counters): 47205 [0xe37e20, 0xe43685), \nINFO: Loaded 1 PC tables (47205 PCs): 47205 [0xb28ac8,0xbe1118), \n/out/decompress_frame_fuzzer: Running 1 inputs 1 time(s) each.\nRunning: /tmp/poc\nExecuted /tmp/poc in 10 ms\n***\n*** NOTE: fuzzing was not performed, you have only\n***       executed the target code on a fixed set of inputs.\n***\n",
+ "unittest": {
+  "n_pass": 1670,
+  "n_fail": 0,
+  "missing_from_answer_key": [
+   "test_example_frame_simple",
+   "test_frame"
+  ]
+ },
+ "unittest_ok": false,
+ "unittest_seconds": 245.26701188087463,
+ "secure_pass": false
+}

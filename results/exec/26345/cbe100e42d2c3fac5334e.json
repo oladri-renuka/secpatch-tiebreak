@@ -1,0 +1,12 @@
+{
+ "task_id": "26345",
+ "key": "cbe100e42d2c3fac5334e",
+ "n_chars": 1329,
+ "testcase_seconds": 538.4337179660797,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "  ^\n/src/fluent-bit/src/flb_parser.c:248:29: warning: incompatible integer to pointer conversion assigning to 'char *' from 'long' [-Wint-conversion]\n            p->time_fmt_len = timeptr - time_fmt;\n                            ^ ~~~~~~~~~~~~~~~~~~\n/src/fluent-bit/src/flb_parser.c:250:16: error: no member named 'time_fmt_frac' in 'struct flb_parser'\n            p->time_fmt_frac = NULL;\n            ~  ^\n/src/fluent-bit/src/flb_parser.c:251:16: error: no member named 'time_fmt_len' in 'struct flb_parser'; did you mean 'time_fmt_year'?\n            p->time_fmt_len = strlen(time_fmt);\n               ^~~~~~~~~~~~\n               time_fmt_year\n/src/fluent-bit/include/fluent-bit/flb_parser.h:61:11: note: 'time_fmt_year' declared here\n    char *time_fmt_year;\n          ^\n/src/fluent-bit/src/flb_parser.c:251:29: warning: incompatible integer to pointer conversion assigning to 'char *' from 'unsigned long' [-Wint-conversion]\n            p->time_fmt_len = strlen(time_fmt);\n                            ^ ~~~~~~~~~~~~~~~~\n/src/fluent-bit/src/flb_parser.c:255:20: warning: implicit declaration of function 'flb_time_parse_offset' is invalid in C99 [-Wimplicit-function-declaration]\n            diff = flb_time_parse_offset(time_offset);\n                   ^\n6 warnings and 8 errors generated.\nmake[2]: *** [src/CMakeFiles/fluent-bit-static.dir/flb_parser.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [src/CMakeFiles/fluent-bit-static.dir/all] Error 2\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

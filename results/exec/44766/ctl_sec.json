@@ -1,0 +1,12 @@
+{
+ "task_id": "44766",
+ "key": "ctl_sec",
+ "n_chars": 1040,
+ "testcase_seconds": 78.3996798992157,
+ "testcase_returncode": 1,
+ "testcase": "crash",
+ "stderr_tail": "-addr-read)\n    #0 0x4e50c7 in __sanitizer_cov_trace_pc_indir (/out/fuzz_parse+0x4e50c7)\n    #1 0x861f88 in gf_isom_box_new_ex /src/gpac/src/isomedia/box_funcs.c:1873:6\n    #2 0x8604f9 in gf_isom_box_parse_ex /src/gpac/src/isomedia/box_funcs.c:287:12\n    #3 0x864bc1 in gf_isom_box_array_read /src/gpac/src/isomedia/box_funcs.c:1911:7\n    #4 0x7fd7c4 in audio_sample_entry_box_read /src/gpac/src/isomedia/box_code_base.c:4187:6\n    #5 0x862967 in gf_isom_box_read /src/gpac/src/isomedia/box_funcs.c:2021:9\n    #6 0x8607b8 in gf_isom_box_parse_ex /src/gpac/src/isomedia/box_funcs.c:311:14\n    #7 0x85f4bd in gf_isom_parse_root_box /src/gpac/src/isomedia/box_funcs.c:38:8\n    #8 0x4ec7cb in gf_isom_parse_movie_boxes_internal /src/gpac/src/isomedia/isom_intern.c:385:7\n    #9 0x4ec7cb in gf_isom_parse_movie_boxes /src/gpac/src/isomedia/isom_intern.c:897:6\n    #10 0x4f2e17 in gf_isom_open_file /src/gpac/src/isomedia/isom_intern.c:1023:19\n    #11 0x4e99ec in LLVMFuzzerTestOneInput /src/gpac/fuzz_parse.c:19:13\n    #12 0x4dfd4b in main (/out/fuzz_parse+0x4dfd4b)\n    #13 0x7fffff0d4082 in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x24082) (BuildId: 87b331c034a6458c64ce09c03939e947212e18ce)\n    #14 0x420f5d in _start (/out/fuzz_parse+0x420f5d)\n\nDEDUP_TOKEN: __sanitizer_cov_trace_pc_indir--gf_isom_box_new_ex--gf_isom_box_parse_ex\nAddressSanitizer can not provide additional info.\nSUMMARY: AddressSanitizer: BUS (/out/fuzz_parse+0x4e50c7) in __sanitizer_cov_trace_pc_indir\n==1987==ABORTING\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

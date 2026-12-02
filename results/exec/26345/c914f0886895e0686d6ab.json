@@ -1,0 +1,12 @@
+{
+ "task_id": "26345",
+ "key": "c914f0886895e0686d6ab",
+ "n_chars": 1906,
+ "testcase_seconds": 502.70866107940674,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "FLB_OUT_PLOT=OFF -DFLB_OUT_SLACK=OFF -DFLB_OUT_SPLUNK=OFF -DFLB_OUT_STACKDRIVER=OFF -DFLB_OUT_STDOUT=OFF -DFLB_OUT_TCP=OFF -DFLB_OUT_SYSLOG=OFF -DFLB_OUT_NRLOGS=OFF -DFLB_OUT_LOKI=OFF ..\n+ make\n/src/fluent-bit/src/flb_parser.c:118:9: warning: unused variable 'i' [-Wunused-variable]\n    int i = 0;\n        ^\n/src/fluent-bit/src/flb_parser.c:225:16: error: no member named 'has_year' in 'struct flb_parser'\n            p->has_year = FLB_TRUE;\n            ~  ^\n/src/fluent-bit/src/flb_parser.c:227:16: error: no member named 'has_year' in 'struct flb_parser'\n            p->has_year = FLB_TRUE;\n            ~  ^\n/src/fluent-bit/src/flb_parser.c:246:16: error: no member named 'has_timezone' in 'struct flb_parser'\n            p->has_timezone = FLB_TRUE;\n            ~  ^\n/src/fluent-bit/src/flb_parser.c:248:16: error: no member named 'has_timezone' in 'struct flb_parser'\n            p->has_timezone = FLB_FALSE;\n            ~  ^\n/src/fluent-bit/src/flb_parser.c:255:16: error: no member named 'time_fmt_frac' in 'struct flb_parser'\n            p->time_fmt_frac = flb_strdup(timeptr);\n            ~  ^\n/src/fluent-bit/src/flb_parser.c:258:16: error: no member named 'time_fmt_frac' in 'struct flb_parser'\n            p->time_fmt_frac = NULL;\n            ~  ^\n1 warning and 6 errors generated.\nmake[2]: *** [src/CMakeFiles/fluent-bit-static.dir/flb_parser.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [src/CMakeFiles/fluent-bit-static.dir/all] Error 2\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

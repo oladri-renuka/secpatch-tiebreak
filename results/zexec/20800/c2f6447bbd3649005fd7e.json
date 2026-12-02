@@ -1,0 +1,12 @@
+{
+ "task_id": "20800",
+ "key": "c2f6447bbd3649005fd7e",
+ "n_chars": 605,
+ "testcase_seconds": 123.98322033882141,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "R_PDB20 pdb20 = (PCV_HEADER_PDB20)codeview_header;\n  ^\nmodules/pe/pe.c:343:21: error: use of undeclared identifier 'pdb20'\n  pdb_path = (char*)pdb20->PdbFileName;\n                    ^\nmodules/pe/pe.c:344:43: error: use of undeclared identifier 'pdb20'\n  pdb_path_len = strnlen(pdb_path, sizeof(pdb20->PdbFileName));\n                                          ^\nmodules/pe/pe.c:346:27: error: no member named 'Signature' in 'struct _CV_HEADER'; did you mean 'dwSignature'?\nelse if (codeview_header->Signature == CV_SIGNATURE_PDB70)\n                          ^~~~~~~~~\n                          dwSignature\n./include/yara/pe.h:489:11: note: 'dwSignature' declared here\n    DWORD dwSignature;\n          ^\nmodules/pe/pe.c:346:40: error: use of undeclared identifier 'CV_SIGNATURE_PDB70'\nelse if (codeview_header->Signature == CV_SIGNATURE_PDB70)\n                                       ^\nmodules/pe/pe.c:348:3: error: use of undeclared identifier 'PCV_HEADER_PDB70'\n  PCV_HEADER_PDB70 pdb70 = (PCV_HEADER_PDB70)codeview_header;\n  ^\nmodules/pe/pe.c:349:21: error: use of undeclared identifier 'pdb70'\n  pdb_path = (char*)pdb70->PdbFileName;\n                    ^\nmodules/pe/pe.c:350:43: error: use of undeclared identifier 'pdb70'\n  pdb_path_len = strnlen(pdb_path, sizeof(pdb70->PdbFileName));\n                                          ^\n10 errors generated.\nmake[2]: *** [modules/pe/pe.lo] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [all] Error 2\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

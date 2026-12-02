@@ -1,0 +1,12 @@
+{
+ "task_id": "20800",
+ "key": "c6be00819657d396a52ef",
+ "n_chars": 722,
+ "testcase_seconds": 120.84872174263,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "                  ^\nmodules/pe/pe.c:342:7: error: use of undeclared identifier 'PCV_PDB70'\n      PCV_PDB70 pdb70_header = (PCV_PDB70) (pe->data + pcv_hdr_offset + sizeof(CV_HEADER));\n      ^\nmodules/pe/pe.c:343:47: error: use of undeclared identifier 'CV_PDB70'\n      if (struct_fits_in_pe(pe, pdb70_header, CV_PDB70))\n                                              ^\nmodules/pe/pe.c:343:33: error: use of undeclared identifier 'pdb70_header'\n      if (struct_fits_in_pe(pe, pdb70_header, CV_PDB70))\n                                ^\nmodules/pe/pe.c:343:33: error: use of undeclared identifier 'pdb70_header'\nmodules/pe/pe.c:343:47: error: use of undeclared identifier 'CV_PDB70'\n      if (struct_fits_in_pe(pe, pdb70_header, CV_PDB70))\n                                              ^\nmodules/pe/pe.c:345:35: error: use of undeclared identifier 'pdb70_header'\n        pdb_path_len = yr_le32toh(pdb70_header->PdbFileNameSize);\n                                  ^\nmodules/pe/pe.c:346:49: error: use of undeclared identifier 'MAX_PDB_PATH_LEN'\n        if (pdb_path_len > 0 && pdb_path_len <= MAX_PDB_PATH_LEN)\n                                                ^\nmodules/pe/pe.c:351:30: error: use of undeclared identifier 'pdb70_header'\n            memcpy(pdb_path, pdb70_header->PdbFileName, pdb_path_len);\n                             ^\n10 errors generated.\nmake[2]: *** [modules/pe/pe.lo] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [all] Error 2\nmake: *** [all-recursive] Error 1\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

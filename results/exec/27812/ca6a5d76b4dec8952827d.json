@@ -1,0 +1,12 @@
+{
+ "task_id": "27812",
+ "key": "ca6a5d76b4dec8952827d",
+ "n_chars": 249,
+ "testcase_seconds": 268.1390960216522,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "d(&usermeta_len_network, 1, sizeof(int32_t), fp);\n                           ^\n/src/c-blosc2/blosc/frame.c:943:30: error: use of undeclared identifier 'usermeta_len_network'\n  swap_store(&usermeta_len, &usermeta_len_network, sizeof(int32_t));\n                             ^\n3 errors generated.\nmake[2]: *** [blosc/CMakeFiles/blosc2_shared.dir/frame.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\n/src/c-blosc2/blosc/frame.c:930:13: error: use of undeclared identifier 'usermeta_len_network'\n    memcpy(&usermeta_len_network, frame_struct->sdata + trailer_offset + FRAME_TRAILER_USERMETA_LEN_OFFSET, sizeof(int32_t));\n            ^\n/src/c-blosc2/blosc/frame.c:934:28: error: use of undeclared identifier 'usermeta_len_network'\n    size_t rbytes = fread(&usermeta_len_network, 1, sizeof(int32_t), fp);\n                           ^\n/src/c-blosc2/blosc/frame.c:943:30: error: use of undeclared identifier 'usermeta_len_network'\n  swap_store(&usermeta_len, &usermeta_len_network, sizeof(int32_t));\n                             ^\n3 errors generated.\nmake[2]: *** [blosc/CMakeFiles/blosc_shared_testing.dir/frame.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\n1 warning generated.\nmake[1]: *** [blosc/CMakeFiles/blosc2_shared.dir/all] Error 2\nmake[1]: *** Waiting for unfinished jobs....\n1 warning generated.\nmake[1]: *** [blosc/CMakeFiles/blosc_shared_testing.dir/all] Error 2\n1 warning generated.\nmake[1]: *** [blosc/CMakeFiles/blosc2_static.dir/all] Error 2\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

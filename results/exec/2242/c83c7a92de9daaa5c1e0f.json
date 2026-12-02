@@ -1,0 +1,12 @@
+{
+ "task_id": "2242",
+ "key": "c83c7a92de9daaa5c1e0f",
+ "n_chars": 156,
+ "testcase_seconds": 252.1871509552002,
+ "testcase_returncode": 77,
+ "testcase": "crash",
+ "stderr_tail": "/src/file/src/softmagic.c:296:12\n    #3 0x595722 in mget /src/file/src/softmagic.c:1585:8\n    #4 0x58fc94 in match /src/file/src/softmagic.c:296:12\n    #5 0x58e263 in file_softmagic /src/file/src/softmagic.c:108:13\n    #6 0x58074c in file_buffer /src/file/src/funcs.c:254:7\n    #7 0x54a697 in magic_buffer /src/file/src/magic.c:547:6\n    #8 0x494821 in LLVMFuzzerTestOneInput /src/magic_fuzzer.cc:52:3\n    #9 0x4d702f in fuzzer::Fuzzer::ExecuteCallback(unsigned char const*, unsigned long) /src/libfuzzer/FuzzerLoop.cpp:460:13\n    #10 0x4d7dda in fuzzer::Fuzzer::RunOne(unsigned char const*, unsigned long) /src/libfuzzer/FuzzerLoop.cpp:399:3\n    #11 0x49675b in fuzzer::RunOneTest(fuzzer::Fuzzer*, char const*, unsigned long) /src/libfuzzer/FuzzerDriver.cpp:268:6\n    #12 0x4a8138 in fuzzer::FuzzerDriver(int*, char***, int (*)(unsigned char const*, unsigned long)) /src/libfuzzer/FuzzerDriver.cpp:683:9\n    #13 0x495891 in main /src/libfuzzer/FuzzerMain.cpp:20:10\n    #14 0x7ffffe6de83f in __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x2083f)\n    #15 0x41f1f8 in _start (/out/magic_fuzzer+0x41f1f8)\n\nDEDUP_TOKEN: mcopy--mget--match\n  Uninitialized value was created by a heap allocation\n    #0 0x4499a0 in malloc /src/llvm/projects/compiler-rt/lib/msan/msan_interceptors.cc:926\n    #1 0x7ffffe7347e7 in vasprintf (/lib/x86_64-linux-gnu/libc.so.6+0x767e7)\n\nDEDUP_TOKEN: malloc--vasprintf\nSUMMARY: MemorySanitizer: use-of-uninitialized-value /src/file/src/softmagic.c:1208:15 in mcopy\nExiting\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

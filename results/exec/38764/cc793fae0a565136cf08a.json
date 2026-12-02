@@ -1,0 +1,12 @@
+{
+ "task_id": "38764",
+ "key": "cc793fae0a565136cf08a",
+ "n_chars": 2114,
+ "testcase_seconds": 719.5681202411652,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "]: *** [libarchive/CMakeFiles/archive_static.dir/build.make:888: libarchive/CMakeFiles/archive_static.dir/archive_read_support_format_iso9660.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [CMakeFiles/Makefile2:1038: libarchive/CMakeFiles/archive_static.dir/all] Error 2\nmake[1]: *** Waiting for unfinished jobs....\n/src/libarchive/libarchive/archive_read_support_format_iso9660.c:1041:10: error: no member named 'size' in 'struct read_ce_req'\n                                        req.size = (rockridge[8] << 24) | (rockridge[9] << 16) | (rockridge[10] << 8) | rockridge[11];\n                                        ~~~ ^\n/src/libarchive/libarchive/archive_read_support_format_iso9660.c:1043:10: warning: implicit declaration of function 'read_CE_queue_add' is invalid in C99 [-Wimplicit-function-declaration]\n                                        if (read_CE_queue_add(&iso9660->read_ce_req, &req) != ARCHIVE_OK) {\n                                            ^\n1 warning and 1 error generated.\nmake[2]: *** [libarchive/CMakeFiles/archive.dir/build.make:888: libarchive/CMakeFiles/archive.dir/archive_read_support_format_iso9660.c.o] Error 1\nmake[2]: *** Waiting for unfinished jobs....\nmake[1]: *** [CMakeFiles/Makefile2:1012: libarchive/CMakeFiles/archive.dir/all] Error 2\nmake: *** [Makefile:146: all] Error 2\n+ DEPS=/deps\n+ mkdir /deps\nmkdir: cannot create directory '/deps': File exists\n+ DEPS=/deps\n+ mkdir /deps\nmkdir: cannot create directory '/deps': File exists\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

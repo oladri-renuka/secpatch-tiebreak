@@ -1,0 +1,12 @@
+{
+ "task_id": "19956",
+ "key": "c2d4cd8b19c28206a35fa",
+ "n_chars": 697,
+ "testcase_seconds": 708.6815097332001,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "          ~~~  ^\nIn file included from hb-common.cc:1089:\nIn file included from ./hb-static.cc:34:\n./hb-ot-layout-common.hh:1910:36: error: no member named 'calculate_serialized_size' in 'OT::VarRegionList'\n    unsigned int regionSize = src->calculate_serialized_size ();\n                              ~~~  ^\n./hb-ot-layout-common.hh:1911:5: error: unknown type name 'VarRegion'\n    VarRegion *regions = c->allocate_size<VarRegion> (regionSize);\n    ^\n./hb-ot-layout-common.hh:1911:43: error: use of undeclared identifier 'VarRegion'\n    VarRegion *regions = c->allocate_size<VarRegion> (regionSize);\n                                          ^\n./hb-ot-layout-common.hh:1911:54: error: expected unqualified-id\n    VarRegion *regions = c->allocate_size<VarRegion> (regionSize);\n                                                     ^\n./hb-ot-layout-common.hh:1916:46: error: no member named 'get_value' in 'hb_bimap_t'\n      unsigned int src_index = regionmapping.get_value (i);\n                               ~~~~~~~~~~~~~ ^\n./hb-ot-layout-common.hh:1918:25: error: no member named 'regions' in 'OT::VarRegionList'\n      regions[i] = src->regions[src_index];\n                   ~~~  ^\n6 errors generated.\nmake[4]: *** [libharfbuzz_la-hb-common.lo] Error 1\nmake[4]: *** Waiting for unfinished jobs....\n6 errors generated.\nmake[4]: *** [libharfbuzz_la-hb-aat-layout.lo] Error 1\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

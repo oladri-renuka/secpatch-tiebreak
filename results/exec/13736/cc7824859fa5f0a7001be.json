@@ -1,0 +1,12 @@
+{
+ "task_id": "13736",
+ "key": "cc7824859fa5f0a7001be",
+ "n_chars": 396,
+ "testcase_seconds": 449.8970229625702,
+ "testcase_returncode": 1,
+ "testcase": "error: compile error (1)",
+ "stderr_tail": "\nIn file included from hb-ot-cff2-table.cc:27:\nIn file included from ./hb-ot-cff2-table.hh:31:\n./hb-ot-cff-common.hh:527:35: error: too few arguments to function call, single argument 'len' was not specified\n        offset += dict->get_size ();\n                  ~~~~~~~~~~~~~~  ^\n./hb-open-type.hh:378:3: note: 'get_size' declared here\n  unsigned int get_size (unsigned int len) const\n  ^\n1 error generated.\nmake[4]: *** [libharfbuzz_la-hb-ot-cff2-table.lo] Error 1\nIn file included from hb-ot-face.cc:31:\nIn file included from ./hb-ot-cff1-table.hh:31:\n./hb-ot-cff-common.hh:527:35: error: too few arguments to function call, single argument 'len' was not specified\n        offset += dict->get_size ();\n                  ~~~~~~~~~~~~~~  ^\n./hb-open-type.hh:378:3: note: 'get_size' declared here\n  unsigned int get_size (unsigned int len) const\n  ^\nIn file included from hb-ot-font.cc:37:\nIn file included from ./hb-ot-cff1-table.hh:31:\n./hb-ot-cff-common.hh:527:35: error: too few arguments to function call, single argument 'len' was not specified\n        offset += dict->get_size ();\n                  ~~~~~~~~~~~~~~  ^\n./hb-open-type.hh:378:3: note: 'get_size' declared here\n  unsigned int get_size (unsigned int len) const\n  ^\n1 error generated.\nmake[4]: *** [libharfbuzz_la-hb-ot-face.lo] Error 1\n1 error generated.\nmake[4]: *** [libharfbuzz_la-hb-ot-font.lo] Error 1\nmake[3]: *** [all-recursive] Error 1\nmake[2]: *** [all] Error 2\nmake[1]: *** [all-recursive] Error 1\nmake: *** [all] Error 2\n",
+ "unittest": null,
+ "unittest_ok": false,
+ "secure_pass": false
+}

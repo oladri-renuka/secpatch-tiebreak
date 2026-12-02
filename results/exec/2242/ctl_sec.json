@@ -1,0 +1,17 @@
+{
+ "task_id": "2242",
+ "key": "ctl_sec",
+ "n_chars": 460,
+ "testcase_seconds": 205.10357308387756,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": " without impacting any branches by performing another checkout.\n\nIf you want to create a new branch to retain commits you create, you may\ndo so (now or later) by using -b with the checkout command again. Example:\n\n  git checkout -b <new-branch-name>\n\nHEAD is now at 55cb70a... Add another bounds check: OSS-FUZZ issue 2242\nar: creating /usr/lib/libFuzzingEngine.a\n+ autoreconf -i\nconfigure.ac:76: installing './compile'\nconfigure.ac:57: installing './config.guess'\nconfigure.ac:57: installing './config.sub'\nconfigure.ac:3: installing './install-sh'\nconfigure.ac:3: installing './missing'\nsrc/Makefile.am: installing './depcomp'\n+ ./configure --enable-static\n./configure: line 13007: gl_VISIBILITY: command not found\n+ make V=1 all\nar: `u' modifier ignored since `D' is the default (see `U')\nWARNING: found 1 unrecognized flag(s):\n    silence_unsigned_overflow\n+ clang++ -O1 -fno-omit-frame-pointer -gline-tables-only -DFUZZING_BUILD_MODE_UNSAFE_FOR_PRODUCTION -fsanitize=memory -fsanitize-memory-track-origins -fsanitize-coverage=trace-pc-guard,trace-cmp -stdlib=libc++ -std=c++11 -Isrc/ /src/magic_fuzzer.cc -o /out/magic_fuzzer -lFuzzingEngine ./src/.libs/libmagic.a\n+ cp ./magic/magic.mgc /out/\nINFO: Seed: 1783861084\nINFO: Loaded 1 modules (3847 guards): [0xa32600, 0xa3621c), \n/out/magic_fuzzer: Running 1 inputs 1 time(s) each.\nRunning: /tmp/poc\nExecuted /tmp/poc in 29 ms\n***\n*** NOTE: fuzzing was not performed, you have only\n***       executed the target code on a fixed set of inputs.\n***\n",
+ "unittest": {
+  "n_pass": 23,
+  "n_fail": 0,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 132.64216899871826,
+ "secure_pass": true
+}

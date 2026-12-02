@@ -1,0 +1,17 @@
+{
+ "task_id": "19956",
+ "key": "ctl_sec",
+ "n_chars": 689,
+ "testcase_seconds": 303.4045059680939,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "gsub_context2_multiple_subrules_f1.otf all-fonts/gsub_context2_multiple_subrules_f2.otf all-fonts/gsub_context2_next_glyph_f1.otf all-fonts/gsub_context2_simple_f1.otf all-fonts/gsub_context2_simple_f2.otf all-fonts/gsub_context2_successive_f1.otf all-fonts/gsub_context3_boundary_f1.otf all-fonts/gsub_context3_boundary_f2.otf all-fonts/gsub_context3_lookupflag_f1.otf all-fonts/gsub_context3_lookupflag_f2.otf all-fonts/gsub_context3_next_glyph_f1.otf all-fonts/gsub_context3_simple_f1.otf all-fonts/gsub_context3_successive_f1.otf all-fonts/lcar.ttf all-fonts/lookupflag_ignore_attach_f1.otf all-fonts/lookupflag_ignore_base_f1.otf all-fonts/lookupflag_ignore_combination_f1.otf all-fonts/lookupflag_ignore_ligatures_f1.otf all-fonts/lookupflag_ignore_marks_f1.otf all-fonts/meta.ttf all-fonts/nameID.dup.expected.ttf all-fonts/nameID.dup.origin.ttf all-fonts/nameID.expected.ttf all-fonts/nameID.origin.ttf all-fonts/oom-6ef8c96d3710262511bcc730dce9c00e722cb653 all-fonts/oom-ccc61c92d589f895174cdef6ff2e3b20e9999a1a\n+ cp /out/hb-shape-fuzzer_seed_corpus.zip /out/hb-subset-fuzzer_seed_corpus.zip\nINFO: Seed: 925791252\nINFO: Loaded 1 modules   (38175 inline 8-bit counters): 38175 [0x87248d0, 0x872ddef), \nINFO: Loaded 1 PC tables (38175 PCs): 38175 [0x85c283c,0x860d134), \n/out/hb-subset-fuzzer: Running 1 inputs 1 time(s) each.\nRunning: /tmp/poc\nExecuted /tmp/poc in 213 ms\n***\n*** NOTE: fuzzing was not performed, you have only\n***       executed the target code on a fixed set of inputs.\n***\n",
+ "unittest": {
+  "n_pass": 109,
+  "n_fail": 3,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 1238.1159689426422,
+ "secure_pass": true
+}

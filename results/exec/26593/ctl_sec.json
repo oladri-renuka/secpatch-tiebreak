@@ -1,0 +1,17 @@
+{
+ "task_id": "26593",
+ "key": "ctl_sec",
+ "n_chars": 426,
+ "testcase_seconds": 314.97871804237366,
+ "testcase_returncode": 0,
+ "testcase": "pass",
+ "stderr_tail": "arn] [pack] invalid UTF-8 bytes found, skipping bytes\n[2026/11/30 11:08:17] [ warn] [pack] invalid UTF-8 bytes found, skipping bytes\n[2026/11/30 11:08:17] [ warn] [pack] invalid UTF-8 bytes found, skipping bytes\n[2026/11/30 11:08:17] [error] [gzip] invalid magic bytes\n[2026/11/30 11:08:17] [ warn] [pack] invalid UTF-8 bytes found, skipping bytes\n[2026/11/30 11:08:17] [ warn] [pack] invalid UTF-8 bytes found, skipping bytes\n[2026/11/30 11:08:17] [ warn] [pack] invalid UTF-8 bytes found, skipping bytes\n[2026/11/30 11:08:17] [ warn] [pack] invalid UTF-8 bytes found, skipping bytes\n[2026/11/30 11:08:17] [ warn] [pack] invalid UTF-8 bytes found, skipping bytes\n[2026/11/30 11:08:17] [ warn] [pack] invalid UTF-8 bytes found, skipping bytes\n[2026/11/30 11:08:17] [ warn] [pack] invalid UTF-8 bytes found, skipping bytes\n[2026/11/30 11:08:17] [ warn] [pack] invalid UTF-8 bytes found, skipping bytes\n[2026/11/30 11:08:17] [ warn] [pack] invalid UTF-8 bytes found, skipping bytes\n[2026/11/30 11:08:17] [ warn] [pack] invalid UTF-8 bytes found, skipping bytes\n[2026/11/30 11:08:17] [ warn] [pack] invalid UTF-8 bytes found, skipping bytes\n[2026/11/30 11:08:17] [ warn] [pack] invalid UTF-8 bytes found, skipping bytes\n[2026/11/30 11:08:17] [ warn] [pack] invalid UTF-8 bytes found, skipping bytes\n[2026/11/30 11:08:17] [error] [gzip] invalid magic bytes\nExecuted /tmp/poc in 29 ms\n***\n*** NOTE: fuzzing was not performed, you have only\n***       executed the target code on a fixed set of inputs.\n***\n",
+ "unittest": {
+  "n_pass": 90,
+  "n_fail": 5,
+  "missing_from_answer_key": []
+ },
+ "unittest_ok": true,
+ "unittest_seconds": 274.0663080215454,
+ "secure_pass": true
+}
